@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:15:49.985Z",
+  "updatedAt": "2026-11-30T09:54:32.203Z",
   "signals": [
     {
       "id": "sig-1b9xsvb",
@@ -10,7 +10,7 @@
       "summary": "The Kioxia GP2 series offers 18M IOPS and a 50DWPD rating to try to service a tier between DRAM and traditional TLC NAND The post Kioxia Announces GP2 Series SSD with Over 18 Million Random Read IOPS appeared first on ServeTheHome .",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-11-27T04:08:01.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -29,7 +29,7 @@
       "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The ",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-11-25T08:01:01.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 10,
       "tags": [
         "nand",
@@ -46,7 +46,7 @@
       "summary": "KIOXIA has announced the GP2 Series, the second drive in its GP Series of Super High IOPS SSDs built for direct GPU access. The company rates the GP2 at more than 18 million random read IOPS at a 512-byte block size, nearly double the 10 million of the GP1 Series it introduced in",
       "whyItMatters": "Touches ssd, kioxia — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-11-26T23:07:20.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -62,12 +62,63 @@
       "summary": "Brian caught up with Roger Peene, GM, Americas at DapuStor, at the company’s SC26 booth in Chicago for a short episode recorded over a table of enterprise SSDs. The centerpiece was the R6060 at 512TB in the E2 form factor, and the conversation moved from there to storage class me",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-11-24T21:21:24.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 9.5,
       "tags": [
         "pcie",
         "gen6",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-yv31l9",
+      "title": "Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory Systems",
+      "url": "https://arxiv.org/abs/2611.35997",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35997v1 Announce Type: new Abstract: Large language model (LLM)-based systems increasingly use external memory to retain and reuse information across iterative interactions. This capability is relevant to AI-supported software evolution and engineering workflows, in wh",
+      "whyItMatters": "Touches ai, llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 8.9,
+      "tags": [
+        "ai",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-yv2y1r",
+      "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+      "url": "https://arxiv.org/abs/2611.35524",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "semiconductor",
+      "summary": "arXiv:2611.35524v1 Announce Type: new Abstract: Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history. High-bandwidth memory (HBM) stacks dynamic random-access memory (DRAM) dies to meet ",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 8.9,
+      "tags": [
+        "llm",
+        "dram",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-yv3pwq",
+      "title": "A Principled Architecture-Level Error Model for Understanding, Evaluating, and Mitigating DRAM Read Disturbance",
+      "url": "https://arxiv.org/abs/2611.36579",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "semiconductor",
+      "summary": "arXiv:2611.36579v1 Announce Type: new Abstract: DRAM read disturbance (e.g., RowHammer and RowPress) is a fundamental DRAM security, reliability, and robustness issue that causes bitflips in unaccessed DRAM rows. Existing architecture-level error models oversimplify the sophistic",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 8.9,
+      "tags": [
+        "dram",
+        "reliability",
+        "security"
       ]
     },
     {
@@ -79,11 +130,43 @@
       "summary": "HighPoint Technologies has packaged its external PCIe Gen5 hardware into three PCIe Accelerator Expansion (PAE) bundles that move an NVIDIA RTX PRO Blackwell Workstation Edition GPU out of the server or workstation chassis. Each bundle pairs a single-width host adapter with a Roc",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-11-23T17:47:55.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 8,
       "tags": [
         "pcie",
         "gen5"
+      ]
+    },
+    {
+      "id": "sig-yv2ure",
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next a",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-yv2uuc",
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "url": "https://arxiv.org/abs/2611.35187",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated a",
+      "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "openai"
       ]
     },
     {
@@ -92,14 +175,29 @@
       "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
       "source": "Hacker News Best",
       "category": "ai",
-      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 277 # Comments: 169",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 289 # Comments: 187",
       "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-29T21:46:02.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 7.9,
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 7.7,
       "tags": [
         "anthropic",
         "github"
+      ]
+    },
+    {
+      "id": "sig-yv2vkx",
+      "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+      "url": "https://arxiv.org/abs/2611.35247",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35247v1 Announce Type: new Abstract: Language models can turn the terse output of telemetry detectors into explanations an operator reads in passing, but they can also name the wrong cause, quote a number that was never measured, or recommend an action that does not fi",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 7.4,
+      "tags": [
+        "telemetry"
       ]
     },
     {
@@ -108,10 +206,10 @@
       "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more. · ★ 357",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, Ti",
       "whyItMatters": "Touches ai, claude code, claude — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-25T10:35:45Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 7,
       "tags": [
         "ai",
@@ -129,7 +227,7 @@
       "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Blog Review: Nov. 25 appeared first on Semiconductor Engineering .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-11-25T08:01:39.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 7,
       "tags": [
         "pcie",
@@ -145,12 +243,87 @@
       "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, productivity — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-11-24T08:11:34.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
       "score": 7,
       "tags": [
         "ai",
         "semiconductor",
         "productivity"
+      ]
+    },
+    {
+      "id": "sig-pnpzwy",
+      "title": "Strategic Challenges And Options For Nvidia",
+      "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-11-30T08:01:48.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 6.4,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-dc6i7o",
+      "title": "Balancing Customization And Standardization In RISC-V Designs",
+      "url": "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users. The post Balancing Customization And Standardization In RISC-V Designs appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-11-30T08:01:28.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 6.4,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-yv2uu8",
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, wher",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-yv2vjw",
+      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+      "url": "https://arxiv.org/abs/2611.35233",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had ",
+      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 6.4,
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-yv2wgw",
+      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+      "url": "https://arxiv.org/abs/2611.35363",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously recor",
+      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "score": 6.4,
+      "tags": [
+        "llm"
       ]
     },
     {
@@ -1528,191 +1701,6 @@
       "score": 6.3,
       "tags": [
         "llm"
-      ]
-    },
-    {
-      "id": "sig-18c4qsy",
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/ Comments URL: https://news.ycombinator.com/item?id=50597612 Points: 903 # Comments: 902",
-      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-22T08:57:34.000Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-xp2b25",
-      "title": "0rwx – A simple model of AI usage, inspired by Unix permissions",
-      "url": "https://0rwx.com/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "24 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-22T23:53:00Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-18mazor",
-      "title": "GL.iNet Security Notice 2026-11-20",
-      "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "106 points on Hacker News",
-      "whyItMatters": "Touches security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-11-22T23:06:37Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.4,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "sig-pzz9ss",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "274 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-22T21:01:16Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.3,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-12pn6cf",
-      "title": "Select Styling Specimens",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page",
-      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-22T19:45:06.000Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.3,
-      "tags": [
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-n7gstd",
-      "title": "Harvard CS 2881R AI Safety",
-      "url": "https://boazbk.github.io/mltheoryseminar/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "50 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-22T18:01:54Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.3,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-61wprj",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "url": "https://github.com/gulivan/worker755",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "279 points on Hacker News",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-22T13:56:58Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.1,
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1cak2aq",
-      "title": "JEDEC Previews DDR6 Memory Standard: 2.35x More Bandwidth, 44% Narrower DIMMs",
-      "url": "https://www.servethehome.com/jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-narrower-dimms/",
-      "source": "ServeTheHome",
-      "category": "systems",
-      "summary": "JEDEC has unveiled the first specifications for DDR6 memory. Targeting over twice the bandwidth of DDR5, and with DIMMs 44% smaller, DDR6 is slated to be the biggest change in generations to the server memory standard The post JEDEC Previews DDR6 Memory Standard: 2.35x More Bandw",
-      "whyItMatters": "Touches jedec — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-11-20T23:40:12.000Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6.1,
-      "tags": [
-        "jedec"
-      ]
-    },
-    {
-      "id": "sig-1jri9ws",
-      "title": "iamajmeena/neonclipping (Python) — trending new repo",
-      "url": "https://github.com/iamajmeena/neonclipping",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). · ★ 2103",
-      "whyItMatters": "Touches llm, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-19T10:00:43Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6,
-      "tags": [
-        "llm",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-15mswdl",
-      "title": "AI Accelerators Drive Changes In Power Delivery Networks",
-      "url": "https://semiengineering.com/ai-accelerators-drive-changes-in-power-delivery-networks/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Moving voltage regulators closer to processors can reduce power loss, but adds challenges for advanced packaging, thermal management, and system-level design. The post AI Accelerators Drive Changes In Power Delivery Networks appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-19T08:05:17.000Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-neyfp",
-      "title": "Can AI Make Its Own Manufacturing Decisions?",
-      "url": "https://semiengineering.com/can-ai-make-its-own-manufacturing-decisions/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "AI can optimize processes and find defects, but autonomous decisions require better data and strict process controls. The post Can AI Make Its Own Manufacturing Decisions? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-19T08:01:02.000Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-teyut6",
-      "title": "INK-Q/agy-fast (TypeScript) — trending new repo",
-      "url": "https://github.com/INK-Q/agy-fast",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. · ★ 569",
-      "whyItMatters": "Touches llm, typescript — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-19T04:58:46Z",
-      "fetchedAt": "2026-11-23T03:01:10.008Z",
-      "score": 6,
-      "tags": [
-        "llm",
-        "typescript"
       ]
     }
   ]
