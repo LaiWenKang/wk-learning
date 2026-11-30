@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-11-30T09:54:32.203Z",
+  "generatedAt": "2026-11-30T23:16:23.662Z",
   "signals": [
+    {
+      "id": "sig-1d6q6i5",
+      "title": "KAIST MemLLM Runs LLM Attention Inside the SSD, Averaging a 4.06x Speedup for On-Device RAG",
+      "url": "https://www.storagereview.com/news/kaist-memllm-in-storage-attention-ssd-on-device-rag",
+      "source": "StorageReview",
+      "category": "ai",
+      "summary": "Researchers at KAIST have designed MemLLM, an SSD architecture that runs a language model’s attention calculations inside the drive, so a laptop or edge device can answer questions over private documents without first moving gigabytes of cached data to the GPU. Across eight retri",
+      "whyItMatters": "Touches ssd, llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T16:55:18.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "llm",
+        "language model"
+      ]
+    },
     {
       "id": "sig-1b9xsvb",
       "title": "Kioxia Announces GP2 Series SSD with Over 18 Million Random Read IOPS",
@@ -10,7 +27,7 @@
       "summary": "The Kioxia GP2 series offers 18M IOPS and a 50DWPD rating to try to service a tier between DRAM and traditional TLC NAND The post Kioxia Announces GP2 Series SSD with Over 18 Million Random Read IOPS appeared first on ServeTheHome .",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-11-27T04:08:01.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -18,23 +35,6 @@
         "tlc",
         "kioxia",
         "dram"
-      ]
-    },
-    {
-      "id": "sig-12gzvxt",
-      "title": "Chip Industry Technical Paper Roundup: Nov. 25",
-      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The ",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-11-25T08:01:01.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 10,
-      "tags": [
-        "nand",
-        "3d nand",
-        "llm"
       ]
     },
     {
@@ -46,7 +46,7 @@
       "summary": "KIOXIA has announced the GP2 Series, the second drive in its GP Series of Super High IOPS SSDs built for direct GPU access. The company rates the GP2 at more than 18 million random read IOPS at a 512-byte block size, nearly double the 10 million of the GP1 Series it introduced in",
       "whyItMatters": "Touches ssd, kioxia — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-11-26T23:07:20.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -62,12 +62,77 @@
       "summary": "Brian caught up with Roger Peene, GM, Americas at DapuStor, at the company’s SC26 booth in Chicago for a short episode recorded over a table of enterprise SSDs. The centerpiece was the R6060 at 512TB in the E2 form factor, and the conversation moved from there to storage class me",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-11-24T21:21:24.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
       "score": 9.5,
       "tags": [
         "pcie",
         "gen6",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-1bt9zza",
+      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+      "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D mem",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-11-30T21:57:15.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 9,
+      "tags": [
+        "sk hynix",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-1vkj1jp",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visua",
+      "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 8.9,
+      "tags": [
+        "claude code",
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-1dq9xgj",
+      "title": "Samsung 500-layer 3D-NAND coming next year",
+      "url": "https://www.blocksandfiles.com/flash/2026/11/30/samsung-500-layer-3d-nand-coming-next-year/5313408",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-11-30T16:38:57.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 8.8,
+      "tags": [
+        "nand"
+      ]
+    },
+    {
+      "id": "sig-nad7ig",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "751 points on Hacker News",
+      "whyItMatters": "Touches rust, linux, kernel — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-11-30T12:24:47Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 8.7,
+      "tags": [
+        "rust",
+        "linux",
+        "kernel"
       ]
     },
     {
@@ -79,8 +144,8 @@
       "summary": "arXiv:2611.35997v1 Announce Type: new Abstract: Large language model (LLM)-based systems increasingly use external memory to retain and reuse information across iterative interactions. This capability is relevant to AI-supported software evolution and engineering workflows, in wh",
       "whyItMatters": "Touches ai, llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 8.9,
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 8.5,
       "tags": [
         "ai",
         "llm",
@@ -96,8 +161,8 @@
       "summary": "arXiv:2611.35524v1 Announce Type: new Abstract: Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history. High-bandwidth memory (HBM) stacks dynamic random-access memory (DRAM) dies to meet ",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 8.9,
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 8.5,
       "tags": [
         "llm",
         "dram",
@@ -113,8 +178,8 @@
       "summary": "arXiv:2611.36579v1 Announce Type: new Abstract: DRAM read disturbance (e.g., RowHammer and RowPress) is a fundamental DRAM security, reliability, and robustness issue that causes bitflips in unaccessed DRAM rows. Existing architecture-level error models oversimplify the sophistic",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 8.9,
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 8.5,
       "tags": [
         "dram",
         "reliability",
@@ -130,11 +195,59 @@
       "summary": "HighPoint Technologies has packaged its external PCIe Gen5 hardware into three PCIe Accelerator Expansion (PAE) bundles that move an NVIDIA RTX PRO Blackwell Workstation Edition GPU out of the server or workstation chassis. Each bundle pairs a single-width host adapter with a Roc",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-11-23T17:47:55.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
       "score": 8,
       "tags": [
         "pcie",
         "gen5"
+      ]
+    },
+    {
+      "id": "sig-1lioft2",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-umplrd",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open ",
+      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7.8,
+      "tags": [
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-16h0e7w",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "288 points on Hacker News",
+      "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-11-30T13:15:32Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7.7,
+      "tags": [
+        "linux",
+        "kernel"
       ]
     },
     {
@@ -146,8 +259,8 @@
       "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next a",
       "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 7.9,
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7.5,
       "tags": [
         "ai",
         "llm"
@@ -162,27 +275,26 @@
       "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated a",
       "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 7.9,
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7.5,
       "tags": [
         "ai",
         "openai"
       ]
     },
     {
-      "id": "sig-y4m1mu",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 289 # Comments: 187",
-      "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-29T21:46:02.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 7.7,
+      "id": "sig-1wkexz7",
+      "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+      "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "Touches kioxia — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-11-30T15:52:02.000Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7.3,
       "tags": [
-        "anthropic",
-        "github"
+        "kioxia"
       ]
     },
     {
@@ -194,8 +306,8 @@
       "summary": "arXiv:2611.35247v1 Announce Type: new Abstract: Language models can turn the terse output of telemetry detectors into explanations an operator reads in passing, but they can also name the wrong cause, quote a number that was never measured, or recommend an action that does not fi",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 7.4,
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
+      "score": 7,
       "tags": [
         "telemetry"
       ]
@@ -209,121 +321,13 @@
       "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, Ti",
       "whyItMatters": "Touches ai, claude code, claude — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-25T10:35:45Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
+      "fetchedAt": "2026-11-30T23:16:23.662Z",
       "score": 7,
       "tags": [
         "ai",
         "claude code",
         "claude",
         "typescript"
-      ]
-    },
-    {
-      "id": "sig-tekuh7",
-      "title": "Blog Review: Nov. 25",
-      "url": "https://semiengineering.com/blog-review-nov-25-3/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Blog Review: Nov. 25 appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
-      "publishedAt": "2026-11-25T08:01:39.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 7,
-      "tags": [
-        "pcie",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-3vw5r1",
-      "title": "AI Vs. High-Level Synthesis",
-      "url": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, productivity — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-11-24T08:11:34.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "productivity"
-      ]
-    },
-    {
-      "id": "sig-pnpzwy",
-      "title": "Strategic Challenges And Options For Nvidia",
-      "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-11-30T08:01:48.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 6.4,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-dc6i7o",
-      "title": "Balancing Customization And Standardization In RISC-V Designs",
-      "url": "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users. The post Balancing Customization And Standardization In RISC-V Designs appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-11-30T08:01:28.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 6.4,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-yv2uu8",
-      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, wher",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-yv2vjw",
-      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-      "url": "https://arxiv.org/abs/2611.35233",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had ",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 6.4,
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-yv2wgw",
-      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-      "url": "https://arxiv.org/abs/2611.35363",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously recor",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "fetchedAt": "2026-11-30T09:54:32.203Z",
-      "score": 6.4,
-      "tags": [
-        "llm"
       ]
     }
   ]
