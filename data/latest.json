@@ -1,85 +1,118 @@
 {
-  "generatedAt": "2026-12-02T10:40:06.020Z",
+  "generatedAt": "2026-12-03T12:55:05.120Z",
   "signals": [
     {
-      "id": "sig-1sekwlr",
-      "title": "Blog Review: Dec. 2",
-      "url": "https://semiengineering.com/blog-review-dec-2-3/",
-      "source": "Semiconductor Engineering",
+      "id": "sig-1k5t493",
+      "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+      "url": "https://arxiv.org/abs/2612.02987",
+      "source": "arXiv cs.AR (hardware architecture)",
       "category": "ai",
-      "summary": "Securing PCIe traffic; multi-die design; functional safety language; cryptography and AI; data center bottlenecks; satellite signal acquisition; microarchitecture analysis. The post Blog Review: Dec. 2 appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
-      "publishedAt": "2026-12-02T08:01:58.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
+      "summary": "arXiv:2612.02987v1 Announce Type: new Abstract: The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the fo",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
       "score": 10,
       "tags": [
-        "pcie",
-        "ai",
-        "semiconductor"
+        "nand",
+        "flash memory",
+        "llm"
       ]
     },
     {
-      "id": "sig-vgj97r",
-      "title": "Micron 64GB DDR5 CUDIMM and CSODIMM Modules Reach 8,000 MT/s on 1-Gamma DRAM, With 9,200 MT/s Planned",
-      "url": "https://www.storagereview.com/news/micron-64gb-ddr5-cudimm-csodimm-8000-mts-1-gamma-9200-mts-planned",
+      "id": "sig-ywsuye",
+      "title": "Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L Bays and Dual AMD EPYC Canisters",
+      "url": "https://www.storagereview.com/news/supermicro-vast-data-dbox-2-95pb-1u-e1l-all-flash",
       "source": "StorageReview",
       "category": "ai",
-      "summary": "Micron announced today that it is sampling 64GB DDR5 CUDIMM and CSODIMM modules built on its 1γ (1-gamma) DRAM node, which the company calls the industry’s first 64GB modules of either type on 1γ. The modules run at 8,000 MT/s and are aimed at AI PCs and workstations. Micron says",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-01T18:58:50.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 10,
-      "tags": [
-        "micron",
-        "ai",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1b9xsvb",
-      "title": "Kioxia Announces GP2 Series SSD with Over 18 Million Random Read IOPS",
-      "url": "https://www.servethehome.com/kioxia-gp2-series-ssd/",
-      "source": "ServeTheHome",
-      "category": "semiconductor",
-      "summary": "The Kioxia GP2 series offers 18M IOPS and a 50DWPD rating to try to service a tier between DRAM and traditional TLC NAND The post Kioxia Announces GP2 Series SSD with Over 18 Million Random Read IOPS appeared first on ServeTheHome .",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-11-27T04:08:01.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
+      "summary": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-capacity QLC flash and serves as the storage layer for the VAST AI Operating Syste",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-02T16:24:39.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
       "score": 10,
       "tags": [
         "ssd",
-        "nand",
-        "tlc",
-        "kioxia",
-        "dram"
+        "qlc",
+        "ai",
+        "storage"
       ]
     },
     {
-      "id": "sig-1bt9zza",
-      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
-      "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+      "id": "sig-1aeafu3",
+      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+      "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
       "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D mem",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-11-30T21:57:15.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 8,
+      "category": "ai",
+      "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:04:06.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 8.9,
       "tags": [
-        "sk hynix",
-        "hbm"
+        "ai",
+        "semiconductor",
+        "performance"
       ]
     },
     {
-      "id": "sig-19shj0b",
-      "title": "What It Will Take To Trust AI In Chip Design",
-      "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design/",
+      "id": "sig-18433am",
+      "title": "Accelerating High-Reliability PoL Converter Design",
+      "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
       "source": "Semiconductor Engineering",
       "category": "semiconductor",
-      "summary": "EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design. The post What It Will Take To Trust AI In Chip Design appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-02T08:01:49.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
+      "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance. The post Accelerating High-Reliability PoL Converter Design appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor, performance, reliability — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:01:32.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 8.9,
+      "tags": [
+        "semiconductor",
+        "performance",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-50h7kl",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 8.5,
+      "tags": [
+        "ai",
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-yjixk2",
+      "title": "HPE’s X10000 context graph gives AI agents a place to look",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look-1/5312628",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-xhm4fh",
+      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+      "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:06:29.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
       "score": 7.9,
       "tags": [
         "ai",
@@ -87,19 +120,162 @@
       ]
     },
     {
-      "id": "sig-92yirz",
-      "title": "Protecting 10BASE-T1S Ethernet With MACsec",
-      "url": "https://semiengineering.com/protecting-10base-t1s-ethernet-with-macsec/",
+      "id": "sig-7tb5t8",
+      "title": "Securing Ethernet All The Way To The Automotive Edge",
+      "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
       "source": "Semiconductor Engineering",
       "category": "semiconductor",
-      "summary": "Practical approaches for implementing MACsec in automotive security and 10BASE-T1S links. The post Protecting 10BASE-T1S Ethernet With MACsec appeared first on Semiconductor Engineering .",
+      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, security — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-02T08:01:02.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
+      "publishedAt": "2026-12-03T08:05:01.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
       "score": 7.9,
       "tags": [
         "semiconductor",
         "security"
+      ]
+    },
+    {
+      "id": "sig-1qftwrl",
+      "title": "The Peripheral Challenge Of Physical AI",
+      "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:03:36.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-2p8lcj",
+      "title": "Data Center Power Systems Become A Cybersecurity Battleground",
+      "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:02:58.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1lt4vr2",
+      "title": "Are Automobiles Physical AI?",
+      "url": "https://semiengineering.com/are-automobiles-physical-ai/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety. The post Are Automobiles Physical AI? appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:01:48.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-95uv0i",
+      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
+      "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world applications. The post Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces appeared first on Semiconductor Engineering",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:01:21.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-v66x83",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "781 points on Hacker News",
+      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-02T20:28:54Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.5,
+      "tags": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-e8c338",
+      "title": "wrong-nebula/forma (Rust) — trending new repo",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · ★ 2962",
+      "whyItMatters": "Touches ai, rust — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-02T18:09:07Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "rust"
+      ]
+    },
+    {
+      "id": "sig-1094x35",
+      "title": "Nvidia abandons BlueField-4 for agentic AI storage workloads",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/02/nvidia-abandons-bluefield-4-for-agentic-ai-storage-workloads/5313998",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-02T14:41:24.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.4,
+      "tags": [
+        "ai",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-1uj4uwu",
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "Cloudflare Blog",
+      "category": "ai",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "whyItMatters": "Touches ai, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.4,
+      "tags": [
+        "ai",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1k5t2hv",
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "url": "https://arxiv.org/abs/2612.02758",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "systems",
+      "summary": "arXiv:2612.02758v1 Announce Type: new Abstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, sa",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.3,
+      "tags": [
+        "telemetry"
       ]
     },
     {
@@ -111,60 +287,12 @@
       "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visua",
       "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-11-30T19:57:27.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.2,
       "tags": [
         "claude code",
         "claude",
         "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1k5rflh",
-      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
-      "url": "https://arxiv.org/abs/2612.00323",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 73",
-      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-02T05:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.8,
-      "tags": [
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1k5rfmi",
-      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
-      "url": "https://arxiv.org/abs/2612.00337",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.00337v1 Announce Type: new Abstract: Problem: Systematic evaluation frameworks for LLM-based legal question answering (QA) remain underdeveloped, especially in low-resource, non-English domains. Expert validation is costly, LLM judge reliability and self-preference bia",
-      "whyItMatters": "Touches llm, reliability — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-02T05:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.8,
-      "tags": [
-        "llm",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-1k5rj19",
-      "title": "WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads",
-      "url": "https://arxiv.org/abs/2612.00754",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "semiconductor",
-      "summary": "arXiv:2612.00754v1 Announce Type: cross Abstract: A robot's data passes between DMA-capable devices and the software nodes that process it, and sits in DRAM in plaintext throughout, exposed to a compromised kernel or a rogue DMA device. Existing TEEs either shut devices out of pr",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-02T05:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.8,
-      "tags": [
-        "dram",
-        "kernel"
       ]
     },
     {
@@ -176,8 +304,8 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-11-30T16:38:57.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.8,
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 7.1,
       "tags": [
         "nand"
       ]
@@ -191,137 +319,11 @@
       "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted ",
       "whyItMatters": "Touches openai, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-01T21:53:09.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.6,
+      "fetchedAt": "2026-12-03T12:55:05.120Z",
+      "score": 6.9,
       "tags": [
         "openai",
         "python"
-      ]
-    },
-    {
-      "id": "sig-gv194e",
-      "title": "HPE CXL Memory Expansion Brings Refurbished DDR4 to ProLiant Gen12 and Gen13 Servers to Offset DDR5 Costs",
-      "url": "https://www.storagereview.com/news/hpe-cxl-memory-expansion-ddr4-proliant-gen12-gen13-hpe-recertified",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "HPE announced a Compute Express Link (CXL) memory expansion option today that lets select ProLiant Gen12 and Gen13 servers use refurbished or already-owned DDR4 memory, a response to high DDR5 costs. It arrives from HPE Financial Services (HPEFS) at HPE Discover Barcelona alongsi",
-      "whyItMatters": "CXL keeps redrawing the memory–storage boundary; where it lands decides which workloads stay on NVMe drives at all.",
-      "publishedAt": "2026-12-02T09:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.5,
-      "tags": [
-        "cxl"
-      ]
-    },
-    {
-      "id": "sig-irubv7",
-      "title": "Amazon EC2 C9a Enters Preview on 6th Gen AMD EPYC, With AWS Citing Up to 37% Faster CPU Inference",
-      "url": "https://www.storagereview.com/news/amazon-ec2-c9a-preview-6th-gen-amd-epyc-37-percent-faster-cpu-inference",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Amazon EC2 C9a instances have entered customer preview, bringing sixth-generation AMD EPYC processors to the compute-optimized family at AWS. AWS says C9a delivers up to 20% higher compute performance than the previous-generation C8a, with CPU-based AI inference up to 37% faster ",
-      "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-01T16:55:34.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1k5re3e",
-      "title": "CXL Is All You Need for Real-Time Quantum Error Correction",
-      "url": "https://arxiv.org/abs/2612.00193",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "systems",
-      "summary": "arXiv:2612.00193v1 Announce Type: cross Abstract: Quantum error correction turns a quantum computer into a distributed real-time system: every 1.0-3.2 $\\mu$s round, hundreds of controllers send syndromes to a set of decoders, and at a feed-forward point the outcome must reach its",
-      "whyItMatters": "CXL keeps redrawing the memory–storage boundary; where it lands decides which workloads stay on NVMe drives at all.",
-      "publishedAt": "2026-12-02T05:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.3,
-      "tags": [
-        "cxl"
-      ]
-    },
-    {
-      "id": "sig-1prpczi",
-      "title": "HPE AI Factory Adds a Vera CPU Tier for Agents, Hybrid Model Routing, and an X10000 Context Graph",
-      "url": "https://www.storagereview.com/news/hpe-ai-factory-nvidia-vera-cpu-tier-model-routing-x10000-context-graph",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "HPE has updated HPE AI Factory with NVIDIA with a CPU tier that runs agent tool calls on NVIDIA Vera processors, model routing that checks cost and policy before a request reaches a model, and a larger HPE Alletra Storage MP X10000 configuration that HPE says holds nearly 100PB i",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-iq6w5a",
-      "title": "Dell AI Data Platform Adds cuDF-Accelerated Spark and Trino, With Up to 5.84x Faster TPC-DS Runs in Dell Testing",
-      "url": "https://www.storagereview.com/news/dell-ai-data-platform-cudf-spark-trino-router-openshell-storage-authorization",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Dell is expanding GPU acceleration in two engines of the Dell AI Data Platform and has released a reference architecture that has its storage arrays check every data request an AI agent sends. The updates, announced at NVIDIA GTC DC, speed up the Spark jobs and SQL queries that p",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-1v2b8zc",
-      "title": "HPE Alletra Storage MP X10000 Context Graph: More Correct Answers From Agentic RAG at Up to 8.5x Fewer Tokens",
-      "url": "https://www.storagereview.com/review/hpe-alletra-storage-mp-x10000-context-graph-agentic-rag",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "HPE is moving a task AI agents struggle with, deciding which documents are worth reading, into the storage system that holds them. The data intelligence context graph on the HPE Alletra Storage MP X10000, announced today, organizes a bucket’s contents into a hierarchy of concepts",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-1wlveee",
-      "title": "sol1560/Captae (Rust) — trending new repo",
-      "url": "https://github.com/sol1560/Captae",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants · ★ 1729",
-      "whyItMatters": "Touches ai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-26T17:28:47Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "rust",
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-1dp8izr",
-      "title": "Kioxia’s high-speed direct-access GPU server drive",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/01/kioxias-high-speed-direct-access-gpu-server-drive/5313658",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "Touches kioxia — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-01T14:04:48.000Z",
-      "fetchedAt": "2026-12-02T10:40:06.020Z",
-      "score": 6.9,
-      "tags": [
-        "kioxia"
       ]
     }
   ]
