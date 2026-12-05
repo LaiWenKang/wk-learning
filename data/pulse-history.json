@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:44:49.401Z",
+  "updatedAt": "2026-12-05T13:49:37.804Z",
   "signals": [
     {
       "id": "sig-erhpz9",
@@ -10,7 +10,7 @@
       "summary": "The Micron 9650 PRO is the first PCIe Gen6 SSD to reach our lab, and it arrived alongside a server that can use it: the Dell PowerEdge R9825 on AMD EPYC Venice processors. In our FIO testing, the 7.68TB E3.S drive read sequentially at 27,185MB/s and peaked at 5.53 million 4K rand",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-04T18:36:54.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -29,7 +29,7 @@
       "summary": "Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance The post Kioxia XD8 E1.S 1.92TB SSD Review appeared first on ServeTheHome .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-03T21:35:58.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -48,13 +48,285 @@
       "summary": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-capacity QLC flash and serves as the storage layer for the VAST AI Operating Syste",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-02T16:24:39.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
       "score": 10,
       "tags": [
         "ssd",
         "qlc",
         "ai",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-19731hm",
+      "title": "Alice & Bob Joins HPE’s Quantum Scaling Alliance, Aiming Cat Qubits at HPE Cray Supercomputers",
+      "url": "https://www.storagereview.com/news/alice-bob-hpe-quantum-scaling-alliance-cat-qubits-cray-supercomputers",
+      "source": "StorageReview",
+      "category": "ai",
+      "summary": "Alice & Bob has joined the Quantum Scaling Alliance (QSA), the coalition HPE launched in 2025, and will work with HPE to explore connecting its cat-qubit quantum systems to HPE Cray supercomputers. The work covers HPE’s HPC, AI, networking, and storage capabilities, and it is exp",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-04T19:13:49.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-21j5b",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext",
+      "whyItMatters": "Touches claude, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-04T18:48:52.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7.5,
+      "tags": [
+        "claude",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1aeafu3",
+      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+      "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:04:06.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-18433am",
+      "title": "Accelerating High-Reliability PoL Converter Design",
+      "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance. The post Accelerating High-Reliability PoL Converter Design appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor, performance, reliability — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:01:32.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7.5,
+      "tags": [
+        "semiconductor",
+        "performance",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-12ofa99",
+      "title": "Chip Industry Week In Review",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS fo",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-04T08:01:46.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7.2,
+      "tags": [
+        "ai",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-50h7kl",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7.1,
+      "tags": [
+        "ai",
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1dq9xgj",
+      "title": "Samsung 500-layer 3D-NAND coming next year",
+      "url": "https://www.blocksandfiles.com/flash/2026/11/30/samsung-500-layer-3d-nand-coming-next-year/5313408",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-11-30T16:38:57.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 7,
+      "tags": [
+        "nand"
+      ]
+    },
+    {
+      "id": "sig-1b787rg",
+      "title": "sarvarbekabdupattoyev/dictator-win (Python) — trending new repo",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules. · ★ 756",
+      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T11:33:09Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.6,
+      "tags": [
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-omjpqq",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "26 points on Hacker News",
+      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-05T13:19:55Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "sig-yjixk2",
+      "title": "HPE’s X10000 context graph gives AI agents a place to look",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look-1/5312628",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "ai",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-xhm4fh",
+      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+      "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:06:29.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-7tb5t8",
+      "title": "Securing Ethernet All The Way To The Automotive Edge",
+      "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor, security — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:05:01.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "semiconductor",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1qftwrl",
+      "title": "The Peripheral Challenge Of Physical AI",
+      "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:03:36.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-2p8lcj",
+      "title": "Data Center Power Systems Become A Cybersecurity Battleground",
+      "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:02:58.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1lt4vr2",
+      "title": "Are Automobiles Physical AI?",
+      "url": "https://semiengineering.com/are-automobiles-physical-ai/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety. The post Are Automobiles Physical AI? appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-03T08:01:48.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-95uv0i",
+      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
+      "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish. The post Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-03T08:01:21.000Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.5,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1wh007x",
+      "title": "I'm Done Playing with My Python",
+      "url": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "5 points on Hacker News",
+      "whyItMatters": "Touches python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-05T11:21:20Z",
+      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "score": 6.4,
+      "tags": [
+        "python"
       ]
     },
     {
@@ -72,105 +344,6 @@
         "llm",
         "language model",
         "machine learning"
-      ]
-    },
-    {
-      "id": "sig-1aeafu3",
-      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-      "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-03T08:04:06.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-18433am",
-      "title": "Accelerating High-Reliability PoL Converter Design",
-      "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance. The post Accelerating High-Reliability PoL Converter Design appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, performance, reliability — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-03T08:01:32.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7.8,
-      "tags": [
-        "semiconductor",
-        "performance",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-19731hm",
-      "title": "Alice & Bob Joins HPE’s Quantum Scaling Alliance, Aiming Cat Qubits at HPE Cray Supercomputers",
-      "url": "https://www.storagereview.com/news/alice-bob-hpe-quantum-scaling-alliance-cat-qubits-cray-supercomputers",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Alice & Bob has joined the Quantum Scaling Alliance (QSA), the coalition HPE launched in 2025, and will work with HPE to explore connecting its cat-qubit quantum systems to HPE Cray supercomputers. The work covers HPE’s HPC, AI, networking, and storage capabilities, and it is exp",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-04T19:13:49.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-21j5b",
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext",
-      "whyItMatters": "Touches claude, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-04T18:48:52.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7.7,
-      "tags": [
-        "claude",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-12ofa99",
-      "title": "Chip Industry Week In Review",
-      "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS fo",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-04T08:01:46.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "hbm"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "github",
-        "security"
       ]
     },
     {
@@ -235,149 +408,6 @@
       "tags": [
         "ai",
         "career"
-      ]
-    },
-    {
-      "id": "sig-1dq9xgj",
-      "title": "Samsung 500-layer 3D-NAND coming next year",
-      "url": "https://www.blocksandfiles.com/flash/2026/11/30/samsung-500-layer-3d-nand-coming-next-year/5313408",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-11-30T16:38:57.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 7,
-      "tags": [
-        "nand"
-      ]
-    },
-    {
-      "id": "sig-1b787rg",
-      "title": "sarvarbekabdupattoyev/dictator-win (Python) — trending new repo",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules. · ★ 752",
-      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-03T11:33:09Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 6.9,
-      "tags": [
-        "ai",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-yjixk2",
-      "title": "HPE’s X10000 context graph gives AI agents a place to look",
-      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look-1/5312628",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-03T09:00:00.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 6.8,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-xhm4fh",
-      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-      "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-03T08:06:29.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 6.8,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-7tb5t8",
-      "title": "Securing Ethernet All The Way To The Automotive Edge",
-      "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, security — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-03T08:05:01.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 6.8,
-      "tags": [
-        "semiconductor",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1qftwrl",
-      "title": "The Peripheral Challenge Of Physical AI",
-      "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-03T08:03:36.000Z",
-      "fetchedAt": "2026-12-05T04:44:49.401Z",
-      "score": 6.8,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-2p8lcj",
-      "title": "Data Center Power Systems Become A Cybersecurity Battleground",
-      "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-03T08:02:58.000Z",
-      "fetchedAt": "2026-12-04T23:46:36.350Z",
-      "score": 6.9,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1lt4vr2",
-      "title": "Are Automobiles Physical AI?",
-      "url": "https://semiengineering.com/are-automobiles-physical-ai/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety. The post Are Automobiles Physical AI? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-03T08:01:48.000Z",
-      "fetchedAt": "2026-12-04T17:02:57.449Z",
-      "score": 7.1,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-95uv0i",
-      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
-      "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish. The post Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-03T08:01:21.000Z",
-      "fetchedAt": "2026-12-04T17:02:57.449Z",
-      "score": 7.1,
-      "tags": [
-        "ai",
-        "semiconductor"
       ]
     },
     {
@@ -1610,144 +1640,6 @@
       "publishedAt": "2026-11-28T17:53:02Z",
       "fetchedAt": "2026-11-28T21:24:05.577Z",
       "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1uk0lvm",
-      "title": "jjack: A CLI and TypeScript library to help jj users manage PR stacks on GitHub",
-      "url": "https://github.com/david-crespo/jjack",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "3 points on Hacker News",
-      "whyItMatters": "Touches typescript, github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-11-26T10:07:07Z",
-      "fetchedAt": "2026-11-28T13:40:24.956Z",
-      "score": 6.6,
-      "tags": [
-        "typescript",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1kbei1w",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "16 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-28T08:37:09Z",
-      "fetchedAt": "2026-11-28T13:40:24.956Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1f042ve",
-      "title": "Microsoft Ignite 2026: Azure Agents Can Now Change Resources Under Azure Policy, With 11,000 SRE Agents Running Inside Microsoft",
-      "url": "https://www.storagereview.com/news/microsoft-ignite-2026-azure-agentic-operations-arm-mcp-server-sre-agent",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Microsoft used Ignite 2026 to move Azure’s AI agents from reading infrastructure to changing it. The Azure Resource Manager (ARM) MCP Server, which already gave agents read access to more than 3,500 resource types, now lets them create, manage, and update resources, with each req",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-27T19:40:40.000Z",
-      "fetchedAt": "2026-11-28T13:40:24.956Z",
-      "score": 6,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-yv1bek",
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling and search policies, making the choice of decision strategy central to both tuni",
-      "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "fetchedAt": "2026-11-28T04:45:55.915Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-yv1dvh",
-      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
-      "url": "https://arxiv.org/abs/2611.33470",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2611.33470v1 Announce Type: new Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform un",
-      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "fetchedAt": "2026-11-28T04:45:55.915Z",
-      "score": 7.3,
-      "tags": [
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-gqgomi",
-      "title": "Claude silently added rules to ignore users skintone preferences in our app",
-      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "12 points on Hacker News",
-      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-28T03:55:15Z",
-      "fetchedAt": "2026-11-28T04:45:55.915Z",
-      "score": 6.5,
-      "tags": [
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-fnr4iq",
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "112 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-28T01:32:56Z",
-      "fetchedAt": "2026-11-28T04:45:55.915Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-7vkq19",
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "39 points on Hacker News",
-      "whyItMatters": "Touches coding agent — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-27T21:07:34Z",
-      "fetchedAt": "2026-11-28T04:45:55.915Z",
-      "score": 6.3,
-      "tags": [
-        "coding agent"
-      ]
-    },
-    {
-      "id": "sig-glg5pf",
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "49 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-27T20:23:14Z",
-      "fetchedAt": "2026-11-28T04:45:55.915Z",
-      "score": 6.3,
       "tags": [
         "ai"
       ]
