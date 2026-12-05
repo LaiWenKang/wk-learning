@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:49:37.804Z",
+  "updatedAt": "2026-12-05T21:33:50.110Z",
   "signals": [
     {
       "id": "sig-erhpz9",
@@ -10,7 +10,7 @@
       "summary": "The Micron 9650 PRO is the first PCIe Gen6 SSD to reach our lab, and it arrived alongside a server that can use it: the Dell PowerEdge R9825 on AMD EPYC Venice processors. In our FIO testing, the 7.68TB E3.S drive read sequentially at 27,185MB/s and peaked at 5.53 million 4K rand",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-04T18:36:54.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -29,7 +29,7 @@
       "summary": "Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance The post Kioxia XD8 E1.S 1.92TB SSD Review appeared first on ServeTheHome .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-03T21:35:58.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -48,13 +48,79 @@
       "summary": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-capacity QLC flash and serves as the storage layer for the VAST AI Operating Syste",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-02T16:24:39.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
       "score": 10,
       "tags": [
         "ssd",
         "qlc",
         "ai",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-11ktub4",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 399 # Comments: 234",
+      "whyItMatters": "Touches claude, anthropic, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-04T18:03:19.000Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 8.2,
+      "tags": [
+        "claude",
+        "anthropic",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-17wkn17",
+      "title": "rinbayconra1977/mit-institute-free-ai-api — trending new repo",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. · ★ 874",
+      "whyItMatters": "Touches ai, claude, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-04T15:01:52Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 8.2,
+      "tags": [
+        "ai",
+        "claude",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-p8vw9j",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s",
+      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7.9,
+      "tags": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-14jm4fm",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "615 points on Hacker News",
+      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T17:22:31Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7.9,
+      "tags": [
+        "anthropic",
+        "openai"
       ]
     },
     {
@@ -66,8 +132,8 @@
       "summary": "Alice & Bob has joined the Quantum Scaling Alliance (QSA), the coalition HPE launched in 2025, and will work with HPE to explore connecting its cat-qubit quantum systems to HPE Cray supercomputers. The work covers HPE’s HPC, AI, networking, and storage capabilities, and it is exp",
       "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-04T19:13:49.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7.3,
       "tags": [
         "ai",
         "storage"
@@ -82,8 +148,8 @@
       "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext",
       "whyItMatters": "Touches claude, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-04T18:48:52.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7.3,
       "tags": [
         "claude",
         "llm"
@@ -98,8 +164,8 @@
       "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-03T08:04:06.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7.3,
       "tags": [
         "ai",
         "semiconductor",
@@ -115,8 +181,8 @@
       "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance. The post Accelerating High-Reliability PoL Converter Design appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, performance, reliability — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-03T08:01:32.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7.3,
       "tags": [
         "semiconductor",
         "performance",
@@ -132,8 +198,8 @@
       "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS fo",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-04T08:01:46.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 7.2,
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7,
       "tags": [
         "ai",
         "hbm"
@@ -148,8 +214,8 @@
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 7.1,
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 7,
       "tags": [
         "ai",
         "github",
@@ -165,10 +231,100 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-11-30T16:38:57.000Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
       "score": 7,
       "tags": [
         "nand"
+      ]
+    },
+    {
+      "id": "sig-pgteh8",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "88 points on Hacker News",
+      "whyItMatters": "Touches anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T20:43:01Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 6.5,
+      "tags": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-7hbnow",
+      "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
+      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+      "source": "ServeTheHome",
+      "category": "ai",
+      "summary": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market The post Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster appe",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T18:00:01.000Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-3v62wb",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "235 points on Hacker News",
+      "whyItMatters": "Touches coding agent — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T15:38:36Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 6.3,
+      "tags": [
+        "coding agent"
+      ]
+    },
+    {
+      "id": "sig-1gu4ocs",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "85 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T14:23:49Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 6.3,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1q8f6kz",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "74 points on Hacker News",
+      "whyItMatters": "Touches machine learning — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T13:36:57Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 6.3,
+      "tags": [
+        "machine learning"
+      ]
+    },
+    {
+      "id": "sig-omjpqq",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "188 points on Hacker News",
+      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-05T13:19:55Z",
+      "fetchedAt": "2026-12-05T21:33:50.110Z",
+      "score": 6.3,
+      "tags": [
+        "rust"
       ]
     },
     {
@@ -185,21 +341,6 @@
       "tags": [
         "ai",
         "python"
-      ]
-    },
-    {
-      "id": "sig-omjpqq",
-      "title": "Why not rewrite ESLint in Rust?",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "26 points on Hacker News",
-      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-05T13:19:55Z",
-      "fetchedAt": "2026-12-05T13:49:37.804Z",
-      "score": 6.5,
-      "tags": [
-        "rust"
       ]
     },
     {
@@ -1627,21 +1768,6 @@
       "score": 6.1,
       "tags": [
         "llm"
-      ]
-    },
-    {
-      "id": "sig-s0xird",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "373 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-28T17:53:02Z",
-      "fetchedAt": "2026-11-28T21:24:05.577Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
       ]
     }
   ]
