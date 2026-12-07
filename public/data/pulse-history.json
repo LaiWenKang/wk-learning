@@ -1,25 +1,6 @@
 {
-  "updatedAt": "2026-12-07T01:14:51.679Z",
+  "updatedAt": "2026-12-07T09:53:24.783Z",
   "signals": [
-    {
-      "id": "sig-erhpz9",
-      "title": "Micron 9650 PRO First Look: 27GB/s Reads and 5.5 Million IOPS From the First PCIe Gen6 SSD in Our Lab",
-      "url": "https://www.storagereview.com/review/micron-9650-pro-first-look",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "The Micron 9650 PRO is the first PCIe Gen6 SSD to reach our lab, and it arrived alongside a server that can use it: the Dell PowerEdge R9825 on AMD EPYC Venice processors. In our FIO testing, the 7.68TB E3.S drive read sequentially at 27,185MB/s and peaked at 5.53 million 4K rand",
-      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
-      "publishedAt": "2026-12-04T18:36:54.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "pcie",
-        "gen6",
-        "e3.s",
-        "micron"
-      ]
-    },
     {
       "id": "sig-9e8ui0",
       "title": "Kioxia XD8 E1.S 1.92TB SSD Review",
@@ -29,7 +10,7 @@
       "summary": "Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance The post Kioxia XD8 E1.S 1.92TB SSD Review appeared first on ServeTheHome .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-03T21:35:58.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -48,7 +29,7 @@
       "summary": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-capacity QLC flash and serves as the storage layer for the VAST AI Operating Syste",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-02T16:24:39.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -58,16 +39,181 @@
       ]
     },
     {
+      "id": "sig-erhpz9",
+      "title": "Micron 9650 PRO First Look: 27GB/s Reads and 5.5 Million IOPS From the First PCIe Gen6 SSD in Our Lab",
+      "url": "https://www.storagereview.com/review/micron-9650-pro-first-look",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "The Micron 9650 PRO is the first PCIe Gen6 SSD to reach our lab, and it arrived alongside a server that can use it: the Dell PowerEdge R9825 on AMD EPYC Venice processors. In our FIO testing, the 7.68TB E3.S drive read sequentially at 27,185MB/s and peaked at 5.53 million 4K rand",
+      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
+      "publishedAt": "2026-12-04T18:36:54.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 9.7,
+      "tags": [
+        "ssd",
+        "pcie",
+        "gen6",
+        "e3.s",
+        "micron"
+      ]
+    },
+    {
+      "id": "sig-1k5wsyl",
+      "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+      "url": "https://arxiv.org/abs/2612.07261",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.07261v1 Announce Type: new Abstract: Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so f",
+      "whyItMatters": "Touches ai, llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 8.9,
+      "tags": [
+        "ai",
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1k5wtuv",
+      "title": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
+      "url": "https://arxiv.org/abs/2612.07388",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.07388v1 Announce Type: new Abstract: Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of cap",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 8.9,
+      "tags": [
+        "llm",
+        "language model",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-1mlsw6a",
+      "title": "Speculative Decoding In AI Chips",
+      "url": "https://semiengineering.com/speculative-decoding-in-ai-chips/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T08:01:49.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-10zthbn",
+      "title": "What Happened To High-Level Synthesis?",
+      "url": "https://semiengineering.com/what-happened-to-high-level-synthesis/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first? The post What Happened To High-Level Synthesis? appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T08:01:02.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1bfj9nl",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in th",
+      "whyItMatters": "Touches claude, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "claude",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1k5w24i",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deploy",
+      "whyItMatters": "Touches llm, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-1k5w24j",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising de",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1k5w6bo",
+      "title": "Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models",
+      "url": "https://arxiv.org/abs/2612.06881",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "programming",
+      "summary": "arXiv:2612.06881v1 Announce Type: new Abstract: Large language models (LLMs) can optimize code by identifying inefficient operations and generating faster alternatives. Scalene, a Python performance profiler, identifies costly operations by showing where execution time is spent. ",
+      "whyItMatters": "Touches python, performance — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "python",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k5wryw",
+      "title": "Low-Complexity Partially Parallel LCH-FFT Architectures for Reed-Solomon Coding",
+      "url": "https://arxiv.org/abs/2612.07103",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "systems",
+      "summary": "arXiv:2612.07103v1 Announce Type: new Abstract: Reed-Solomon (RS) codes are widely used for error and erasure correction in communication and storage systems. The Lin-Chung-Han fast Fourier transform (LCH-FFT) reduces RS encoding and decoding complexity through fast polynomial ev",
+      "whyItMatters": "Touches storage, communication — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.9,
+      "tags": [
+        "storage",
+        "communication"
+      ]
+    },
+    {
       "id": "sig-j477rd",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "Hacker News (front page)",
       "category": "ai",
-      "summary": "97 points on Hacker News",
+      "summary": "413 points on Hacker News",
       "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-06T22:53:09Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.7,
       "tags": [
         "claude",
         "anthropic"
@@ -79,31 +225,15 @@
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. · ★ 1576",
+      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. · ★ 1581",
       "whyItMatters": "Touches ai, claude, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-04T15:18:15Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
-      "score": 7.4,
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7.2,
       "tags": [
         "ai",
         "claude",
         "python"
-      ]
-    },
-    {
-      "id": "sig-p8vw9j",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s",
-      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-05T18:13:53.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
-      "score": 7.1,
-      "tags": [
-        "anthropic",
-        "openai"
       ]
     },
     {
@@ -115,12 +245,90 @@
       "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-03T08:04:06.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
       "score": 7,
       "tags": [
         "ai",
         "semiconductor",
         "performance"
+      ]
+    },
+    {
+      "id": "sig-50h7kl",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1dq9xgj",
+      "title": "Samsung 500-layer 3D-NAND coming next year",
+      "url": "https://www.blocksandfiles.com/flash/2026/11/30/samsung-500-layer-3d-nand-coming-next-year/5313408",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-11-30T16:38:57.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 7,
+      "tags": [
+        "nand"
+      ]
+    },
+    {
+      "id": "sig-p8vw9j",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s",
+      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 6.9,
+      "tags": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-1k5w1yz",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revisi",
+      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 6.4,
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1k5w1z3",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on wh",
+      "whyItMatters": "Touches language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "fetchedAt": "2026-12-07T09:53:24.783Z",
+      "score": 6.4,
+      "tags": [
+        "language model"
       ]
     },
     {
@@ -138,38 +346,6 @@
         "semiconductor",
         "performance",
         "reliability"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1dq9xgj",
-      "title": "Samsung 500-layer 3D-NAND coming next year",
-      "url": "https://www.blocksandfiles.com/flash/2026/11/30/samsung-500-layer-3d-nand-coming-next-year/5313408",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-11-30T16:38:57.000Z",
-      "fetchedAt": "2026-12-07T01:14:51.679Z",
-      "score": 7,
-      "tags": [
-        "nand"
       ]
     },
     {
@@ -1696,181 +1872,6 @@
       "score": 6.4,
       "tags": [
         "llm"
-      ]
-    },
-    {
-      "id": "sig-rg15tv",
-      "title": "A Link Is Not Architecture: Why Multi-Die Systems Need More Than Die-to-Die Connectivity",
-      "url": "https://semiengineering.com/a-link-is-not-architecture-why-multi-die-systems-need-more-than-die-to-die-connectivity/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Maintaining consistent communication behavior, integration, and security across configurations. The post A Link Is Not Architecture: Why Multi-Die Systems Need More Than Die-to-Die Connectivity appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, communication, security — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-11-24T08:03:55.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 7,
-      "tags": [
-        "semiconductor",
-        "communication",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-ad21jk",
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "67 points on Hacker News",
-      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-29T23:39:37Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6.5,
-      "tags": [
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-u3hxnv",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "158 points on Hacker News",
-      "whyItMatters": "Touches anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-29T19:54:02Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6.4,
-      "tags": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-hgtwx5",
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostens",
-      "whyItMatters": "Touches ai, claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-26T15:09:31.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-iwjv2e",
-      "title": "Art of play in the age of AI",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-11-25T16:00:00.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1hrv0am",
-      "title": "alesha-pro/llm.asm (Python) — trending new repo",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. · ★ 3718",
-      "whyItMatters": "Touches llm, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-25T07:28:51Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "llm",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-18kfpj0",
-      "title": "Why AI Struggles To Reuse Chip Designs",
-      "url": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-11-24T08:11:47.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1s3h1dt",
-      "title": "AI Can Read The Code, But Can It Understand The Chip?",
-      "url": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Eng",
-      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-11-24T08:11:31.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-8664r1",
-      "title": "How Can AI Build Faster And Better Silicon For Physical AI?",
-      "url": "https://semiengineering.com/how-can-ai-build-faster-and-better-silicon-for-physical-ai/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Shortening the path from design intent to verified implementation could put custom silicon within reach of more teams. The post How Can AI Build Faster And Better Silicon For Physical AI? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-24T08:04:22.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-rto9zg",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports",
-      "whyItMatters": "Touches ai, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-11-17T18:29:29.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1tcg1y3",
-      "title": "GitHub availability report: October 2026",
-      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-11-13T00:20:16.000Z",
-      "fetchedAt": "2026-11-30T01:15:49.985Z",
-      "score": 6,
-      "tags": [
-        "github",
-        "performance"
       ]
     }
   ]
