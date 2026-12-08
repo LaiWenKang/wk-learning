@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-08T08:37:35.409Z",
+  "generatedAt": "2026-12-08T20:54:57.799Z",
   "signals": [
+    {
+      "id": "sig-mxihh0",
+      "title": "MiniMax Open-Sources MFlashKV, a GPU-Driven NVMe Engine That Serves KV Cache From SSDs at All-HBM Latency",
+      "url": "https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd",
+      "source": "StorageReview",
+      "category": "systems",
+      "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-08T16:41:42.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "nvme",
+        "hbm",
+        "storage"
+      ]
+    },
     {
       "id": "sig-9e8ui0",
       "title": "Kioxia XD8 E1.S 1.92TB SSD Review",
@@ -10,7 +28,7 @@
       "summary": "Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance The post Kioxia XD8 E1.S 1.92TB SSD Review appeared first on ServeTheHome .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-03T21:35:58.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -18,40 +36,6 @@
         "gen5",
         "e1.s",
         "kioxia"
-      ]
-    },
-    {
-      "id": "sig-ywsuye",
-      "title": "Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L Bays and Dual AMD EPYC Canisters",
-      "url": "https://www.storagereview.com/news/supermicro-vast-data-dbox-2-95pb-1u-e1l-all-flash",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Supermicro has announced a 1U all-flash DBox co-designed with VAST Data that holds 2.95PB of raw capacity across 32 E1.L SSD bays. The dual-node system combines storage-class memory (SCM) with high-capacity QLC flash and serves as the storage layer for the VAST AI Operating Syste",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-02T16:24:39.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "qlc",
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-8p9jwk",
-      "title": "SK hynix and the charged Solidigm trap",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/07/sk-hynix-and-the-charged-solidigm-trap/5315027",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "Touches solidigm, sk hynix — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-07T14:57:48.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 9.5,
-      "tags": [
-        "solidigm",
-        "sk hynix"
       ]
     },
     {
@@ -63,7 +47,7 @@
       "summary": "The Micron 9650 PRO is the first PCIe Gen6 SSD to reach our lab, and it arrived alongside a server that can use it: the Dell PowerEdge R9825 on AMD EPYC Venice processors. In our FIO testing, the 7.68TB E3.S drive read sequentially at 27,185MB/s and peaked at 5.53 million 4K rand",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-04T18:36:54.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -71,6 +55,122 @@
         "gen6",
         "e3.s",
         "micron"
+      ]
+    },
+    {
+      "id": "sig-8p9jwk",
+      "title": "SK hynix and the charged Solidigm trap",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/07/sk-hynix-and-the-charged-solidigm-trap/5315027",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "Touches solidigm, sk hynix — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-07T14:57:48.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 9.2,
+      "tags": [
+        "solidigm",
+        "sk hynix"
+      ]
+    },
+    {
+      "id": "sig-gstw4d",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "whyItMatters": "Touches claude, anthropic, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-08T19:17:25.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 9,
+      "tags": [
+        "claude",
+        "anthropic",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1lkxihp",
+      "title": "Ceres Photonic AI Chips Emerge From Stealth With a $65 Million Series A and a 256×256 Matrix Processor",
+      "url": "https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor",
+      "source": "StorageReview",
+      "category": "ai",
+      "summary": "Ceres, the photonic computing startup formerly known as Opticore, emerged from stealth today with a $65 million Series A to build silicon photonic chips for AI inference. Maverick Silicon led the round, with Sequoia, Micron Technology, and J&M Copper Beech participating alongside",
+      "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-08T16:28:32.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 8.9,
+      "tags": [
+        "micron",
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1k5xmfa",
+      "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
+      "url": "https://arxiv.org/abs/2612.08485",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.08485v1 Announce Type: new Abstract: When an AI agent fails, developers need the step that caused the failure, not where it became visible. Debugging tools pair cheap rules with a costly large language model (LLM) judge, but when to trust the judge is usually an untest",
+      "whyItMatters": "Touches ai, llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 8.6,
+      "tags": [
+        "ai",
+        "llm",
+        "language model",
+        "debugging"
+      ]
+    },
+    {
+      "id": "sig-xjnzuz",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source": "Hacker News Best",
+      "category": "systems",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 353 # Comments: 117",
+      "whyItMatters": "Touches linux, kernel, security — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-07T21:20:41.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 8.3,
+      "tags": [
+        "linux",
+        "kernel",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1vgl584",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-08T20:06:26.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 8,
+      "tags": [
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-153pe1r",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It ",
+      "whyItMatters": "Touches ai, career — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-08T14:25:02.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "career"
       ]
     },
     {
@@ -82,8 +182,8 @@
       "summary": "Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified. The post Photonics Qualification Faces High-Volume Test appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, performance — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-08T08:03:54.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 8,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
       "tags": [
         "semiconductor",
         "performance"
@@ -98,8 +198,8 @@
       "summary": "Machine learning analytics enables better outlier detection and data connections in test insertions and in the field. The post New Frontiers In Multimodal Analytics appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches machine learning, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T08:02:25.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 8,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
       "tags": [
         "machine learning",
         "semiconductor"
@@ -114,8 +214,8 @@
       "summary": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment. The post Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T08:02:23.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 8,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
       "tags": [
         "ai",
         "semiconductor"
@@ -130,43 +230,91 @@
       "summary": "Natural language processing captures engineering intent, AI does the work, engineers own the decisions The post Agentic AI Accelerates Test And Data Analytics appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T08:01:23.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 8,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
       "tags": [
         "ai",
         "semiconductor"
       ]
     },
     {
-      "id": "sig-1k5w24i",
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
-      "url": "https://arxiv.org/abs/2612.06384",
+      "id": "sig-1k5xkla",
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "url": "https://arxiv.org/abs/2612.08225",
       "source": "arXiv cs.AI (new submissions)",
       "category": "ai",
-      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deploy",
-      "whyItMatters": "Touches llm, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite wh",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T05:00:00.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
       "tags": [
-        "llm",
-        "reliability"
+        "claude",
+        "anthropic"
       ]
     },
     {
-      "id": "sig-1k5w24j",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "url": "https://arxiv.org/abs/2612.06385",
+      "id": "sig-1k5xklc",
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "url": "https://arxiv.org/abs/2612.08227",
       "source": "arXiv cs.AI (new submissions)",
       "category": "ai",
-      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising de",
+      "summary": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a",
       "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T05:00:00.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
       "tags": [
         "llm",
         "language model"
+      ]
+    },
+    {
+      "id": "sig-1k5ybl2",
+      "title": "Towards Reliable Evaluation of AI Systems for Code",
+      "url": "https://arxiv.org/abs/2612.09169",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.09169v1 Announce Type: new Abstract: AI systems for code, from large language models (LLMs) to autonomous agents, are increasingly used in software development. As these systems take on more software engineering tasks, evaluation becomes essential to assess their relia",
+      "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "sig-1k5yc9n",
+      "title": "Cache Prefetching for ML-Relevant DSP Kernels: A Trace-Driven Characterization",
+      "url": "https://arxiv.org/abs/2612.09203",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.09203v1 Announce Type: new Abstract: Similar prefetching performance need not require similar prefetch activity in CPU-executed computational kernels relevant to machine learning (ML). In a fixed, trace-driven matrix-multiplication pilot, L1D IPCP and Berti achieve 0.9",
+      "whyItMatters": "Touches machine learning, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
+      "tags": [
+        "machine learning",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k5ychz",
+      "title": "Beyond the Binary: A Critical Review and a Proposed Decision Framework for CISC and RISC Architectures in the Heterogeneous Computing Era",
+      "url": "https://arxiv.org/abs/2612.09296",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "programming",
+      "summary": "arXiv:2612.09296v1 Announce Type: new Abstract: The CISC/RISC distinction continues to be a key part of computer-architecture education and application, but their ability to accurately predict performance, energy efficiency, and security in high-performance applications is now be",
+      "whyItMatters": "Touches performance, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.6,
+      "tags": [
+        "performance",
+        "security"
       ]
     },
     {
@@ -178,153 +326,11 @@
       "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two bigges",
       "whyItMatters": "Touches openai, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-07T23:57:32.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.8,
+      "fetchedAt": "2026-12-08T20:54:57.799Z",
+      "score": 7.4,
       "tags": [
         "openai",
         "llm"
-      ]
-    },
-    {
-      "id": "sig-1c7uneo",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "34 points on Hacker News",
-      "whyItMatters": "Touches claude code, claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-07T23:38:36Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.8,
-      "tags": [
-        "claude code",
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-xjnzuz",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "262 points on Hacker News",
-      "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-07T21:20:41Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.7,
-      "tags": [
-        "linux",
-        "kernel"
-      ]
-    },
-    {
-      "id": "sig-1mlsw6a",
-      "title": "Speculative Decoding In AI Chips",
-      "url": "https://semiengineering.com/speculative-decoding-in-ai-chips/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-07T08:01:49.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-10zthbn",
-      "title": "What Happened To High-Level Synthesis?",
-      "url": "https://semiengineering.com/what-happened-to-high-level-synthesis/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first? The post What Happened To High-Level Synthesis? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-07T08:01:02.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1bfj9nl",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in th",
-      "whyItMatters": "Touches claude, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-07T05:33:18.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7.2,
-      "tags": [
-        "claude",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1ywh6mo",
-      "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
-      "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions. The post Extending Advanced Inspection and Metrology Into Front-End Process Control appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-08T08:06:41.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 6.5,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1run22m",
-      "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
-      "url": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control. The post Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology appeared first on Semiconductor E",
-      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-08T08:04:45.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 6.5,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-w6piil",
-      "title": "Beyond The Silicon Age: Part 1",
-      "url": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "How advanced manufacturing technologies are challenging traditional semiconductor production. The post Beyond The Silicon Age: Part 1 appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-08T08:01:36.000Z",
-      "fetchedAt": "2026-12-08T08:37:35.409Z",
-      "score": 6.5,
-      "tags": [
-        "semiconductor"
       ]
     }
   ]
