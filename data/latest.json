@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:18:38.197Z",
+  "generatedAt": "2026-12-10T08:20:18.605Z",
   "signals": [
     {
       "id": "sig-mxihh0",
@@ -10,7 +10,7 @@
       "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-08T16:41:42.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -20,20 +20,21 @@
       ]
     },
     {
-      "id": "sig-ohpp64",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "118 points on Hacker News",
-      "whyItMatters": "Touches claude, anthropic, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T17:06:21Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
+      "id": "sig-1k6jzb2",
+      "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+      "url": "https://arxiv.org/abs/2612.14543",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "semiconductor",
+      "summary": "arXiv:2612.14543v1 Announce Type: new Abstract: Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM. Sparse attention reduces decode-time KV-read bandwidth demand by accessing only a small subset of historica",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
       "score": 8.9,
       "tags": [
-        "claude",
-        "anthropic",
-        "security"
+        "llm",
+        "dram",
+        "hbm",
+        "storage"
       ]
     },
     {
@@ -45,8 +46,8 @@
       "summary": "Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget The post Rethinking Humanoid Control appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-09T08:02:43.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 8.3,
       "tags": [
         "ai",
         "semiconductor",
@@ -62,8 +63,8 @@
       "summary": "How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-09T08:02:34.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 8.3,
       "tags": [
         "ai",
         "semiconductor",
@@ -79,30 +80,12 @@
       "summary": "Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, performance — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-09T08:01:16.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 8.3,
       "tags": [
         "ai",
         "semiconductor",
         "performance"
-      ]
-    },
-    {
-      "id": "sig-1k6ichk",
-      "title": "Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist",
-      "url": "https://arxiv.org/abs/2612.12143",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.12143v1 Announce Type: new Abstract: Engineers at Ciena diagnose slow and stuck programs from Linux kernel traces. Reading a trace takes expertise, and a trace is far too large and too interleaved for a large language model (LLM) to read: a model that sees only part of",
-      "whyItMatters": "Touches llm, language model, linux — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.6,
-      "tags": [
-        "llm",
-        "language model",
-        "linux",
-        "kernel"
       ]
     },
     {
@@ -114,8 +97,8 @@
       "summary": "",
       "whyItMatters": "Touches solidigm, sk hynix — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-07T14:57:48.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.5,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 8.2,
       "tags": [
         "solidigm",
         "sk hynix"
@@ -130,12 +113,92 @@
       "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis",
       "whyItMatters": "Touches claude, anthropic, security — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T19:17:25.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.3,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 8,
       "tags": [
         "claude",
         "anthropic",
         "security"
+      ]
+    },
+    {
+      "id": "sig-1k6jv25",
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "url": "https://arxiv.org/abs/2612.14029",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances.",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1k6jv8b",
+      "title": "Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation",
+      "url": "https://arxiv.org/abs/2612.14090",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.14090v1 Announce Type: new Abstract: Artificial Intelligence (AI)-assisted software development is rapidly changing how code is written and reviewed. High Energy Physics (HEP) and Nuclear Physics (NP) can benefit from productivity gains similar to those seen in industr",
+      "whyItMatters": "Touches ai, productivity — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sig-1k6k1q9",
+      "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+      "url": "https://arxiv.org/abs/2612.14807",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.14807v1 Announce Type: new Abstract: AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system sp",
+      "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "sig-1k6j9c3",
+      "title": "Can LLMs Survive Analog In-Memory Computing Without Retraining?",
+      "url": "https://arxiv.org/abs/2612.13774",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.13774v1 Announce Type: new Abstract: Analog in-memory computing (AIMC) could cut the energy of large language model (LLM) inference by computing matrix-vector products inside memory arrays, but its arithmetic is noisy, and whether a published checkpoint can be programm",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1k6j9dt",
+      "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+      "url": "https://arxiv.org/abs/2612.13790",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.13790v1 Announce Type: new Abstract: Low-bit Key-Value (KV) caches alleviate storage pressure in long-context LLM serving. NVFP4 pairs 4-bit payloads with hierarchical scales, but costly dequantization on Hopper can offset its bandwidth savings. We present BiTonic, an ",
+      "whyItMatters": "Touches llm, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "storage"
       ]
     },
     {
@@ -147,11 +210,59 @@
       "summary": "Ceres, the photonic computing startup formerly known as Opticore, emerged from stealth today with a $65 million Series A to build silicon photonic chips for AI inference. Maverick Silicon led the round, with Sequoia, Micron Technology, and J&M Copper Beech participating alongside",
       "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-08T16:28:32.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 8.3,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.9,
       "tags": [
         "micron",
         "ai"
+      ]
+    },
+    {
+      "id": "sig-nm79y0",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.8,
+      "tags": [
+        "github",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-18oxr1p",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source": "Simon Willison's Weblog",
+      "category": "programming",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provid",
+      "whyItMatters": "Touches openai, javascript — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-09T22:49:53.000Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.7,
+      "tags": [
+        "openai",
+        "javascript"
+      ]
+    },
+    {
+      "id": "sig-17lw6t3",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "134 points on Hacker News",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-09T21:50:25Z",
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.7,
+      "tags": [
+        "claude",
+        "anthropic"
       ]
     },
     {
@@ -163,8 +274,8 @@
       "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
       "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.6,
       "tags": [
         "github",
         "security"
@@ -179,8 +290,8 @@
       "summary": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Cloud Foundation 9 on Ama",
       "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-09T15:30:40.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.5,
       "tags": [
         "ai",
         "storage"
@@ -195,8 +306,8 @@
       "summary": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-09T08:03:20.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.3,
       "tags": [
         "ai",
         "semiconductor"
@@ -211,121 +322,11 @@
       "summary": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. The post Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-09T08:01:37.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-10T08:20:18.605Z",
+      "score": 7.3,
       "tags": [
         "ai",
         "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-n9qnon",
-      "title": "Accelerate Semiconductor IP Verification with Agentic AI",
-      "url": "https://semiengineering.com/accelerate-semiconductor-ip-verification-with-agentic-ai/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "How to move from AI assistance to autonomous flows. The post Accelerate Semiconductor IP Verification with Agentic AI appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T08:01:12.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1k6hqlb",
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute ach",
-      "whyItMatters": "Touches ai, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.6,
-      "tags": [
-        "ai",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1k6hpur",
-      "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
-      "url": "https://arxiv.org/abs/2612.11767",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.11767v1 Announce Type: new Abstract: Testing the replies of tool-using LLM agents is not enough. An agent may say it refused a request yet still send the email, or report success while leaving a ledger only partly updated. We present the Agentic AI Test Checklist, an o",
-      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.6,
-      "tags": [
-        "ai",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1k6hqo4",
-      "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
-      "url": "https://arxiv.org/abs/2612.11858",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.11858v1 Announce Type: new Abstract: Large language model (LLM)-based coding agents undertake software-development tasks through interactions with repositories, tools, and execution environments. Their trustworthiness concerns both the resulting software and the develo",
-      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.6,
-      "tags": [
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1k6ihl2",
-      "title": "AUTOPERF: Automated Construction of Attributable Cycle-Level CPU Performance Models from RTL",
-      "url": "https://arxiv.org/abs/2612.12769",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.12769v1 Announce Type: new Abstract: Cycle-level performance models must remain aligned with RTL to guide iterative processor design. Recent LLM-based approaches automate this alignment through simulator edits selected by aggregate cycle error, where no step anchors an",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.6,
-      "tags": [
-        "llm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1mt6uqh",
-      "title": "Penguin SMART CXL-8F2W-D4 Puts Up to 1TB of Reused DDR4 on an Eight-DIMM CXL 2.0 Card",
-      "url": "https://www.storagereview.com/news/penguin-smart-cxl-8f2w-d4-ddr4-cxl-add-in-card",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Penguin Solutions has introduced the SMART CXL-8F2W-D4, a CXL add-in card that lets servers with CXL 2.0 support use up to eight DDR4 RDIMMs, and as much as 1TB, as additional memory. The card is built on a Marvell Structera X controller and is paired with a Penguin program that ",
-      "whyItMatters": "CXL keeps redrawing the memory–storage boundary; where it lands decides which workloads stay on NVMe drives at all.",
-      "publishedAt": "2026-12-09T16:03:50.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.4,
-      "tags": [
-        "cxl"
-      ]
-    },
-    {
-      "id": "sig-1akdd1b",
-      "title": "Cohesity Photon Puts 430TB of QLC Flash in 1U With the CX10K and Claims Up to 20x Faster Recovery",
-      "url": "https://www.storagereview.com/news/cohesity-photon-cx10k-qlc-accelerator-430tb-1u",
-      "source": "StorageReview",
-      "category": "systems",
-      "summary": "Cohesity has announced Photon, a cyber resilience solution that pairs the new CX10K all-flash appliance with QLC Accelerator, a patent-pending software feature in Cohesity Data Cloud. Each 1U CX10K node holds about 430TB of raw QLC flash, and Cohesity says the combination restore",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-09T15:47:04.000Z",
-      "fetchedAt": "2026-12-09T19:18:38.197Z",
-      "score": 7.4,
-      "tags": [
-        "qlc"
       ]
     }
   ]
