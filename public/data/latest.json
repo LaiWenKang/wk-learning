@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:10:34.144Z",
+  "generatedAt": "2026-12-12T08:46:33.773Z",
   "signals": [
     {
       "id": "sig-mxihh0",
@@ -10,7 +10,7 @@
       "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-08T16:41:42.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -20,20 +20,67 @@
       ]
     },
     {
-      "id": "sig-1k6kubj",
-      "title": "FerroLens: Detecting Flawed Safety Comments and Resulting Soundness Bugs in Rust-for-Linux",
-      "url": "https://arxiv.org/abs/2612.15912",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "systems",
-      "summary": "arXiv:2612.15912v1 Announce Type: cross Abstract: The Rust language's type system and ownership model guarantee memory safety, eliminating many classes of bugs at compile time. As a result, Rust is being adopted in critical system software, including the Linux kernel, which now s",
-      "whyItMatters": "Touches rust, linux, kernel — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 8.7,
+      "id": "sig-8p9jwk",
+      "title": "SK hynix and the charged Solidigm trap",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/07/sk-hynix-and-the-charged-solidigm-trap/5315027",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "Touches solidigm, sk hynix — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-07T14:57:48.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 8,
       "tags": [
-        "rust",
-        "linux",
-        "kernel"
+        "solidigm",
+        "sk hynix"
+      ]
+    },
+    {
+      "id": "sig-1k6ktos",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the a",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1k6kuas",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "url": "https://arxiv.org/abs/2612.15908",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign ",
+      "whyItMatters": "Touches ai, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1bfjhoj",
+      "title": "IDC says enterprise storage is booming atop an AI surge",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/11/idc-says-enterprise-storage-is-booming-atop-an-ai-surge/5316121",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T20:52:38.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.7,
+      "tags": [
+        "ai",
+        "storage"
       ]
     },
     {
@@ -45,8 +92,8 @@
       "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-10T08:08:02.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 8.1,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.6,
       "tags": [
         "ai",
         "semiconductor",
@@ -62,8 +109,8 @@
       "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, storage, performance — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-10T08:01:36.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 8.1,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.6,
       "tags": [
         "semiconductor",
         "storage",
@@ -79,107 +126,27 @@
       "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-10T08:01:28.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 8.1,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.6,
       "tags": [
         "pcie",
         "semiconductor"
       ]
     },
     {
-      "id": "sig-8p9jwk",
-      "title": "SK hynix and the charged Solidigm trap",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/07/sk-hynix-and-the-charged-solidigm-trap/5315027",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "Touches solidigm, sk hynix — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-07T14:57:48.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 8,
-      "tags": [
-        "solidigm",
-        "sk hynix"
-      ]
-    },
-    {
-      "id": "sig-1k6ktos",
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "url": "https://arxiv.org/abs/2612.15898",
-      "source": "arXiv cs.AI (new submissions)",
+      "id": "sig-4s80iw",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "Hacker News Best",
       "category": "ai",
-      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the a",
-      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.7,
-      "tags": [
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1k6kuas",
-      "title": "Can Weight-Space Programming Misalign LLMs?",
-      "url": "https://arxiv.org/abs/2612.15908",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign ",
-      "whyItMatters": "Touches ai, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.7,
+      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1117 # Comments: 195",
+      "whyItMatters": "Touches ai, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7.2,
       "tags": [
         "ai",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1k6leox",
-      "title": "UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding",
-      "url": "https://arxiv.org/abs/2612.16094",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "programming",
-      "summary": "arXiv:2612.16094v1 Announce Type: new Abstract: Evaluating agentic software engineering requires measuring how engineers specify goals, coordinate agents, and verify results, not just the code an agent generates. Functional progress, perceived effort, and tracking concurrent work",
-      "whyItMatters": "Touches software engineering, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.7,
-      "tags": [
-        "software engineering",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1k6m82p",
-      "title": "How AI Agents Refactor, and How We Perceive It",
-      "url": "https://arxiv.org/abs/2612.17282",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.17282v1 Announce Type: new Abstract: Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workfl",
-      "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "software engineering"
-      ]
-    },
-    {
-      "id": "sig-1k6kso4",
-      "title": "SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash",
-      "url": "https://arxiv.org/abs/2612.15728",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.15728v1 Announce Type: new Abstract: Native sparse attention has emerged as a mainstream approach to reduce computation and memory traffic in long-context large language model (LLM) inference, yet it creates substantial key-value (KV) cache capacity demands under high ",
-      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.7,
-      "tags": [
-        "llm",
-        "language model"
+        "security"
       ]
     },
     {
@@ -191,9 +158,26 @@
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
       "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7,
       "tags": [
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-50h7kl",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 7,
+      "tags": [
+        "ai",
         "github",
         "security"
       ]
@@ -204,11 +188,27 @@
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 4307",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 5337",
       "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-10T16:25:28Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.3,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.9,
+      "tags": [
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-1qigs8u",
+      "title": "RitOnchain/awesome-free-ai-apis (Python) — trending new repo",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2242",
+      "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-10T15:21:20Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.8,
       "tags": [
         "ai",
         "python"
@@ -223,8 +223,8 @@
       "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-10T08:04:39.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.1,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.6,
       "tags": [
         "ai",
         "semiconductor"
@@ -239,46 +239,26 @@
       "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, reliability — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-10T08:02:49.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7.1,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.6,
       "tags": [
         "semiconductor",
         "reliability"
       ]
     },
     {
-      "id": "sig-1a2rxtg",
-      "title": "Covex-Code/covex-neuron (Python) — trending new repo",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "source": "GitHub trending new repos (search API)",
-      "category": "programming",
-      "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM. · ★ 3320",
-      "whyItMatters": "Touches llm, python, kernel — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-05T14:06:06Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7,
+      "id": "sig-czhl70",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "4 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T07:46:04Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.5,
       "tags": [
-        "llm",
-        "python",
-        "kernel",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "github",
-        "security"
+        "ai"
       ]
     },
     {
@@ -290,43 +270,56 @@
       "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
       "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 6.9,
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.5,
       "tags": [
         "github",
         "performance"
       ]
     },
     {
-      "id": "sig-18oxr1p",
-      "title": "datasette-llama-server 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "source": "Simon Willison's Weblog",
-      "category": "programming",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provid",
-      "whyItMatters": "Touches openai, javascript — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-09T22:49:53.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 6.8,
+      "id": "sig-1cdcy91",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "56 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.4,
       "tags": [
-        "openai",
-        "javascript"
+        "ai"
       ]
     },
     {
-      "id": "sig-rc25dv",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 6.7,
+      "id": "sig-1k6kr62",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.4,
       "tags": [
-        "github",
-        "security"
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1k6kti5",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
       ]
     }
   ]
