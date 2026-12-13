@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:35:43.537Z",
+  "updatedAt": "2026-12-13T13:47:50.568Z",
   "signals": [
     {
       "id": "sig-mxihh0",
@@ -10,12 +10,316 @@
       "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-08T16:41:42.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "hbm",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-xsds3a",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "source": "Hacker News (front page)",
+      "category": "firmware",
+      "summary": "131 points on Hacker News",
+      "whyItMatters": "Directly your craft — worth comparing against how your own test farm finds (or misses) this class of bug.",
+      "publishedAt": "2026-12-13T04:34:55Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 8.7,
+      "tags": [
+        "fault injection",
+        "firmware"
+      ]
+    },
+    {
+      "id": "sig-gosi48",
+      "title": "The Future Of Memory: Where HBM Goes Next",
+      "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-10T08:08:02.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-zkcu7n",
+      "title": "Moving Compute To The Data",
+      "url": "https://semiengineering.com/moving-compute-to-the-data/",
+      "source": "Semiconductor Engineering",
+      "category": "systems",
+      "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor, storage, performance — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-10T08:01:36.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 7,
+      "tags": [
+        "semiconductor",
+        "storage",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-yoa1iu",
+      "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
+      "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
+      "publishedAt": "2026-12-10T08:01:28.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 7,
+      "tags": [
+        "pcie",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-50h7kl",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-15wmtig",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas",
+      "whyItMatters": "Touches claude, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.9,
+      "tags": [
+        "claude",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-1bfjhoj",
+      "title": "IDC says enterprise storage is booming atop an AI surge",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/11/idc-says-enterprise-storage-is-booming-atop-an-ai-surge/5316121",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T20:52:38.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.9,
+      "tags": [
+        "ai",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-1bt4iij",
+      "title": "ACE-Music/ACE-Music-V1-Flash (Python) — trending new repo",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ★ 1718",
+      "whyItMatters": "Touches language model, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T04:21:45Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.4,
+      "tags": [
+        "language model",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-ghyw6w",
+      "title": "RScode: A VSCode Clone in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "110 points on Hacker News",
+      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-13T04:45:00Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.2,
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "sig-122ka5p",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-10T22:01:44.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.2,
+      "tags": [
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-15ur80k",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even ",
+      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T23:35:39.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.1,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-1fns3z6",
+      "title": "51bodila/all-uncensored-ai (Python) — trending new repo",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 6070",
+      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T16:25:28Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6.1,
+      "tags": [
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-avpgu3",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "129 points on Hacker News",
+      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-12T20:33:39Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "linux"
+      ]
+    },
+    {
+      "id": "sig-1qigs8u",
+      "title": "RitOnchain/awesome-free-ai-apis (Python) — trending new repo",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2663",
+      "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-10T15:21:20Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-2qbcdn",
+      "title": "A Little AI Goes A Long Way",
+      "url": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-10T08:04:39.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1dj44kr",
+      "title": "Scaling Data Centers Exposes An Interconnect Gap",
+      "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor, reliability — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-10T08:02:49.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "semiconductor",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-nm79y0",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "github",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-rc25dv",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
+      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-09T17:01:50.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1o5icvb",
+      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
+      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
+      "source": "StorageReview",
+      "category": "ai",
+      "summary": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Cloud Foundation 9 on Ama",
+      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-09T15:30:40.000Z",
+      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "score": 6,
+      "tags": [
+        "ai",
         "storage"
       ]
     },
@@ -68,121 +372,6 @@
       ]
     },
     {
-      "id": "sig-1bfjhoj",
-      "title": "IDC says enterprise storage is booming atop an AI surge",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/11/idc-says-enterprise-storage-is-booming-atop-an-ai-surge/5316121",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T20:52:38.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 7.2,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-gosi48",
-      "title": "The Future Of Memory: Where HBM Goes Next",
-      "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-10T08:08:02.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 7.2,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "hbm"
-      ]
-    },
-    {
-      "id": "sig-zkcu7n",
-      "title": "Moving Compute To The Data",
-      "url": "https://semiengineering.com/moving-compute-to-the-data/",
-      "source": "Semiconductor Engineering",
-      "category": "systems",
-      "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, storage, performance — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-10T08:01:36.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 7.2,
-      "tags": [
-        "semiconductor",
-        "storage",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-yoa1iu",
-      "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
-      "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
-      "publishedAt": "2026-12-10T08:01:28.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 7.2,
-      "tags": [
-        "pcie",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1bt4iij",
-      "title": "ACE-Music/ACE-Music-V1-Flash (Python) — trending new repo",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ★ 1260",
-      "whyItMatters": "Touches language model, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T04:21:45Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.8,
-      "tags": [
-        "language model",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-122ka5p",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.6,
-      "tags": [
-        "github",
-        "security"
-      ]
-    },
-    {
       "id": "sig-1ft8j6i",
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "url": "https://math.mit.edu/~drew/erh/",
@@ -213,53 +402,6 @@
       ]
     },
     {
-      "id": "sig-avpgu3",
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "25 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-12T20:33:39Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.4,
-      "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-1fns3z6",
-      "title": "51bodila/all-uncensored-ai (Python) — trending new repo",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 5784",
-      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-10T16:25:28Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.4,
-      "tags": [
-        "ai",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-1qigs8u",
-      "title": "RitOnchain/awesome-free-ai-apis (Python) — trending new repo",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "source": "GitHub trending new repos (search API)",
-      "category": "programming",
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2548",
-      "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T15:21:20Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.4,
-      "tags": [
-        "ai",
-        "python"
-      ]
-    },
-    {
       "id": "sig-wtj0i5",
       "title": "Critical security update in Home Assistant 2026.12.2",
       "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
@@ -272,38 +414,6 @@
       "score": 6.3,
       "tags": [
         "security"
-      ]
-    },
-    {
-      "id": "sig-2qbcdn",
-      "title": "A Little AI Goes A Long Way",
-      "url": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-10T08:04:39.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.2,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1dj44kr",
-      "title": "Scaling Data Centers Exposes An Interconnect Gap",
-      "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, reliability — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-10T08:02:49.000Z",
-      "fetchedAt": "2026-12-13T00:35:43.537Z",
-      "score": 6.2,
-      "tags": [
-        "semiconductor",
-        "reliability"
       ]
     },
     {
@@ -366,22 +476,6 @@
       "score": 6.5,
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "id": "sig-nm79y0",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.5,
-      "tags": [
-        "github",
-        "performance"
       ]
     },
     {
@@ -511,22 +605,6 @@
       "tags": [
         "openai",
         "javascript"
-      ]
-    },
-    {
-      "id": "sig-rc25dv",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-11T17:10:34.144Z",
-      "score": 6.7,
-      "tags": [
-        "github",
-        "security"
       ]
     },
     {
@@ -742,22 +820,6 @@
       "tags": [
         "claude",
         "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1o5icvb",
-      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
-      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Cloud Foundation 9 on Ama",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T15:30:40.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "storage"
       ]
     },
     {
@@ -1845,115 +1907,6 @@
       "score": 6,
       "tags": [
         "semiconductor",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-17wkn17",
-      "title": "rinbayconra1977/mit-institute-free-ai-api — trending new repo",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. · ★ 1308",
-      "whyItMatters": "Touches ai, claude, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-04T15:01:52Z",
-      "fetchedAt": "2026-12-06T10:56:10.432Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "claude",
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-wzv5ax",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "72 points on Hacker News",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-06T02:30:00Z",
-      "fetchedAt": "2026-12-06T10:56:10.432Z",
-      "score": 6.3,
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1b25qn",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "135 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-06T00:37:45Z",
-      "fetchedAt": "2026-12-06T10:56:10.432Z",
-      "score": 6.2,
-      "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-x5kd0e",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "85 points on Hacker News",
-      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-06T00:06:27Z",
-      "fetchedAt": "2026-12-06T10:56:10.432Z",
-      "score": 6.2,
-      "tags": [
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-paktxf",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "206 points on Hacker News",
-      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-05T23:13:03Z",
-      "fetchedAt": "2026-12-06T10:56:10.432Z",
-      "score": 6.2,
-      "tags": [
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-189coar",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can config",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-05T23:12:52.000Z",
-      "fetchedAt": "2026-12-06T10:56:10.432Z",
-      "score": 6.2,
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-11ktub4",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 402 # Comments: 237",
-      "whyItMatters": "Touches claude, anthropic, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-04T18:03:19.000Z",
-      "fetchedAt": "2026-12-06T02:39:55.851Z",
-      "score": 8.1,
-      "tags": [
-        "claude",
-        "anthropic",
         "security"
       ]
     }
