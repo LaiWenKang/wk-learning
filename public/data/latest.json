@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:46:33.773Z",
+  "generatedAt": "2026-12-13T00:35:43.537Z",
   "signals": [
     {
       "id": "sig-mxihh0",
@@ -10,29 +10,13 @@
       "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-08T16:41:42.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "hbm",
         "storage"
-      ]
-    },
-    {
-      "id": "sig-8p9jwk",
-      "title": "SK hynix and the charged Solidigm trap",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/07/sk-hynix-and-the-charged-solidigm-trap/5315027",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "Touches solidigm, sk hynix — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-07T14:57:48.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 8,
-      "tags": [
-        "solidigm",
-        "sk hynix"
       ]
     },
     {
@@ -44,8 +28,8 @@
       "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the a",
       "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-12T05:00:00.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.5,
       "tags": [
         "llm",
         "language model"
@@ -60,11 +44,27 @@
       "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign ",
       "whyItMatters": "Touches ai, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-12T05:00:00.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.5,
       "tags": [
         "ai",
         "language model"
+      ]
+    },
+    {
+      "id": "sig-1gmduo3",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 499 # Comments: 228",
+      "whyItMatters": "Touches ai, claude — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T21:12:51.000Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.2,
+      "tags": [
+        "ai",
+        "claude"
       ]
     },
     {
@@ -76,8 +76,8 @@
       "summary": "",
       "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-11T20:52:38.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.2,
       "tags": [
         "ai",
         "storage"
@@ -92,8 +92,8 @@
       "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-10T08:08:02.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.6,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.2,
       "tags": [
         "ai",
         "semiconductor",
@@ -109,8 +109,8 @@
       "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, storage, performance — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-10T08:01:36.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.6,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.2,
       "tags": [
         "semiconductor",
         "storage",
@@ -126,43 +126,11 @@
       "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
       "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
       "publishedAt": "2026-12-10T08:01:28.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.6,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 7.2,
       "tags": [
         "pcie",
         "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-4s80iw",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1117 # Comments: 195",
-      "whyItMatters": "Touches ai, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T05:00:21.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7.2,
-      "tags": [
-        "ai",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-122ka5p",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 7,
-      "tags": [
-        "github",
-        "security"
       ]
     },
     {
@@ -174,7 +142,7 @@
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
       "score": 7,
       "tags": [
         "ai",
@@ -183,16 +151,93 @@
       ]
     },
     {
+      "id": "sig-1bt4iij",
+      "title": "ACE-Music/ACE-Music-V1-Flash (Python) — trending new repo",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ★ 1260",
+      "whyItMatters": "Touches language model, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-11T04:21:45Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.8,
+      "tags": [
+        "language model",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-122ka5p",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-10T22:01:44.000Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.6,
+      "tags": [
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1ft8j6i",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "80 points on Hacker News",
+      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T22:48:46Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.5,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-vvw2sn",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "96 points on Hacker News",
+      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-12T21:00:02Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.4,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-avpgu3",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "25 points on Hacker News",
+      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-12T20:33:39Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.4,
+      "tags": [
+        "linux"
+      ]
+    },
+    {
       "id": "sig-1fns3z6",
       "title": "51bodila/all-uncensored-ai (Python) — trending new repo",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 5337",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 5784",
       "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-10T16:25:28Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.9,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.4,
       "tags": [
         "ai",
         "python"
@@ -204,14 +249,29 @@
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub trending new repos (search API)",
       "category": "programming",
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2242",
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2548",
       "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-10T15:21:20Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.8,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.4,
       "tags": [
         "ai",
         "python"
+      ]
+    },
+    {
+      "id": "sig-wtj0i5",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "139 points on Hacker News",
+      "whyItMatters": "Touches security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-12T17:04:55Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.3,
+      "tags": [
+        "security"
       ]
     },
     {
@@ -223,8 +283,8 @@
       "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-10T08:04:39.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.6,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.2,
       "tags": [
         "ai",
         "semiconductor"
@@ -239,85 +299,24 @@
       "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches semiconductor, reliability — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-10T08:02:49.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.6,
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6.2,
       "tags": [
         "semiconductor",
         "reliability"
       ]
     },
     {
-      "id": "sig-czhl70",
-      "title": "Is AI killing Advent of Code? It's half the size it used to be",
-      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "4 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T07:46:04Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.5,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-nm79y0",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.5,
-      "tags": [
-        "github",
-        "performance"
-      ]
-    },
-    {
       "id": "sig-1cdcy91",
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "Hacker News (front page)",
+      "source": "Hacker News Best",
       "category": "ai",
-      "summary": "56 points on Hacker News",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 699 # Comments: 198",
       "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T06:09:21Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1k6kr62",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "url": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1k6kti5",
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "url": "https://arxiv.org/abs/2612.15820",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "fetchedAt": "2026-12-12T08:46:33.773Z",
-      "score": 6.4,
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "fetchedAt": "2026-12-13T00:35:43.537Z",
+      "score": 6,
       "tags": [
         "ai"
       ]
