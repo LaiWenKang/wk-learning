@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:47:50.568Z",
+  "generatedAt": "2026-12-14T04:38:06.528Z",
   "signals": [
     {
       "id": "sig-mxihh0",
@@ -10,7 +10,7 @@
       "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-08T16:41:42.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -20,19 +20,36 @@
       ]
     },
     {
-      "id": "sig-xsds3a",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "source": "Hacker News (front page)",
-      "category": "firmware",
-      "summary": "131 points on Hacker News",
-      "whyItMatters": "Directly your craft — worth comparing against how your own test farm finds (or misses) this class of bug.",
-      "publishedAt": "2026-12-13T04:34:55Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 8.7,
+      "id": "sig-1hxq13t",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weigh",
+      "whyItMatters": "Touches ai, communication, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T00:10:34.000Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 8.9,
       "tags": [
-        "fault injection",
-        "firmware"
+        "ai",
+        "communication",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-4h9ajq",
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-14T00:02:00.000Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 7.9,
+      "tags": [
+        "dram",
+        "performance"
       ]
     },
     {
@@ -44,45 +61,12 @@
       "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-10T08:08:02.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
       "score": 7,
       "tags": [
         "ai",
         "semiconductor",
         "hbm"
-      ]
-    },
-    {
-      "id": "sig-zkcu7n",
-      "title": "Moving Compute To The Data",
-      "url": "https://semiengineering.com/moving-compute-to-the-data/",
-      "source": "Semiconductor Engineering",
-      "category": "systems",
-      "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, storage, performance — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-10T08:01:36.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 7,
-      "tags": [
-        "semiconductor",
-        "storage",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-yoa1iu",
-      "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
-      "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
-      "publishedAt": "2026-12-10T08:01:28.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 7,
-      "tags": [
-        "pcie",
-        "semiconductor"
       ]
     },
     {
@@ -94,12 +78,27 @@
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
       "score": 7,
       "tags": [
         "ai",
         "github",
         "security"
+      ]
+    },
+    {
+      "id": "sig-14tai58",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "source": "Hacker News Best",
+      "category": "programming",
+      "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.y",
+      "whyItMatters": "Touches seagate — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-13T01:05:38.000Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.7,
+      "tags": [
+        "seagate"
       ]
     },
     {
@@ -111,8 +110,8 @@
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas",
       "whyItMatters": "Touches claude, openai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-11T22:30:41.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.9,
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.5,
       "tags": [
         "claude",
         "openai"
@@ -127,11 +126,115 @@
       "summary": "",
       "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-11T20:52:38.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.9,
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.5,
       "tags": [
         "ai",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-1xx33xe",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "203 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T01:37:28Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1q0dah9",
+      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+      "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-",
+      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-13T23:45:18.000Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.4,
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-2ty53j",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie",
+      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.3,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-1on9ttc",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-13T21:00:31Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.3,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-y51yu4",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "421 points on Hacker News",
+      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-13T19:39:58Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.3,
+      "tags": [
+        "linux"
+      ]
+    },
+    {
+      "id": "sig-1566z6f",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "378 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-13T19:06:06Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.2,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1tu6odp",
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "202 points on Hacker News",
+      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-13T15:46:35Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6.1,
+      "tags": [
+        "rust"
       ]
     },
     {
@@ -140,29 +243,14 @@
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ★ 1718",
+      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ★ 2078",
       "whyItMatters": "Touches language model, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-11T04:21:45Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.4,
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6,
       "tags": [
         "language model",
         "python"
-      ]
-    },
-    {
-      "id": "sig-ghyw6w",
-      "title": "RScode: A VSCode Clone in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "110 points on Hacker News",
-      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-13T04:45:00Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.2,
-      "tags": [
-        "rust"
       ]
     },
     {
@@ -174,26 +262,11 @@
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
       "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.2,
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6,
       "tags": [
         "github",
         "security"
-      ]
-    },
-    {
-      "id": "sig-15ur80k",
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even ",
-      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T23:35:39.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.1,
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -202,29 +275,14 @@
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 6070",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 6344",
       "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-10T16:25:28Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.1,
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
+      "score": 6,
       "tags": [
         "ai",
         "python"
-      ]
-    },
-    {
-      "id": "sig-avpgu3",
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "129 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-12T20:33:39Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "linux"
       ]
     },
     {
@@ -233,10 +291,10 @@
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub trending new repos (search API)",
       "category": "programming",
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2663",
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2755",
       "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-10T15:21:20Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
       "score": 6,
       "tags": [
         "ai",
@@ -252,75 +310,11 @@
       "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-10T08:04:39.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
+      "fetchedAt": "2026-12-14T04:38:06.528Z",
       "score": 6,
       "tags": [
         "ai",
         "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1dj44kr",
-      "title": "Scaling Data Centers Exposes An Interconnect Gap",
-      "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, reliability — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-10T08:02:49.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "semiconductor",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-nm79y0",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "github",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-rc25dv",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1o5icvb",
-      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
-      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Cloud Foundation 9 on Ama",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T15:30:40.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "storage"
       ]
     }
   ]
