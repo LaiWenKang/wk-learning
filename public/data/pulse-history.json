@@ -1,6 +1,325 @@
 {
-  "updatedAt": "2026-12-14T04:38:06.528Z",
+  "updatedAt": "2026-12-14T21:42:40.856Z",
   "signals": [
+    {
+      "id": "sig-oh2xit",
+      "title": "Seagate FireCuda Forge 20TB Review: An $899 Hybrid Drive That Ships Without Its SSD",
+      "url": "https://www.storagereview.com/review/seagate-firecuda-forge-20tb-review",
+      "source": "StorageReview",
+      "category": "systems",
+      "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-14T19:14:37.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "nvme",
+        "seagate",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-1qh8wmm",
+      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+      "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T08:01:43.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 8.6,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k6m9qh",
+      "title": "The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.17479",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.17479v1 Announce Type: new Abstract: Large language model (LLM) agents can now operate in complex computer environments and solve long-horizon software engineering tasks. Electronic design automation (EDA) tools are a particularly demanding target: they encode decades ",
+      "whyItMatters": "Touches llm, language model, software engineering — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 8.5,
+      "tags": [
+        "llm",
+        "language model",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "sig-1hxq13t",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weigh",
+      "whyItMatters": "Touches ai, communication, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T00:10:34.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 8.4,
+      "tags": [
+        "ai",
+        "communication",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-ejyli7",
+      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+      "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerat",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T21:36:42.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 8,
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1k6mafz",
+      "title": "Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI",
+      "url": "https://arxiv.org/abs/2612.17523",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.17523v1 Announce Type: new Abstract: Static application security testing (SAST) tools are typically integrated into continuous integration (CI) pipelines and run all rules on every commit. Limiting execution to rules relevant to a specific change can save time; however",
+      "whyItMatters": "Touches llm, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.5,
+      "tags": [
+        "llm",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1k6mcxq",
+      "title": "LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning",
+      "url": "https://arxiv.org/abs/2612.17810",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.17810v1 Announce Type: new Abstract: Modern compilers expose hundreds of optimization flags to tune the runtime performance of compiled programs, making manual identification of high-performing optimization sequences infeasible. As the number of flags grows, existing c",
+      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.5,
+      "tags": [
+        "llm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k6mzqa",
+      "title": "Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification",
+      "url": "https://arxiv.org/abs/2612.18255",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.18255v1 Announce Type: new Abstract: CrowdRE leverages digital platforms to collect requirements from diverse stakeholders, but the resulting heterogeneous and unstructured data make manual classification labor-intensive and prone to errors. Although LLMs have shown pr",
+      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.5,
+      "tags": [
+        "llm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k6maf5",
+      "title": "Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design",
+      "url": "https://arxiv.org/abs/2612.17516",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.17516v1 Announce Type: new Abstract: Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance. However, their repetitive, sequential operations limit the computational and memory efficienc",
+      "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k6n3vt",
+      "title": "A 1.8-V Second-Order VCO Delta-Sigma ADC with Linear V-to-I and On-Chip Sinc^3 CIC in 130-nm CMOS",
+      "url": "https://arxiv.org/abs/2612.18739",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.18739v1 Announce Type: new Abstract: We present a 1.8-V pseudo-differential second-order continuous-time VCO Delta-Sigma ADC in SkyWater 130-nm CMOS designed, laid out, and signed off with minimal human guidance using four AI models (Gemini 4 Neon, MiniMax M4, Claude O",
+      "whyItMatters": "Touches ai, claude — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "claude"
+      ]
+    },
+    {
+      "id": "sig-4h9ajq",
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-14T00:02:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.4,
+      "tags": [
+        "dram",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1bykzwp",
+      "title": "Seagate seeing no disk drive price ceiling",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/14/seagate-seeing-no-disk-drive-price-ceiling/5316345",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "Touches seagate — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-14T12:58:00.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.3,
+      "tags": [
+        "seagate"
+      ]
+    },
+    {
+      "id": "sig-1566z6f",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 436 # Comments: 287",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7.3,
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-50h7kl",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "github",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-82kb1w",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "source": "Hacker News (front page)",
+      "category": "finance",
+      "summary": "6 points on Hacker News",
+      "whyItMatters": "Touches finance — relevant to long-term personal finance thinking.",
+      "publishedAt": "2026-12-14T21:12:33Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 6.5,
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "id": "sig-hnzyx9",
+      "title": "Giga Computing GAIFA Goes Live With GigatokeN Bare-Metal and GPU Leasing on NVIDIA GB300 NVL72 and HGX B300",
+      "url": "https://www.storagereview.com/news/giga-computing-gaifa-gigatoken-bare-metal-gpu-leasing-gb300-nvl72-hgx-b300",
+      "source": "StorageReview",
+      "category": "ai",
+      "summary": "Giga Computing has officially opened the GIGABYTE AI Factory Accelerator (GAIFA) in New Taipei City, and its subsidiary GigatokeN is renting the capacity out as bare-metal and GPU compute leasing. Giga Computing designed and built the site, its first proprietary AI factory, aroun",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T21:00:25.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 6.5,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-y2s4m3",
+      "title": "Show HN: SVG that boots Linux",
+      "url": "https://svglinux.pages.dev",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "11 points on Hacker News",
+      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-14T20:42:31Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 6.5,
+      "tags": [
+        "linux"
+      ]
+    },
+    {
+      "id": "sig-kk4lxq",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "49 points on Hacker News",
+      "whyItMatters": "Touches security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-14T19:14:50Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 6.4,
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "sig-12695xw",
+      "title": "Storage news ticker - 14 December 2026",
+      "url": "https://www.blocksandfiles.com/data-protection/2026/12/14/storage-news-ticker-14-december-2026/5316462",
+      "source": "Blocks & Files",
+      "category": "systems",
+      "summary": "",
+      "whyItMatters": "Touches storage — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-14T18:04:15.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 6.4,
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-1oh58r5",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare Blog",
+      "category": "ai",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T17:16:25.000Z",
+      "fetchedAt": "2026-12-14T21:42:40.856Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "id": "sig-mxihh0",
       "title": "MiniMax Open-Sources MFlashKV, a GPU-Driven NVMe Engine That Serves KV Cache From SSDs at All-HBM Latency",
@@ -20,39 +339,6 @@
       ]
     },
     {
-      "id": "sig-1hxq13t",
-      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
-      "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weigh",
-      "whyItMatters": "Touches ai, communication, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T00:10:34.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 8.9,
-      "tags": [
-        "ai",
-        "communication",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-4h9ajq",
-      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-14T00:02:00.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 7.9,
-      "tags": [
-        "dram",
-        "performance"
-      ]
-    },
-    {
       "id": "sig-gosi48",
       "title": "The Future Of Memory: Where HBM Goes Next",
       "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
@@ -67,23 +353,6 @@
         "ai",
         "semiconductor",
         "hbm"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "github",
-        "security"
       ]
     },
     {
@@ -205,21 +474,6 @@
       "score": 6.3,
       "tags": [
         "linux"
-      ]
-    },
-    {
-      "id": "sig-1566z6f",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "378 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-13T19:06:06Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.2,
-      "tags": [
-        "ai"
       ]
     },
     {
@@ -1734,68 +1988,6 @@
       "score": 6.4,
       "tags": [
         "linux"
-      ]
-    },
-    {
-      "id": "sig-9gkwao",
-      "title": "okimesem1983/blender-ai-mcp-addon — trending new repo",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. · ★ 1581",
-      "whyItMatters": "Touches ai, claude, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-04T15:18:15Z",
-      "fetchedAt": "2026-12-07T09:53:24.783Z",
-      "score": 7.2,
-      "tags": [
-        "ai",
-        "claude",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-1dq9xgj",
-      "title": "Samsung 500-layer 3D-NAND coming next year",
-      "url": "https://www.blocksandfiles.com/flash/2026/11/30/samsung-500-layer-3d-nand-coming-next-year/5313408",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-11-30T16:38:57.000Z",
-      "fetchedAt": "2026-12-07T09:53:24.783Z",
-      "score": 7,
-      "tags": [
-        "nand"
-      ]
-    },
-    {
-      "id": "sig-1k5w1yz",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revisi",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "fetchedAt": "2026-12-07T09:53:24.783Z",
-      "score": 6.4,
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1k5w1z3",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on wh",
-      "whyItMatters": "Touches language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "fetchedAt": "2026-12-07T09:53:24.783Z",
-      "score": 6.4,
-      "tags": [
-        "language model"
       ]
     }
   ]
