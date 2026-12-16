@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-16T07:29:31.137Z",
+  "generatedAt": "2026-12-16T18:16:15.342Z",
   "signals": [
+    {
+      "id": "sig-1wjh7zc",
+      "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
+      "url": "https://www.storagereview.com/news/kioxia-eg8-qlc-client-ssd-pcie-5-0-10300mbs",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T16:37:35.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 10,
+      "tags": [
+        "qlc",
+        "pcie",
+        "dram-less",
+        "kioxia",
+        "dram"
+      ]
+    },
+    {
+      "id": "sig-1oljwun",
+      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "qlc",
+        "pcie",
+        "kioxia"
+      ]
+    },
+    {
+      "id": "sig-1wr0x7i",
+      "title": "Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash",
+      "url": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering .",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-12-16T08:01:28.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 10,
+      "tags": [
+        "nand",
+        "3d nand",
+        "semiconductor"
+      ]
+    },
     {
       "id": "sig-nvsqpr",
       "title": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
@@ -10,7 +64,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -29,7 +83,7 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -47,11 +101,43 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 9.5,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 9.2,
       "tags": [
         "penta-level",
         "solidigm"
+      ]
+    },
+    {
+      "id": "sig-5wdxsz",
+      "title": "Precisely IronStream gets mainframe telemetry data to AI",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-12-16T14:56:27.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 8.9,
+      "tags": [
+        "telemetry",
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1tgdo90",
+      "title": "Blog Review: Dec. 16",
+      "url": "https://semiengineering.com/blog-review-dec-16-3/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .",
+      "whyItMatters": "CXL keeps redrawing the memory–storage boundary; where it lands decides which workloads stay on NVMe drives at all.",
+      "publishedAt": "2026-12-16T08:01:20.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 8.7,
+      "tags": [
+        "cxl",
+        "semiconductor"
       ]
     },
     {
@@ -63,8 +149,8 @@
       "summary": "arXiv:2612.23111v1 Announce Type: new Abstract: A persistent challenge in Secure Software Development (SSD) education is bridging the gap between theoretical instruction and practical application. This paper examines how constructive alignment guides the iterative design of exper",
       "whyItMatters": "Touches ssd — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-16T05:00:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 8.9,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 8.6,
       "tags": [
         "ssd"
       ]
@@ -78,8 +164,8 @@
       "summary": "arXiv:2612.23213v1 Announce Type: new Abstract: Large Language Models (LLMs) have gained traction in supporting various Software Engineering (SE) tasks. Few-shot prompting has emerged as an effective alternative to fine-tuning by leveraging in-context examples to guide model beha",
       "whyItMatters": "Touches llm, software engineering, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-16T05:00:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 8.9,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 8.6,
       "tags": [
         "llm",
         "software engineering",
@@ -96,8 +182,8 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 8.3,
       "tags": [
         "ai",
         "coding agent",
@@ -113,8 +199,8 @@
       "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeare",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-15T08:01:52.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 8.3,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 8,
       "tags": [
         "ai",
         "llm",
@@ -122,20 +208,19 @@
       ]
     },
     {
-      "id": "sig-1iyosdi",
-      "title": "saadkamal/opensky (JavaScript) — trending new repo",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "GitHub trending new repos (search API)",
+      "id": "sig-1hj6ttu",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source": "Cloudflare Blog",
       "category": "ai",
-      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 1325",
-      "whyItMatters": "Touches openai, javascript, linux — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T22:23:08Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 8.1,
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.9,
       "tags": [
-        "openai",
-        "javascript",
-        "linux"
+        "anthropic",
+        "openai"
       ]
     },
     {
@@ -147,8 +232,8 @@
       "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable repr",
       "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-16T05:00:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.6,
       "tags": [
         "llm",
         "language model"
@@ -163,11 +248,41 @@
       "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expr",
       "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-16T05:00:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.6,
       "tags": [
         "llm",
         "language model"
+      ]
+    },
+    {
+      "id": "sig-2olnbv",
+      "title": "Samsung uncloaks its UFS 5.0 tech",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/samsung-uncloaks-its-ufs-50-tech/5317023",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "Mobile-storage evolution often previews cost/power tricks that later reach client and enterprise SSD firmware.",
+      "publishedAt": "2026-12-16T15:58:00.000Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.4,
+      "tags": [
+        "ufs"
+      ]
+    },
+    {
+      "id": "sig-17w4pad",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "Hacker News (front page)",
+      "category": "programming",
+      "summary": "232 points on Hacker News",
+      "whyItMatters": "Touches micron — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-16T14:29:14Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.4,
+      "tags": [
+        "micron"
       ]
     },
     {
@@ -179,44 +294,12 @@
       "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-14T08:01:43.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.4,
       "tags": [
         "ai",
         "semiconductor",
         "performance"
-      ]
-    },
-    {
-      "id": "sig-omx0sj",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "204 points on Hacker News",
-      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T16:19:24Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.6,
-      "tags": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-15qyhud",
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in",
-      "whyItMatters": "Touches ai, productivity — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T15:26:14.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.6,
-      "tags": [
-        "ai",
-        "productivity"
       ]
     },
     {
@@ -228,44 +311,12 @@
       "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weigh",
       "whyItMatters": "Touches ai, communication, security — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-14T00:10:34.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
+      "score": 7.2,
       "tags": [
         "ai",
         "communication",
         "security"
-      ]
-    },
-    {
-      "id": "sig-uo3x1k",
-      "title": "walidboulanouar/freefall (Python) — trending new repo",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · ★ 10688",
-      "whyItMatters": "Touches openai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T00:03:35Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.1,
-      "tags": [
-        "openai",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-ejyli7",
-      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
-      "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerat",
-      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T21:36:42.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7.1,
-      "tags": [
-        "ai",
-        "llm"
       ]
     },
     {
@@ -274,65 +325,15 @@
       "url": "https://github.com/zhenbai123/GPT-code-video-skills",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 · ★ 977",
+      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 · ★ 1004",
       "whyItMatters": "Touches ai, claude, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-12T08:03:30Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
+      "fetchedAt": "2026-12-16T18:16:15.342Z",
       "score": 7,
       "tags": [
         "ai",
         "claude",
         "python"
-      ]
-    },
-    {
-      "id": "sig-n1ob0u",
-      "title": "51bodila/awesome-chatgpt-trading (Python) — trending new repo",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex",
-      "whyItMatters": "Touches ai, openai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T21:31:11Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "openai",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-50h7kl",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-4h9ajq",
-      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-14T00:02:00.000Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 6.5,
-      "tags": [
-        "dram",
-        "performance"
       ]
     }
   ]
