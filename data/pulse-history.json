@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:59:10.256Z",
+  "updatedAt": "2026-12-17T12:48:58.988Z",
   "signals": [
     {
       "id": "sig-1amx1ow",
@@ -10,7 +10,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
       "score": 10,
       "tags": [
         "nvme",
@@ -29,7 +29,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
       "score": 10,
       "tags": [
         "qlc",
@@ -48,7 +48,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -66,7 +66,7 @@
       "summary": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering .",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-16T08:01:28.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
       "score": 10,
       "tags": [
         "nand",
@@ -83,7 +83,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -102,13 +102,48 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "seagate",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-jr6i37",
+      "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+      "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-17T08:03:18.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 8.9,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "hbm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-15g4tnz",
+      "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
+      "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-17T08:01:46.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 8.9,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "performance"
       ]
     },
     {
@@ -120,8 +155,8 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 8.8,
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 8.6,
       "tags": [
         "penta-level",
         "solidigm"
@@ -136,11 +171,173 @@
       "summary": "",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 8.4,
       "tags": [
         "telemetry",
         "ai"
+      ]
+    },
+    {
+      "id": "sig-1njta0r",
+      "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+      "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, accelerate process development, and co-optimize device and package performance. The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TC",
+      "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-17T08:01:54.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-19g9bp2",
+      "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+      "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufacturing will require changes across the semiconductor ecosystem. The post High-NA EUV: The Next Generation Of AI Chipmaking Emerges appeared f",
+      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-17T08:01:31.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-ccsb4c",
+      "title": "Leading-Edge Processes For The AI Era",
+      "url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "The articles readers shared most in 2026 reveal groundbreaking changes behind sub-2nm devices, optical-electronic integration, copper-copper hybrid bonding, backside power delivery, and more. The post Leading-Edge Processes For The AI Era appeared first on Semiconductor Engineeri",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-17T08:01:06.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-16kmny7",
+      "title": "TCAD-Aware SPICE Model Extraction With Utmost IV: From Manufacturing to Surrogate Circuit Modeling",
+      "url": "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "TCAD simulation and machine learning accelerate SPICE model extraction, enable pre-silicon PDK development, and support circuit performance optimization and yield analysis. The post TCAD-Aware SPICE Model Extraction With Utmost IV: From Manufacturing to Surrogate Circuit Modeling",
+      "whyItMatters": "Touches machine learning, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-17T08:01:04.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.9,
+      "tags": [
+        "machine learning",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k7a4jt",
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "url": "https://arxiv.org/abs/2612.25399",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "finance",
+      "summary": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that l",
+      "whyItMatters": "Touches llm, investing — relevant to long-term personal finance thinking.",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "investing"
+      ]
+    },
+    {
+      "id": "sig-1k7b0ao",
+      "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+      "url": "https://arxiv.org/abs/2612.26821",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.26821v1 Announce Type: new Abstract: Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, ",
+      "whyItMatters": "Touches llm, debugging — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "debugging"
+      ]
+    },
+    {
+      "id": "sig-1k7b17p",
+      "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
+      "url": "https://arxiv.org/abs/2612.26952",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.26952v1 Announce Type: new Abstract: The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference results on NVIDIA Hopper and Blackwell GPUs. Using cross-architecture emulation, we demonstrate that th",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1okhrga",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "coding agent",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-1asaq1s",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "490 points on Hacker News",
+      "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-17T00:04:32Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.6,
+      "tags": [
+        "linux",
+        "kernel"
+      ]
+    },
+    {
+      "id": "sig-1nfhgkm",
+      "title": "lymvista/DeskDive (Rust) — trending new repo",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 1824",
+      "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-15T09:45:49Z",
+      "fetchedAt": "2026-12-17T12:48:58.988Z",
+      "score": 7.6,
+      "tags": [
+        "openai",
+        "rust",
+        "linux"
       ]
     },
     {
@@ -157,87 +354,6 @@
       "tags": [
         "cxl",
         "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1k7a4jt",
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "url": "https://arxiv.org/abs/2612.25399",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "finance",
-      "summary": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that l",
-      "whyItMatters": "Touches llm, investing — relevant to long-term personal finance thinking.",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 8,
-      "tags": [
-        "llm",
-        "investing"
-      ]
-    },
-    {
-      "id": "sig-1k7b0ao",
-      "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
-      "url": "https://arxiv.org/abs/2612.26821",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.26821v1 Announce Type: new Abstract: Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, ",
-      "whyItMatters": "Touches llm, debugging — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 8,
-      "tags": [
-        "llm",
-        "debugging"
-      ]
-    },
-    {
-      "id": "sig-1k7b17p",
-      "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
-      "url": "https://arxiv.org/abs/2612.26952",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.26952v1 Announce Type: new Abstract: The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference results on NVIDIA Hopper and Blackwell GPUs. Using cross-architecture emulation, we demonstrate that th",
-      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 8,
-      "tags": [
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1okhrga",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.9,
-      "tags": [
-        "ai",
-        "coding agent",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1asaq1s",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "260 points on Hacker News",
-      "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-17T00:04:32Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.8,
-      "tags": [
-        "linux",
-        "kernel"
       ]
     },
     {
@@ -1760,121 +1876,6 @@
       "tags": [
         "llm",
         "storage"
-      ]
-    },
-    {
-      "id": "sig-1josq4k",
-      "title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
-      "url": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T08:02:34.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 8.3,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-5t4gyz",
-      "title": "Optimize AI Data Center Compute From Chip to Rack",
-      "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, performance — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-09T08:01:16.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 8.3,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-gstw4d",
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "whyItMatters": "Touches claude, anthropic, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-08T19:17:25.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 8,
-      "tags": [
-        "claude",
-        "anthropic",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1lkxihp",
-      "title": "Ceres Photonic AI Chips Emerge From Stealth With a $65 Million Series A and a 256×256 Matrix Processor",
-      "url": "https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Ceres, the photonic computing startup formerly known as Opticore, emerged from stealth today with a $65 million Series A to build silicon photonic chips for AI inference. Maverick Silicon led the round, with Sequoia, Micron Technology, and J&M Copper Beech participating alongside",
-      "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-08T16:28:32.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 7.9,
-      "tags": [
-        "micron",
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-17lw6t3",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "134 points on Hacker News",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T21:50:25Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 7.7,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-15gizf5",
-      "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
-      "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T08:03:20.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-danh5v",
-      "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
-      "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. The post Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T08:01:37.000Z",
-      "fetchedAt": "2026-12-10T08:20:18.605Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "semiconductor"
       ]
     }
   ]
