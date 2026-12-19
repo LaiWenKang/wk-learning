@@ -1,23 +1,6 @@
 {
-  "generatedAt": "2026-12-19T20:19:43.518Z",
+  "generatedAt": "2026-12-19T23:10:43.977Z",
   "signals": [
-    {
-      "id": "sig-nzk0ic",
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 10,
-      "tags": [
-        "nand",
-        "micron",
-        "dram"
-      ]
-    },
     {
       "id": "sig-nvsqpr",
       "title": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
@@ -27,7 +10,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -46,7 +29,7 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -64,8 +47,8 @@
       "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
       "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 9.9,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 9.8,
       "tags": [
         "micron",
         "ai",
@@ -81,8 +64,8 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 9.7,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 9.6,
       "tags": [
         "nvme",
         "qlc",
@@ -100,7 +83,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -108,24 +91,6 @@
         "dram-less",
         "kioxia",
         "dram"
-      ]
-    },
-    {
-      "id": "sig-1oljwun",
-      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 9.5,
-      "tags": [
-        "ssd",
-        "qlc",
-        "pcie",
-        "kioxia"
       ]
     },
     {
@@ -137,8 +102,8 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 9.4,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 9.3,
       "tags": [
         "nvme",
         "u.2"
@@ -153,27 +118,43 @@
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
       "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 8,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 7.9,
       "tags": [
         "micron",
         "ai"
       ]
     },
     {
-      "id": "sig-17l82k3",
-      "title": "Solidigm presenting penta-level cell flash at 2027 ISSCC conference",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/15/solidigm-presenting-penta-level-cell-flash-at-2027-isscc-conference/5316635",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 8,
+      "id": "sig-6mm5v8",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 743 # Comments: 758",
+      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 7.4,
       "tags": [
-        "penta-level",
-        "solidigm"
+        "ai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-58459",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News Best",
+      "category": "systems",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 417 # Comments: 262",
+      "whyItMatters": "Touches linux, performance — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 7.4,
+      "tags": [
+        "linux",
+        "performance"
       ]
     },
     {
@@ -185,11 +166,27 @@
       "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
       "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-18T22:04:56.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 7.4,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 7.3,
       "tags": [
         "embedded",
         "security"
+      ]
+    },
+    {
+      "id": "sig-1vctkoj",
+      "title": "Bndrwe/bob (Python) — trending new repo",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. · ★ 1156",
+      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 7.3,
+      "tags": [
+        "ai",
+        "python"
       ]
     },
     {
@@ -201,45 +198,13 @@
       "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 7.3,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 7.2,
       "tags": [
         "ai",
         "semiconductor",
         "hbm",
         "performance"
-      ]
-    },
-    {
-      "id": "sig-1q99o4h",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "whyItMatters": "Touches openai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T07:10:13.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 7,
-      "tags": [
-        "openai",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-5wdxsz",
-      "title": "Precisely IronStream gets mainframe telemetry data to AI",
-      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
-      "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 7,
-      "tags": [
-        "telemetry",
-        "ai"
       ]
     },
     {
@@ -251,7 +216,7 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 7,
       "tags": [
         "ai",
@@ -265,10 +230,10 @@
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 3922",
+      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 3979",
       "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T09:45:49Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 7,
       "tags": [
         "openai",
@@ -282,10 +247,10 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 6136",
+      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 6177",
       "whyItMatters": "Touches openai, javascript, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-14T22:23:08Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 7,
       "tags": [
         "openai",
@@ -302,12 +267,28 @@
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox,",
       "whyItMatters": "Touches claude code, claude, typescript — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-14T16:35:31Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
       "score": 7,
       "tags": [
         "claude code",
         "claude",
         "typescript"
+      ]
+    },
+    {
+      "id": "sig-1q99o4h",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "whyItMatters": "Touches openai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 6.9,
+      "tags": [
+        "openai",
+        "llm"
       ]
     },
     {
@@ -319,24 +300,39 @@
       "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
       "whyItMatters": "Touches ai, github — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-17T23:34:10.000Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 6.8,
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 6.7,
       "tags": [
         "ai",
         "github"
       ]
     },
     {
-      "id": "sig-1yk4yvd",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "id": "sig-7nlfo0",
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News (front page)",
       "category": "ai",
-      "summary": "34 points on Hacker News",
+      "summary": "65 points on Hacker News",
+      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-19T22:47:07Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 6.5,
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "id": "sig-1icggsl",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants",
       "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-19T17:41:33Z",
-      "fetchedAt": "2026-12-19T20:19:43.518Z",
-      "score": 6.4,
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "fetchedAt": "2026-12-19T23:10:43.977Z",
+      "score": 6.5,
       "tags": [
         "ai"
       ]
