@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-18T22:09:33.338Z",
+  "generatedAt": "2026-12-19T01:21:56.148Z",
   "signals": [
     {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "id": "sig-15aolqi",
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
+      "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-18T23:20:02.000Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 10,
       "tags": [
-        "nvme",
-        "u.2"
+        "micron",
+        "ai",
+        "semiconductor"
       ]
     },
     {
@@ -26,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 10,
       "tags": [
         "nand",
@@ -43,7 +44,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 10,
       "tags": [
         "nvme",
@@ -51,43 +52,6 @@
         "pcie",
         "gen5",
         "dram-less"
-      ]
-    },
-    {
-      "id": "sig-1wjh7zc",
-      "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
-      "url": "https://www.storagereview.com/news/kioxia-eg8-qlc-client-ssd-pcie-5-0-10300mbs",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 10,
-      "tags": [
-        "qlc",
-        "pcie",
-        "dram-less",
-        "kioxia",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1oljwun",
-      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "qlc",
-        "pcie",
-        "kioxia"
       ]
     },
     {
@@ -99,7 +63,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -118,13 +82,66 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "seagate",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 9.9,
+      "tags": [
+        "nvme",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-1wjh7zc",
+      "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
+      "url": "https://www.storagereview.com/news/kioxia-eg8-qlc-client-ssd-pcie-5-0-10300mbs",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T16:37:35.000Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 9.9,
+      "tags": [
+        "qlc",
+        "pcie",
+        "dram-less",
+        "kioxia",
+        "dram"
+      ]
+    },
+    {
+      "id": "sig-1oljwun",
+      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 9.9,
+      "tags": [
+        "ssd",
+        "qlc",
+        "pcie",
+        "kioxia"
       ]
     },
     {
@@ -136,27 +153,11 @@
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
       "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 8.5,
       "tags": [
         "micron",
         "ai"
-      ]
-    },
-    {
-      "id": "sig-1kc20v5",
-      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
-      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
-      "source": "Semiconductor Engineering",
-      "category": "programming",
-      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
-      "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-18T22:04:56.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 8,
-      "tags": [
-        "embedded",
-        "security"
       ]
     },
     {
@@ -168,11 +169,27 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 8,
       "tags": [
         "penta-level",
         "solidigm"
+      ]
+    },
+    {
+      "id": "sig-1kc20v5",
+      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
+      "source": "Semiconductor Engineering",
+      "category": "programming",
+      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
+      "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-18T22:04:56.000Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.9,
+      "tags": [
+        "embedded",
+        "security"
       ]
     },
     {
@@ -184,29 +201,12 @@
       "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
       "score": 7.9,
       "tags": [
         "ai",
         "semiconductor",
         "hbm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-15g4tnz",
-      "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
-      "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-17T08:01:46.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.9,
-      "tags": [
-        "ai",
-        "semiconductor",
         "performance"
       ]
     },
@@ -219,8 +219,8 @@
       "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
       "whyItMatters": "Touches openai, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T07:10:13.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.6,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.5,
       "tags": [
         "openai",
         "llm"
@@ -235,8 +235,8 @@
       "summary": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low",
       "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T05:00:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.4,
       "tags": [
         "llm",
         "language model"
@@ -251,8 +251,8 @@
       "summary": "arXiv:2612.27703v1 Announce Type: new Abstract: Agent performance increasingly depends on the harness that surrounds a language model, and a recent position holds that hand-designed harness presets are a crutch for weak models that strong models will outgrow. Many organisations, ",
       "whyItMatters": "Touches language model, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T05:00:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.4,
       "tags": [
         "language model",
         "performance"
@@ -267,8 +267,8 @@
       "summary": "arXiv:2612.27705v1 Announce Type: new Abstract: As AI agents increasingly automate complex software engineering tasks, independently configured agents create fragmented development environments. Integrating these heterogeneous agents into unified delivery workflows requires share",
       "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T05:00:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.4,
       "tags": [
         "ai",
         "software engineering"
@@ -283,8 +283,8 @@
       "summary": "arXiv:2612.27861v1 Announce Type: new Abstract: Developers who build FPGA designs with high-level synthesis (HLS) report performance problems in public threads, and about half of these problems remain undiagnosed. HLS assistants are evaluated on benchmark kernels, not on develope",
       "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T05:00:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.4,
       "tags": [
         "llm",
         "performance"
@@ -299,8 +299,8 @@
       "summary": "arXiv:2612.27623v1 Announce Type: new Abstract: AMD AI Engines (AIEs) promise low-latency, energy-efficient edge deep neural network inference, yet programming them for high performance requires expertise in both general computer architecture and platform-specific microarchitectu",
       "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T05:00:00.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.4,
       "tags": [
         "ai",
         "performance"
@@ -315,8 +315,8 @@
       "summary": "",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.4,
       "tags": [
         "telemetry",
         "ai"
@@ -331,8 +331,8 @@
       "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
       "whyItMatters": "Touches ai, github — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-17T23:34:10.000Z",
-      "fetchedAt": "2026-12-18T22:09:33.338Z",
-      "score": 7.4,
+      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "score": 7.3,
       "tags": [
         "ai",
         "github"
