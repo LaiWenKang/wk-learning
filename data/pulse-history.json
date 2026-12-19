@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:21:56.148Z",
+  "updatedAt": "2026-12-19T06:29:43.145Z",
   "signals": [
     {
       "id": "sig-15aolqi",
@@ -10,7 +10,7 @@
       "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
       "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
       "score": 10,
       "tags": [
         "micron",
@@ -27,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
       "score": 10,
       "tags": [
         "nand",
@@ -44,7 +44,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
       "score": 10,
       "tags": [
         "nvme",
@@ -63,7 +63,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -82,29 +82,13 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "seagate",
         "storage"
-      ]
-    },
-    {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 9.9,
-      "tags": [
-        "nvme",
-        "u.2"
       ]
     },
     {
@@ -116,14 +100,30 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 9.9,
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 9.8,
       "tags": [
         "qlc",
         "pcie",
         "dram-less",
         "kioxia",
         "dram"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 9.7,
+      "tags": [
+        "nvme",
+        "u.2"
       ]
     },
     {
@@ -135,8 +135,8 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 9.9,
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 9.7,
       "tags": [
         "ssd",
         "qlc",
@@ -153,8 +153,8 @@
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
       "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 8.5,
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 8.4,
       "tags": [
         "micron",
         "ai"
@@ -169,7 +169,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
       "score": 8,
       "tags": [
         "penta-level",
@@ -185,8 +185,8 @@
       "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
       "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-18T22:04:56.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7.8,
       "tags": [
         "embedded",
         "security"
@@ -201,8 +201,8 @@
       "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7.7,
       "tags": [
         "ai",
         "semiconductor",
@@ -219,11 +219,128 @@
       "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
       "whyItMatters": "Touches openai, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T07:10:13.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7.4,
       "tags": [
         "openai",
         "llm"
+      ]
+    },
+    {
+      "id": "sig-p33gph",
+      "title": "xzx34/PaperDraw (Python) — trending new repo",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex · ★ 900",
+      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-16T21:50:17Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7.4,
+      "tags": [
+        "claude code",
+        "claude",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-5wdxsz",
+      "title": "Precisely IronStream gets mainframe telemetry data to AI",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-12-16T14:56:27.000Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7.2,
+      "tags": [
+        "telemetry",
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-c1um0i",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "category": "programming",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
+      "whyItMatters": "Touches ai, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7.1,
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-1okhrga",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "coding agent",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-1nfhgkm",
+      "title": "lymvista/DeskDive (Rust) — trending new repo",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 3527",
+      "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-15T09:45:49Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7,
+      "tags": [
+        "openai",
+        "rust",
+        "linux"
+      ]
+    },
+    {
+      "id": "sig-1iyosdi",
+      "title": "saadkamal/opensky (JavaScript) — trending new repo",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 5823",
+      "whyItMatters": "Touches openai, javascript, linux — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-14T22:23:08Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7,
+      "tags": [
+        "openai",
+        "javascript",
+        "linux"
+      ]
+    },
+    {
+      "id": "sig-3sinkv",
+      "title": "nexu-io/opentv (TypeScript) — trending new repo",
+      "url": "https://github.com/nexu-io/opentv",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox,",
+      "whyItMatters": "Touches claude code, claude, typescript — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-14T16:35:31Z",
+      "fetchedAt": "2026-12-19T06:29:43.145Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "typescript"
       ]
     },
     {
@@ -304,38 +421,6 @@
       "tags": [
         "ai",
         "performance"
-      ]
-    },
-    {
-      "id": "sig-5wdxsz",
-      "title": "Precisely IronStream gets mainframe telemetry data to AI",
-      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
-      "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 7.4,
-      "tags": [
-        "telemetry",
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-c1um0i",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
-      "whyItMatters": "Touches ai, github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-17T23:34:10.000Z",
-      "fetchedAt": "2026-12-19T01:21:56.148Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "github"
       ]
     },
     {
@@ -501,23 +586,6 @@
       ]
     },
     {
-      "id": "sig-1okhrga",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-18T01:21:03.702Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "coding agent",
-        "github"
-      ]
-    },
-    {
       "id": "sig-1asaq1s",
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
@@ -531,23 +599,6 @@
       "tags": [
         "linux",
         "kernel"
-      ]
-    },
-    {
-      "id": "sig-1nfhgkm",
-      "title": "lymvista/DeskDive (Rust) — trending new repo",
-      "url": "https://github.com/lymvista/DeskDive",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 2182",
-      "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T09:45:49Z",
-      "fetchedAt": "2026-12-17T21:58:07.077Z",
-      "score": 7.3,
-      "tags": [
-        "openai",
-        "rust",
-        "linux"
       ]
     },
     {
@@ -760,23 +811,6 @@
         "ai",
         "claude",
         "python"
-      ]
-    },
-    {
-      "id": "sig-1iyosdi",
-      "title": "saadkamal/opensky (JavaScript) — trending new repo",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 1325",
-      "whyItMatters": "Touches openai, javascript, linux — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T22:23:08Z",
-      "fetchedAt": "2026-12-16T07:29:31.137Z",
-      "score": 8.1,
-      "tags": [
-        "openai",
-        "javascript",
-        "linux"
       ]
     },
     {
