@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:53:02.862Z",
+  "updatedAt": "2026-12-20T14:18:32.912Z",
   "signals": [
     {
       "id": "sig-nzk0ic",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 10,
       "tags": [
         "nand",
@@ -27,7 +27,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -46,30 +46,13 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "seagate",
         "storage"
-      ]
-    },
-    {
-      "id": "sig-15aolqi",
-      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
-      "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
-      "score": 9.6,
-      "tags": [
-        "micron",
-        "ai",
-        "semiconductor"
       ]
     },
     {
@@ -81,7 +64,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 9.5,
       "tags": [
         "nvme",
@@ -100,7 +83,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -119,13 +102,30 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 9.5,
       "tags": [
         "ssd",
         "qlc",
         "pcie",
         "kioxia"
+      ]
+    },
+    {
+      "id": "sig-15aolqi",
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
+      "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-18T23:20:02.000Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 9.4,
+      "tags": [
+        "micron",
+        "ai",
+        "semiconductor"
       ]
     },
     {
@@ -137,8 +137,8 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
-      "score": 9,
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 8.9,
       "tags": [
         "nvme",
         "u.2"
@@ -153,7 +153,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 8,
       "tags": [
         "penta-level",
@@ -169,11 +169,27 @@
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
       "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 7.5,
       "tags": [
         "micron",
         "ai"
+      ]
+    },
+    {
+      "id": "sig-1ntjg2p",
+      "title": "the-shop/mitnc — trending new repo",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · ★ 8530",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-19T13:24:49Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 7.3,
+      "tags": [
+        "claude",
+        "anthropic"
       ]
     },
     {
@@ -182,62 +198,14 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News Best",
       "category": "ai",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 773 # Comments: 792",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 786 # Comments: 800",
       "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
-      "score": 7.2,
-      "tags": [
-        "ai",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-58459",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "source": "Hacker News Best",
-      "category": "systems",
-      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 429 # Comments: 267",
-      "whyItMatters": "Touches linux, performance — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-19T01:31:44.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
-      "score": 7.2,
-      "tags": [
-        "linux",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1kc20v5",
-      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
-      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
-      "source": "Semiconductor Engineering",
-      "category": "programming",
-      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
-      "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-18T22:04:56.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
-      "score": 7.1,
-      "tags": [
-        "embedded",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1vctkoj",
-      "title": "Bndrwe/bob (Python) — trending new repo",
-      "url": "https://github.com/Bndrwe/bob",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. · ★ 1671",
-      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T20:56:48Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "ai",
-        "python"
+        "anthropic"
       ]
     },
     {
@@ -249,7 +217,7 @@
       "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "ai",
@@ -267,7 +235,7 @@
       "summary": "",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "telemetry",
@@ -283,7 +251,7 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "ai",
@@ -297,10 +265,10 @@
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 4147",
+      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 4310",
       "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T09:45:49Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "openai",
@@ -314,10 +282,10 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 6324",
+      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 6439",
       "whyItMatters": "Touches openai, javascript, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-14T22:23:08Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "openai",
@@ -334,12 +302,60 @@
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox,",
       "whyItMatters": "Touches claude code, claude, typescript — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-14T16:35:31Z",
-      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
       "score": 7,
       "tags": [
         "claude code",
         "claude",
         "typescript"
+      ]
+    },
+    {
+      "id": "sig-1kc20v5",
+      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
+      "source": "Semiconductor Engineering",
+      "category": "programming",
+      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
+      "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-18T22:04:56.000Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 6.9,
+      "tags": [
+        "embedded",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1vctkoj",
+      "title": "Bndrwe/bob (Python) — trending new repo",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. · ★ 2055",
+      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 6.9,
+      "tags": [
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-58459",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News Best",
+      "category": "systems",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 429 # Comments: 267",
+      "whyItMatters": "Touches linux, performance — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "fetchedAt": "2026-12-20T07:53:02.862Z",
+      "score": 7.2,
+      "tags": [
+        "linux",
+        "performance"
       ]
     },
     {
@@ -444,21 +460,6 @@
       "summary": "19 points on Hacker News",
       "whyItMatters": "Touches anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-19T16:39:31Z",
-      "fetchedAt": "2026-12-19T17:19:36.981Z",
-      "score": 6.5,
-      "tags": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1ntjg2p",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "278 points on Hacker News",
-      "whyItMatters": "Touches anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-19T16:14:51Z",
       "fetchedAt": "2026-12-19T17:19:36.981Z",
       "score": 6.5,
       "tags": [
@@ -1700,164 +1701,6 @@
       "tags": [
         "ai",
         "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-xsds3a",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "source": "Hacker News (front page)",
-      "category": "firmware",
-      "summary": "131 points on Hacker News",
-      "whyItMatters": "Directly your craft — worth comparing against how your own test farm finds (or misses) this class of bug.",
-      "publishedAt": "2026-12-13T04:34:55Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 8.7,
-      "tags": [
-        "fault injection",
-        "firmware"
-      ]
-    },
-    {
-      "id": "sig-zkcu7n",
-      "title": "Moving Compute To The Data",
-      "url": "https://semiengineering.com/moving-compute-to-the-data/",
-      "source": "Semiconductor Engineering",
-      "category": "systems",
-      "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, storage, performance — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-10T08:01:36.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 7,
-      "tags": [
-        "semiconductor",
-        "storage",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-yoa1iu",
-      "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
-      "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Faster links stress thermals, link training and reset/recovery paths — the classic soak, throttle and error-injection corners.",
-      "publishedAt": "2026-12-10T08:01:28.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 7,
-      "tags": [
-        "pcie",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-ghyw6w",
-      "title": "RScode: A VSCode Clone in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "110 points on Hacker News",
-      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-13T04:45:00Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.2,
-      "tags": [
-        "rust"
-      ]
-    },
-    {
-      "id": "sig-15ur80k",
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even ",
-      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T23:35:39.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6.1,
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-avpgu3",
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "129 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-12T20:33:39Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-1dj44kr",
-      "title": "Scaling Data Centers Exposes An Interconnect Gap",
-      "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, reliability — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-10T08:02:49.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "semiconductor",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-nm79y0",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "github",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-rc25dv",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1o5icvb",
-      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
-      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Cloud Foundation 9 on Ama",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-09T15:30:40.000Z",
-      "fetchedAt": "2026-12-13T13:47:50.568Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "storage"
       ]
     }
   ]
