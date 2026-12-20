@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:18:32.912Z",
+  "updatedAt": "2026-12-20T18:33:41.126Z",
   "signals": [
     {
       "id": "sig-nzk0ic",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 10,
       "tags": [
         "nand",
@@ -27,7 +27,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -46,7 +46,7 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -64,7 +64,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 9.5,
       "tags": [
         "nvme",
@@ -83,7 +83,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -102,7 +102,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -120,8 +120,8 @@
       "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
       "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 9.4,
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 9.3,
       "tags": [
         "micron",
         "ai",
@@ -137,8 +137,8 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 8.9,
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 8.7,
       "tags": [
         "nvme",
         "u.2"
@@ -153,7 +153,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 8,
       "tags": [
         "penta-level",
@@ -169,11 +169,27 @@
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
       "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 7.4,
       "tags": [
         "micron",
         "ai"
+      ]
+    },
+    {
+      "id": "sig-uhvm4k",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "Hacker News Best",
+      "category": "systems",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 446 # Comments: 402",
+      "whyItMatters": "Touches linux, security — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-19T15:15:45.000Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 7.2,
+      "tags": [
+        "linux",
+        "security"
       ]
     },
     {
@@ -182,29 +198,13 @@
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · ★ 8530",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · ★ 10777",
       "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-19T13:24:49Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 7.3,
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 7.2,
       "tags": [
         "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-6mm5v8",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 786 # Comments: 800",
-      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-19T01:45:19.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 7,
-      "tags": [
-        "ai",
         "anthropic"
       ]
     },
@@ -217,7 +217,7 @@
       "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 7,
       "tags": [
         "ai",
@@ -235,7 +235,7 @@
       "summary": "",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 7,
       "tags": [
         "telemetry",
@@ -251,7 +251,7 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 7,
       "tags": [
         "ai",
@@ -265,10 +265,10 @@
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 4310",
+      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 4397",
       "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T09:45:49Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 7,
       "tags": [
         "openai",
@@ -282,10 +282,10 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 6439",
+      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ★ 6520",
       "whyItMatters": "Touches openai, javascript, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-14T22:23:08Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 7,
       "tags": [
         "openai",
@@ -302,7 +302,7 @@
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox,",
       "whyItMatters": "Touches claude code, claude, typescript — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-14T16:35:31Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
       "score": 7,
       "tags": [
         "claude code",
@@ -319,8 +319,8 @@
       "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
       "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-18T22:04:56.000Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 6.9,
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 6.8,
       "tags": [
         "embedded",
         "security"
@@ -332,14 +332,30 @@
       "url": "https://github.com/Bndrwe/bob",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. · ★ 2055",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies. · ★ 2245",
       "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T20:56:48Z",
-      "fetchedAt": "2026-12-20T14:18:32.912Z",
-      "score": 6.9,
+      "fetchedAt": "2026-12-20T18:33:41.126Z",
+      "score": 6.7,
       "tags": [
         "ai",
         "python"
+      ]
+    },
+    {
+      "id": "sig-6mm5v8",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 786 # Comments: 800",
+      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "fetchedAt": "2026-12-20T14:18:32.912Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "anthropic"
       ]
     },
     {
