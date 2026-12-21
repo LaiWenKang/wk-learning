@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:47:13.634Z",
+  "updatedAt": "2026-12-21T23:16:39.927Z",
   "signals": [
     {
       "id": "sig-1lgwdpq",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -27,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
       "score": 10,
       "tags": [
         "nand",
@@ -44,13 +44,30 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
       "score": 10,
       "tags": [
         "ssd",
         "nvme",
         "seagate",
         "storage"
+      ]
+    },
+    {
+      "id": "sig-ucvmz1",
+      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
+      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-21T18:55:07.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 9.9,
+      "tags": [
+        "nvme",
+        "pcie",
+        "u.2"
       ]
     },
     {
@@ -62,7 +79,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
       "score": 9.5,
       "tags": [
         "nvme",
@@ -81,7 +98,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -100,7 +117,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -118,8 +135,8 @@
       "summary": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, performance — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-21T08:01:49.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 8.8,
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 8.6,
       "tags": [
         "ai",
         "semiconductor",
@@ -135,8 +152,8 @@
       "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
       "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 8.5,
       "tags": [
         "micron",
         "ai",
@@ -149,15 +166,175 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "Hacker News Best",
       "category": "ai",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 557 # Comments: 125",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 563 # Comments: 129",
       "whyItMatters": "Touches ai, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-21T01:30:52.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 8.4,
       "tags": [
         "ai",
         "claude",
         "anthropic"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-17l82k3",
+      "title": "Solidigm presenting penta-level cell flash at 2027 ISSCC conference",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/15/solidigm-presenting-penta-level-cell-flash-at-2027-isscc-conference/5316635",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-15T11:49:00.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 8,
+      "tags": [
+        "penta-level",
+        "solidigm"
+      ]
+    },
+    {
+      "id": "sig-1kue4nr",
+      "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+      "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this",
+      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T18:37:33.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-qd2bj4",
+      "title": "Five Levels of Agentic AI Autonomy (eBook)",
+      "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T08:04:59.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1kijpn2",
+      "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+      "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches semiconductor, performance — relevant to understanding the hardware landscape.",
+      "publishedAt": "2026-12-21T08:03:22.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.6,
+      "tags": [
+        "semiconductor",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-e2f88i",
+      "title": "Agentic Coverage Closure",
+      "url": "https://semiengineering.com/agentic-coverage-closure/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Accelerating functional verification with multi-agent AI. The post Agentic Coverage Closure appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T08:02:39.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1f2d7fp",
+      "title": "Limiters To An AI Flow",
+      "url": "https://semiengineering.com/limiters-to-an-ai-flow/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change. The post Limiters To An AI Flow appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T08:01:51.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1k7darw",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is wh",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1k7d9t1",
+      "title": "Energy--reliability tradeoffs at the limits of CMOS voltage scaling",
+      "url": "https://arxiv.org/abs/2612.29625",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.29625v1 Announce Type: new Abstract: AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \\emph{reliably unreliable} digital processors: this work develops a complete physical theory of the \\emph{energy-reliability tradeoffs} inh",
+      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-1k7dcat",
+      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+      "url": "https://arxiv.org/abs/2612.29913",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.29913v1 Announce Type: new Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler that maps workloads onto it efficiently, and building one by hand takes substantial expert effort. LLM agents can write eff",
+      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "fetchedAt": "2026-12-21T23:16:39.927Z",
+      "score": 7.5,
+      "tags": [
+        "llm",
+        "performance"
       ]
     },
     {
@@ -174,150 +351,6 @@
       "tags": [
         "ai",
         "github",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 8.1,
-      "tags": [
-        "nvme",
-        "u.2"
-      ]
-    },
-    {
-      "id": "sig-17l82k3",
-      "title": "Solidigm presenting penta-level cell flash at 2027 ISSCC conference",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/15/solidigm-presenting-penta-level-cell-flash-at-2027-isscc-conference/5316635",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 8,
-      "tags": [
-        "penta-level",
-        "solidigm"
-      ]
-    },
-    {
-      "id": "sig-qd2bj4",
-      "title": "Five Levels of Agentic AI Autonomy (eBook)",
-      "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T08:04:59.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1kijpn2",
-      "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-      "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, performance — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-21T08:03:22.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.8,
-      "tags": [
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-e2f88i",
-      "title": "Agentic Coverage Closure",
-      "url": "https://semiengineering.com/agentic-coverage-closure/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Accelerating functional verification with multi-agent AI. The post Agentic Coverage Closure appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T08:02:39.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1f2d7fp",
-      "title": "Limiters To An AI Flow",
-      "url": "https://semiengineering.com/limiters-to-an-ai-flow/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change. The post Limiters To An AI Flow appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T08:01:51.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1k7darw",
-      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-      "url": "https://arxiv.org/abs/2612.29776",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is wh",
-      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1k7d9t1",
-      "title": "Energy--reliability tradeoffs at the limits of CMOS voltage scaling",
-      "url": "https://arxiv.org/abs/2612.29625",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.29625v1 Announce Type: new Abstract: AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \\emph{reliably unreliable} digital processors: this work develops a complete physical theory of the \\emph{energy-reliability tradeoffs} inh",
-      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-1k7dcat",
-      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
-      "url": "https://arxiv.org/abs/2612.29913",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.29913v1 Announce Type: new Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler that maps workloads onto it efficiently, and building one by hand takes substantial expert effort. LLM agents can write eff",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-21T16:47:13.634Z",
-      "score": 7.7,
-      "tags": [
-        "llm",
         "performance"
       ]
     },
@@ -1523,209 +1556,6 @@
       "score": 6.2,
       "tags": [
         "llm"
-      ]
-    },
-    {
-      "id": "sig-1k6m9qh",
-      "title": "The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents",
-      "url": "https://arxiv.org/abs/2612.17479",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.17479v1 Announce Type: new Abstract: Large language model (LLM) agents can now operate in complex computer environments and solve long-horizon software engineering tasks. Electronic design automation (EDA) tools are a particularly demanding target: they encode decades ",
-      "whyItMatters": "Touches llm, language model, software engineering — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 8.5,
-      "tags": [
-        "llm",
-        "language model",
-        "software engineering"
-      ]
-    },
-    {
-      "id": "sig-1k6mafz",
-      "title": "Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI",
-      "url": "https://arxiv.org/abs/2612.17523",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.17523v1 Announce Type: new Abstract: Static application security testing (SAST) tools are typically integrated into continuous integration (CI) pipelines and run all rules on every commit. Limiting execution to rules relevant to a specific change can save time; however",
-      "whyItMatters": "Touches llm, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 7.5,
-      "tags": [
-        "llm",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1k6mcxq",
-      "title": "LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning",
-      "url": "https://arxiv.org/abs/2612.17810",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.17810v1 Announce Type: new Abstract: Modern compilers expose hundreds of optimization flags to tune the runtime performance of compiled programs, making manual identification of high-performing optimization sequences infeasible. As the number of flags grows, existing c",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 7.5,
-      "tags": [
-        "llm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1k6mzqa",
-      "title": "Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification",
-      "url": "https://arxiv.org/abs/2612.18255",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.18255v1 Announce Type: new Abstract: CrowdRE leverages digital platforms to collect requirements from diverse stakeholders, but the resulting heterogeneous and unstructured data make manual classification labor-intensive and prone to errors. Although LLMs have shown pr",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 7.5,
-      "tags": [
-        "llm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1k6maf5",
-      "title": "Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design",
-      "url": "https://arxiv.org/abs/2612.17516",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.17516v1 Announce Type: new Abstract: Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance. However, their repetitive, sequential operations limit the computational and memory efficienc",
-      "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1k6n3vt",
-      "title": "A 1.8-V Second-Order VCO Delta-Sigma ADC with Linear V-to-I and On-Chip Sinc^3 CIC in 130-nm CMOS",
-      "url": "https://arxiv.org/abs/2612.18739",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.18739v1 Announce Type: new Abstract: We present a 1.8-V pseudo-differential second-order continuous-time VCO Delta-Sigma ADC in SkyWater 130-nm CMOS designed, laid out, and signed off with minimal human guidance using four AI models (Gemini 4 Neon, MiniMax M4, Claude O",
-      "whyItMatters": "Touches ai, claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-1566z6f",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 436 # Comments: 287",
-      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-13T19:06:06.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-82kb1w",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "source": "Hacker News (front page)",
-      "category": "finance",
-      "summary": "6 points on Hacker News",
-      "whyItMatters": "Touches finance — relevant to long-term personal finance thinking.",
-      "publishedAt": "2026-12-14T21:12:33Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 6.5,
-      "tags": [
-        "finance"
-      ]
-    },
-    {
-      "id": "sig-hnzyx9",
-      "title": "Giga Computing GAIFA Goes Live With GigatokeN Bare-Metal and GPU Leasing on NVIDIA GB300 NVL72 and HGX B300",
-      "url": "https://www.storagereview.com/news/giga-computing-gaifa-gigatoken-bare-metal-gpu-leasing-gb300-nvl72-hgx-b300",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Giga Computing has officially opened the GIGABYTE AI Factory Accelerator (GAIFA) in New Taipei City, and its subsidiary GigatokeN is renting the capacity out as bare-metal and GPU compute leasing. Giga Computing designed and built the site, its first proprietary AI factory, aroun",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T21:00:25.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 6.5,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-y2s4m3",
-      "title": "Show HN: SVG that boots Linux",
-      "url": "https://svglinux.pages.dev",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "11 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-14T20:42:31Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 6.5,
-      "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-kk4lxq",
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "49 points on Hacker News",
-      "whyItMatters": "Touches security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-14T19:14:50Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 6.4,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "sig-12695xw",
-      "title": "Storage news ticker - 14 December 2026",
-      "url": "https://www.blocksandfiles.com/data-protection/2026/12/14/storage-news-ticker-14-december-2026/5316462",
-      "source": "Blocks & Files",
-      "category": "systems",
-      "summary": "",
-      "whyItMatters": "Touches storage — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-14T18:04:15.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 6.4,
-      "tags": [
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-1oh58r5",
-      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "source": "Cloudflare Blog",
-      "category": "ai",
-      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T17:16:25.000Z",
-      "fetchedAt": "2026-12-14T21:42:40.856Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
       ]
     }
   ]
