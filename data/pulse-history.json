@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:03:05.175Z",
+  "updatedAt": "2026-12-21T07:05:39.986Z",
   "signals": [
     {
       "id": "sig-nzk0ic",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 10,
       "tags": [
         "nand",
@@ -27,7 +27,7 @@
       "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -46,7 +46,7 @@
       "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -64,7 +64,7 @@
       "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 9.5,
       "tags": [
         "nvme",
@@ -83,7 +83,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -102,7 +102,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -120,12 +120,46 @@
       "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
       "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 9.1,
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 9,
       "tags": [
         "micron",
         "ai",
         "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-kb1uge",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "403 points on Hacker News",
+      "whyItMatters": "Touches ai, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 8.8,
+      "tags": [
+        "ai",
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-1jfw0hz",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News Best",
+      "category": "systems",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 276 # Comments: 58",
+      "whyItMatters": "Touches ai, github, performance — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 8.6,
+      "tags": [
+        "ai",
+        "github",
+        "performance"
       ]
     },
     {
@@ -137,8 +171,8 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 8.4,
       "tags": [
         "nvme",
         "u.2"
@@ -153,11 +187,157 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
       "score": 8,
       "tags": [
         "penta-level",
         "solidigm"
+      ]
+    },
+    {
+      "id": "sig-1k7darw",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is wh",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1k7d9t1",
+      "title": "Energy--reliability tradeoffs at the limits of CMOS voltage scaling",
+      "url": "https://arxiv.org/abs/2612.29625",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.29625v1 Announce Type: new Abstract: AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \\emph{reliably unreliable} digital processors: this work develops a complete physical theory of the \\emph{energy-reliability tradeoffs} inh",
+      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-1k7dcat",
+      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+      "url": "https://arxiv.org/abs/2612.29913",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.29913v1 Announce Type: new Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler that maps workloads onto it efficiently, and building one by hand takes substantial expert effort. LLM agents can write eff",
+      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-3ezgpu",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "160 points on Hacker News",
+      "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T01:45:19Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-16jxjpp",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "442 points on Hacker News",
+      "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T00:50:08Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7.8,
+      "tags": [
+        "anthropic",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-l69l3x",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "522 points on Hacker News",
+      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-12ofab3",
+      "title": "Chip Industry Week In Review",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
+      "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-18T08:01:34.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7,
+      "tags": [
+        "micron",
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-jr6i37",
+      "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+      "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+      "source": "Semiconductor Engineering",
+      "category": "semiconductor",
+      "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-17T08:03:18.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "hbm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-5wdxsz",
+      "title": "Precisely IronStream gets mainframe telemetry data to AI",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-12-16T14:56:27.000Z",
+      "fetchedAt": "2026-12-21T07:05:39.986Z",
+      "score": 7,
+      "tags": [
+        "telemetry",
+        "ai"
       ]
     },
     {
@@ -193,22 +373,6 @@
       ]
     },
     {
-      "id": "sig-12ofab3",
-      "title": "Chip Industry Week In Review",
-      "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
-      "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7.2,
-      "tags": [
-        "micron",
-        "ai"
-      ]
-    },
-    {
       "id": "sig-1ntjg2p",
       "title": "the-shop/mitnc — trending new repo",
       "url": "https://github.com/the-shop/mitnc",
@@ -222,40 +386,6 @@
       "tags": [
         "claude",
         "anthropic"
-      ]
-    },
-    {
-      "id": "sig-jr6i37",
-      "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-      "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "hbm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-5wdxsz",
-      "title": "Precisely IronStream gets mainframe telemetry data to AI",
-      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
-      "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7,
-      "tags": [
-        "telemetry",
-        "ai"
       ]
     },
     {
@@ -322,21 +452,6 @@
       "tags": [
         "ai",
         "python"
-      ]
-    },
-    {
-      "id": "sig-1jfw0hz",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "248 points on Hacker News",
-      "whyItMatters": "Touches performance — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-20T18:22:56Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 6.3,
-      "tags": [
-        "performance"
       ]
     },
     {
@@ -1513,257 +1628,6 @@
       "score": 6.4,
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "id": "sig-mxihh0",
-      "title": "MiniMax Open-Sources MFlashKV, a GPU-Driven NVMe Engine That Serves KV Cache From SSDs at All-HBM Latency",
-      "url": "https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd",
-      "source": "StorageReview",
-      "category": "systems",
-      "summary": "MiniMax has open-sourced MFlashKV, the storage engine behind its MiniMax-M4 model that lets GPUs and other accelerators read and write KV cache blocks directly on NVMe SSDs, local or across the network, without the host CPU handling each I/O. MiniMax says the SSD-backed cache mat",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-08T16:41:42.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "nvme",
-        "hbm",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-gosi48",
-      "title": "The Future Of Memory: Where HBM Goes Next",
-      "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-10T08:08:02.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "hbm"
-      ]
-    },
-    {
-      "id": "sig-14tai58",
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "source": "Hacker News Best",
-      "category": "programming",
-      "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.y",
-      "whyItMatters": "Touches seagate — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-13T01:05:38.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.7,
-      "tags": [
-        "seagate"
-      ]
-    },
-    {
-      "id": "sig-15wmtig",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas",
-      "whyItMatters": "Touches claude, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T22:30:41.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.5,
-      "tags": [
-        "claude",
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-1bfjhoj",
-      "title": "IDC says enterprise storage is booming atop an AI surge",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/11/idc-says-enterprise-storage-is-booming-atop-an-ai-surge/5316121",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Touches ai, storage — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T20:52:38.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.5,
-      "tags": [
-        "ai",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-1xx33xe",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "203 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T01:37:28Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1q0dah9",
-      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
-      "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-",
-      "whyItMatters": "Touches llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-13T23:45:18.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.4,
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-2ty53j",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie",
-      "whyItMatters": "Touches openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-13T22:16:51.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.3,
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-1on9ttc",
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-13T21:00:31Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.3,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-y51yu4",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "421 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-13T19:39:58Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.3,
-      "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-1tu6odp",
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "202 points on Hacker News",
-      "whyItMatters": "Touches rust — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-13T15:46:35Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6.1,
-      "tags": [
-        "rust"
-      ]
-    },
-    {
-      "id": "sig-1bt4iij",
-      "title": "ACE-Music/ACE-Music-V1-Flash (Python) — trending new repo",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ★ 2078",
-      "whyItMatters": "Touches language model, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-11T04:21:45Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6,
-      "tags": [
-        "language model",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-122ka5p",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "category": "programming",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches github, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6,
-      "tags": [
-        "github",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1fns3z6",
-      "title": "51bodila/all-uncensored-ai (Python) — trending new repo",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · ★ 6344",
-      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-10T16:25:28Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-1qigs8u",
-      "title": "RitOnchain/awesome-free-ai-apis (Python) — trending new repo",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "source": "GitHub trending new repos (search API)",
-      "category": "programming",
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. · ★ 2755",
-      "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-10T15:21:20Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-2qbcdn",
-      "title": "A Little AI Goes A Long Way",
-      "url": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-10T08:04:39.000Z",
-      "fetchedAt": "2026-12-14T04:38:06.528Z",
-      "score": 6,
-      "tags": [
-        "ai",
-        "semiconductor"
       ]
     }
   ]
