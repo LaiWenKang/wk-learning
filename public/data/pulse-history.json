@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-23T17:23:36.694Z",
+  "updatedAt": "2026-12-23T22:05:45.387Z",
   "signals": [
+    {
+      "id": "sig-1lgwdpq",
+      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
+      "source": "Blocks & Files",
+      "category": "systems",
+      "summary": "",
+      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-21T13:48:00.000Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "kioxia",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-nzk0ic",
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-12-18T14:03:12.000Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 10,
+      "tags": [
+        "nand",
+        "micron",
+        "dram"
+      ]
+    },
     {
       "id": "sig-1wjh7zc",
       "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
@@ -10,7 +44,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -18,6 +52,24 @@
         "dram-less",
         "kioxia",
         "dram"
+      ]
+    },
+    {
+      "id": "sig-1oljwun",
+      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 9.5,
+      "tags": [
+        "ssd",
+        "qlc",
+        "pcie",
+        "kioxia"
       ]
     },
     {
@@ -29,8 +81,8 @@
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
       "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T10:29:47.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.8,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.7,
       "tags": [
         "claude code",
         "claude",
@@ -46,12 +98,29 @@
       "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
       "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T08:01:46.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.6,
       "tags": [
         "ai",
         "llm",
         "embedded"
+      ]
+    },
+    {
+      "id": "sig-ucvmz1",
+      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
+      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-21T18:55:07.000Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.6,
+      "tags": [
+        "nvme",
+        "pcie",
+        "u.2"
       ]
     },
     {
@@ -63,8 +132,8 @@
       "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs aliv",
       "whyItMatters": "Touches ai, llm, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T05:00:00.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.5,
       "tags": [
         "ai",
         "llm",
@@ -80,8 +149,8 @@
       "summary": "arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-23T05:00:00.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.5,
       "tags": [
         "llm",
         "dram",
@@ -97,29 +166,12 @@
       "summary": "arXiv:2612.36377v1 Announce Type: new Abstract: We report a chip implementation carried out by a person with no chip-design background, working only through chat with an LLM (Anthropic Claude Opus 5.5), using only open-source tools. The model wrote and verified the RTL of a trans",
       "whyItMatters": "Touches claude, anthropic, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T05:00:00.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.5,
       "tags": [
         "claude",
         "anthropic",
         "llm"
-      ]
-    },
-    {
-      "id": "sig-ucvmz1",
-      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
-      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.7,
-      "tags": [
-        "nvme",
-        "pcie",
-        "u.2"
       ]
     },
     {
@@ -131,8 +183,8 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "whyItMatters": "Touches claude, anthropic, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T23:53:09.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.5,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.4,
       "tags": [
         "claude",
         "anthropic",
@@ -145,14 +197,46 @@
       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "source": "Hacker News Best",
       "category": "ai",
-      "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 655 # Comments: 276",
+      "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 661 # Comments: 278",
       "whyItMatters": "Touches data retention, claude — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T17:21:32.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.3,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8.2,
       "tags": [
         "data retention",
         "claude"
+      ]
+    },
+    {
+      "id": "sig-1ljmw9",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "34 points on Hacker News",
+      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8,
+      "tags": [
+        "ai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "u.2"
       ]
     },
     {
@@ -164,8 +248,8 @@
       "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T08:05:24.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.1,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 7.9,
       "tags": [
         "ai",
         "semiconductor",
@@ -181,8 +265,8 @@
       "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T08:02:23.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8.1,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 7.9,
       "tags": [
         "ai",
         "semiconductor",
@@ -198,27 +282,11 @@
       "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T16:04:32.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 7.8,
       "tags": [
         "ai",
         "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 8,
-      "tags": [
-        "nvme",
-        "u.2"
       ]
     },
     {
@@ -227,14 +295,30 @@
       "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News (front page)",
       "category": "ai",
-      "summary": "197 points on Hacker News",
+      "summary": "285 points on Hacker News",
       "whyItMatters": "Touches llm, rust — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T13:43:24Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 7.8,
       "tags": [
         "llm",
         "rust"
+      ]
+    },
+    {
+      "id": "sig-owfpn",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 562 # Comments: 177",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 7.8,
+      "tags": [
+        "claude",
+        "anthropic"
       ]
     },
     {
@@ -246,8 +330,8 @@
       "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches machine learning, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T08:01:51.000Z",
-      "fetchedAt": "2026-12-23T17:23:36.694Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-23T22:05:45.387Z",
+      "score": 7.6,
       "tags": [
         "machine learning",
         "semiconductor"
@@ -331,58 +415,6 @@
       "tags": [
         "dram",
         "storage"
-      ]
-    },
-    {
-      "id": "sig-1lgwdpq",
-      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
-      "source": "Blocks & Files",
-      "category": "systems",
-      "summary": "",
-      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-23T10:14:36.932Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "kioxia",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-nzk0ic",
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-23T10:14:36.932Z",
-      "score": 10,
-      "tags": [
-        "nand",
-        "micron",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1oljwun",
-      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-23T10:14:36.932Z",
-      "score": 9.5,
-      "tags": [
-        "ssd",
-        "qlc",
-        "pcie",
-        "kioxia"
       ]
     },
     {
@@ -1749,23 +1781,6 @@
         "ai",
         "github",
         "security"
-      ]
-    },
-    {
-      "id": "sig-14n8por",
-      "title": "zhenbai123/GPT-code-video-skills (Python) — trending new repo",
-      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 · ★ 1004",
-      "whyItMatters": "Touches ai, claude, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-12T08:03:30Z",
-      "fetchedAt": "2026-12-16T18:16:15.342Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "claude",
-        "python"
       ]
     }
   ]
