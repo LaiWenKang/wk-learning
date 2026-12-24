@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-24T02:26:23.928Z",
+  "updatedAt": "2026-12-24T09:13:14.173Z",
   "signals": [
+    {
+      "id": "sig-1lgwdpq",
+      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
+      "source": "Blocks & Files",
+      "category": "systems",
+      "summary": "",
+      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-21T13:48:00.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "kioxia",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-nzk0ic",
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-12-18T14:03:12.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 10,
+      "tags": [
+        "nand",
+        "micron",
+        "dram"
+      ]
+    },
     {
       "id": "sig-1wjh7zc",
       "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
@@ -10,7 +44,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -18,6 +52,24 @@
         "dram-less",
         "kioxia",
         "dram"
+      ]
+    },
+    {
+      "id": "sig-1oljwun",
+      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 9.5,
+      "tags": [
+        "ssd",
+        "qlc",
+        "pcie",
+        "kioxia"
       ]
     },
     {
@@ -29,8 +81,8 @@
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
       "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T10:29:47.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 8.4,
       "tags": [
         "claude code",
         "claude",
@@ -46,8 +98,8 @@
       "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
       "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T08:01:46.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 8.5,
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 8.3,
       "tags": [
         "ai",
         "llm",
@@ -63,12 +115,222 @@
       "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 8.5,
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 8.3,
       "tags": [
         "nvme",
         "pcie",
         "u.2"
+      ]
+    },
+    {
+      "id": "sig-1lr6bwb",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "whyItMatters": "Touches claude, anthropic, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 8.1,
+      "tags": [
+        "claude",
+        "anthropic",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-1k81s5b",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "url": "https://arxiv.org/abs/2612.38043",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuade",
+      "whyItMatters": "Touches ai, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-1k81s6b",
+      "title": "Understanding API Breaking Changes in Quantum Software: From Empirical Analysis to Agentic Migration",
+      "url": "https://arxiv.org/abs/2612.38056",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.38056v1 Announce Type: new Abstract: Library evolution can introduce breaking changes, requiring client developers to migrate their code. For classical software, prior studies have shown that breaking changes are common, and large language model (LLM) agents have been ",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1k81wap",
+      "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+      "url": "https://arxiv.org/abs/2612.38522",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.38522v1 Announce Type: new Abstract: The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applications with external tools and data sources. However, developers using MCP SDKs and development frameworks still enc",
+      "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.9,
+      "tags": [
+        "llm",
+        "language model"
+      ]
+    },
+    {
+      "id": "sig-1lblmwj",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the X",
+      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T19:26:21.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.6,
+      "tags": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-q1swpo",
+      "title": "2026 In Review: Faster Design, Harder To Trust",
+      "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-22T08:05:24.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-136s9n9",
+      "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+      "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-22T08:02:23.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "communication"
+      ]
+    },
+    {
+      "id": "sig-po9cmt",
+      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+      "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T16:04:32.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.5,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-owfpn",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 581 # Comments: 185",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.4,
+      "tags": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-19ay4mx",
+      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+      "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches machine learning, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T08:01:51.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.3,
+      "tags": [
+        "machine learning",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1th0s3l",
+      "title": "Blog Review: Dec. 23",
+      "url": "https://semiengineering.com/blog-review-dec-23-2/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T08:01:00.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7.3,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-t7v6q9",
+      "title": "AMD joins Panmnesia's CXL bandwagon",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "CXL keeps redrawing the memory–storage boundary; where it lands decides which workloads stay on NVMe drives at all.",
+      "publishedAt": "2026-12-23T14:25:15.000Z",
+      "fetchedAt": "2026-12-24T09:13:14.173Z",
+      "score": 7,
+      "tags": [
+        "cxl"
       ]
     },
     {
@@ -123,89 +385,6 @@
       ]
     },
     {
-      "id": "sig-1lr6bwb",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "whyItMatters": "Touches claude, anthropic, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T23:53:09.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 8.3,
-      "tags": [
-        "claude",
-        "anthropic",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 8,
-      "tags": [
-        "nvme",
-        "u.2"
-      ]
-    },
-    {
-      "id": "sig-q1swpo",
-      "title": "2026 In Review: Faster Design, Harder To Trust",
-      "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T08:05:24.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-136s9n9",
-      "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-      "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T08:02:23.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "communication"
-      ]
-    },
-    {
-      "id": "sig-po9cmt",
-      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-      "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T16:04:32.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
       "id": "sig-az2lru",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
@@ -219,54 +398,6 @@
       "tags": [
         "llm",
         "rust"
-      ]
-    },
-    {
-      "id": "sig-owfpn",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 568 # Comments: 185",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T13:19:20.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 7.6,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-19ay4mx",
-      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
-      "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches machine learning, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T08:01:51.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 7.5,
-      "tags": [
-        "machine learning",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1th0s3l",
-      "title": "Blog Review: Dec. 23",
-      "url": "https://semiengineering.com/blog-review-dec-23-2/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T08:01:00.000Z",
-      "fetchedAt": "2026-12-24T02:26:23.928Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "semiconductor"
       ]
     },
     {
@@ -331,58 +462,6 @@
       "tags": [
         "dram",
         "storage"
-      ]
-    },
-    {
-      "id": "sig-1lgwdpq",
-      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
-      "source": "Blocks & Files",
-      "category": "systems",
-      "summary": "",
-      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-23T22:05:45.387Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "kioxia",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-nzk0ic",
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-23T22:05:45.387Z",
-      "score": 10,
-      "tags": [
-        "nand",
-        "micron",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1oljwun",
-      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-23T22:05:45.387Z",
-      "score": 9.5,
-      "tags": [
-        "ssd",
-        "qlc",
-        "pcie",
-        "kioxia"
       ]
     },
     {
@@ -1586,119 +1665,6 @@
       "tags": [
         "linux",
         "kernel"
-      ]
-    },
-    {
-      "id": "sig-1tgdo90",
-      "title": "Blog Review: Dec. 16",
-      "url": "https://semiengineering.com/blog-review-dec-16-3/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .",
-      "whyItMatters": "CXL keeps redrawing the memory–storage boundary; where it lands decides which workloads stay on NVMe drives at all.",
-      "publishedAt": "2026-12-16T08:01:20.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 8.4,
-      "tags": [
-        "cxl",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-p6hr8q",
-      "title": "Chip Industry Technical Paper Roundup: Dec. 15",
-      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeare",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-15T08:01:52.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "llm",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1hj6ttu",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "source": "Cloudflare Blog",
-      "category": "ai",
-      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
-      "whyItMatters": "Touches anthropic, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.6,
-      "tags": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-2olnbv",
-      "title": "Samsung uncloaks its UFS 5.0 tech",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/samsung-uncloaks-its-ufs-50-tech/5317023",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "Mobile-storage evolution often previews cost/power tricks that later reach client and enterprise SSD firmware.",
-      "publishedAt": "2026-12-16T15:58:00.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.1,
-      "tags": [
-        "ufs"
-      ]
-    },
-    {
-      "id": "sig-17w4pad",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "source": "Hacker News (front page)",
-      "category": "programming",
-      "summary": "458 points on Hacker News",
-      "whyItMatters": "Touches micron — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-16T14:29:14Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.1,
-      "tags": [
-        "micron"
-      ]
-    },
-    {
-      "id": "sig-1qh8wmm",
-      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
-      "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T08:01:43.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7.1,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1hxq13t",
-      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
-      "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weigh",
-      "whyItMatters": "Touches ai, communication, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-14T00:10:34.000Z",
-      "fetchedAt": "2026-12-17T05:59:10.256Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "communication",
-        "security"
       ]
     }
   ]
