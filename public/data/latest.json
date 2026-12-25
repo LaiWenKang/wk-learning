@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:09:01.583Z",
+  "generatedAt": "2026-12-25T15:46:12.108Z",
   "signals": [
     {
       "id": "sig-1lgwdpq",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -27,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 10,
       "tags": [
         "nand",
@@ -44,7 +44,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -63,7 +63,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -73,36 +73,52 @@
       ]
     },
     {
-      "id": "sig-1ogzop3",
-      "title": "adaptyteam/paywall-expert (Python) — trending new repo",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "source": "GitHub trending new repos (search API)",
+      "id": "sig-nkpb9p",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison's Weblog",
       "category": "programming",
-      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1148",
-      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-24T01:17:11Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 8.1,
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
+      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 8.9,
       "tags": [
         "claude code",
         "claude",
-        "python"
+        "github"
       ]
     },
     {
-      "id": "sig-1qysjzl",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
+      "id": "sig-1ldkgcw",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
       "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "10 points on Hacker News",
-      "whyItMatters": "Touches linux, productivity — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-25T06:44:12Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "category": "ai",
+      "summary": "5 points on Hacker News",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 8,
       "tags": [
-        "linux",
-        "productivity"
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-curhhj",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "5 points on Hacker News",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-25T14:59:14Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 8,
+      "tags": [
+        "ai",
+        "llm"
       ]
     },
     {
@@ -114,7 +130,7 @@
       "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 8,
       "tags": [
         "nvme",
@@ -131,11 +147,28 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 8,
       "tags": [
         "nvme",
         "u.2"
+      ]
+    },
+    {
+      "id": "sig-1ogzop3",
+      "title": "adaptyteam/paywall-expert (Python) — trending new repo",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1182",
+      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-24T01:17:11Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.9,
+      "tags": [
+        "claude code",
+        "claude",
+        "python"
       ]
     },
     {
@@ -147,8 +180,8 @@
       "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We s",
       "whyItMatters": "Touches llm, language model — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-25T05:00:00.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.7,
       "tags": [
         "llm",
         "language model"
@@ -163,11 +196,27 @@
       "summary": "arXiv:2612.40448v1 Announce Type: new Abstract: Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive lice",
       "whyItMatters": "Touches ai, claude — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-25T05:00:00.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7.9,
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.7,
       "tags": [
         "ai",
         "claude"
+      ]
+    },
+    {
+      "id": "sig-16ibbps",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News Best",
+      "category": "programming",
+      "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 498 # Comments: 222",
+      "whyItMatters": "Touches openai, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-24T20:02:13.000Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.5,
+      "tags": [
+        "openai",
+        "github"
       ]
     },
     {
@@ -179,8 +228,8 @@
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
       "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T10:29:47.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.5,
       "tags": [
         "claude code",
         "claude",
@@ -196,8 +245,8 @@
       "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
       "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T08:01:46.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7.7,
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.5,
       "tags": [
         "ai",
         "llm",
@@ -210,11 +259,11 @@
       "url": "https://github.com/yetone/alma",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android · ★ 2930",
+      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android · ★ 4214",
       "whyItMatters": "Touches ai, linux — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-24T12:09:19Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7.4,
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.2,
       "tags": [
         "ai",
         "linux"
@@ -229,30 +278,12 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "whyItMatters": "Touches claude, anthropic, llm — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T23:53:09.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7.4,
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
+      "score": 7.2,
       "tags": [
         "claude",
         "anthropic",
         "llm"
-      ]
-    },
-    {
-      "id": "sig-1woqabz",
-      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop (TypeScript) — trending new repo",
-      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学",
-      "whyItMatters": "Touches ai, claude code, claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T09:24:35Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "claude code",
-        "claude",
-        "typescript"
       ]
     },
     {
@@ -264,7 +295,7 @@
       "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T08:05:24.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 7,
       "tags": [
         "ai",
@@ -281,7 +312,7 @@
       "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T08:02:23.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 7,
       "tags": [
         "ai",
@@ -298,44 +329,11 @@
       "summary": "",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
+      "fetchedAt": "2026-12-25T15:46:12.108Z",
       "score": 7,
       "tags": [
         "telemetry",
         "ai"
-      ]
-    },
-    {
-      "id": "sig-1okhrga",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "coding agent",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-po9cmt",
-      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-      "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T16:04:32.000Z",
-      "fetchedAt": "2026-12-25T08:09:01.583Z",
-      "score": 6.9,
-      "tags": [
-        "ai",
-        "semiconductor"
       ]
     }
   ]
