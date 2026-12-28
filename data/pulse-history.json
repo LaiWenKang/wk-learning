@@ -1,6 +1,331 @@
 {
-  "updatedAt": "2026-12-27T23:39:42.508Z",
+  "updatedAt": "2026-12-28T03:23:24.224Z",
   "signals": [
+    {
+      "id": "sig-1wjh7zc",
+      "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
+      "url": "https://www.storagereview.com/news/kioxia-eg8-qlc-client-ssd-pcie-5-0-10300mbs",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T16:37:35.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 9.5,
+      "tags": [
+        "qlc",
+        "pcie",
+        "dram-less",
+        "kioxia",
+        "dram"
+      ]
+    },
+    {
+      "id": "sig-1gauuby",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "90 points on Hacker News",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T02:32:15Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 8,
+      "tags": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-ucvmz1",
+      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
+      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-21T18:55:07.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "pcie",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-nkpb9p",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison's Weblog",
+      "category": "programming",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
+      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7.2,
+      "tags": [
+        "claude code",
+        "claude",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-1ogzop3",
+      "title": "adaptyteam/paywall-expert (Python) — trending new repo",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1239",
+      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-24T01:17:11Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-1660jcn",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
+      "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-3ibrm0",
+      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
+      "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T08:01:46.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "llm",
+        "embedded"
+      ]
+    },
+    {
+      "id": "sig-srnq0k",
+      "title": "LiteLoaderCC/LiteloaderCC (JavaScript) — trending new repo",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ · ★ 1154",
+      "whyItMatters": "Touches claude code, claude, javascript — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-23T04:35:10Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "javascript"
+      ]
+    },
+    {
+      "id": "sig-q1swpo",
+      "title": "2026 In Review: Faster Design, Harder To Trust",
+      "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-22T08:05:24.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "security"
+      ]
+    },
+    {
+      "id": "sig-136s9n9",
+      "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+      "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-22T08:02:23.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "semiconductor",
+        "communication"
+      ]
+    },
+    {
+      "id": "sig-1okhrga",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "coding agent",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-s9501m",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the m",
+      "whyItMatters": "Touches anthropic, productivity — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.7,
+      "tags": [
+        "anthropic",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sig-1x5oifm",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "176 points on Hacker News",
+      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-28T00:56:44Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.4,
+      "tags": [
+        "linux"
+      ]
+    },
+    {
+      "id": "sig-1bxa2sd",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "39 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T00:19:36Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1qoww9",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "195 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-27T19:28:49Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.3,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1defskq",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "Hacker News (front page)",
+      "category": "communication",
+      "summary": "231 points on Hacker News",
+      "whyItMatters": "Touches communication — relevant to communicating with more impact.",
+      "publishedAt": "2026-12-27T15:05:27Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.2,
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "id": "sig-1aqlam0",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "368 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-27T13:29:24Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.1,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-gfnsmt",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison's Weblog",
+      "category": "programming",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
+      "whyItMatters": "Touches github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6.1,
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "id": "sig-8s1488",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "472 points on Hacker News",
+      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-27T10:13:54Z",
+      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "score": 6,
+      "tags": [
+        "linux"
+      ]
+    },
     {
       "id": "sig-1lgwdpq",
       "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
@@ -32,25 +357,6 @@
       "tags": [
         "nand",
         "micron",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1wjh7zc",
-      "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
-      "url": "https://www.storagereview.com/news/kioxia-eg8-qlc-client-ssd-pcie-5-0-10300mbs",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 9.5,
-      "tags": [
-        "qlc",
-        "pcie",
-        "dram-less",
-        "kioxia",
         "dram"
       ]
     },
@@ -89,124 +395,6 @@
       ]
     },
     {
-      "id": "sig-ucvmz1",
-      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
-      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 8,
-      "tags": [
-        "nvme",
-        "pcie",
-        "u.2"
-      ]
-    },
-    {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 8,
-      "tags": [
-        "nvme",
-        "u.2"
-      ]
-    },
-    {
-      "id": "sig-nkpb9p",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "source": "Simon Willison's Weblog",
-      "category": "programming",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
-      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-25T11:31:54.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7.3,
-      "tags": [
-        "claude code",
-        "claude",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1660jcn",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
-      "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T10:29:47.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-3ibrm0",
-      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
-      "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T08:01:46.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "llm",
-        "embedded"
-      ]
-    },
-    {
-      "id": "sig-q1swpo",
-      "title": "2026 In Review: Faster Design, Harder To Trust",
-      "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T08:05:24.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-136s9n9",
-      "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-      "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T08:02:23.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "communication"
-      ]
-    },
-    {
       "id": "sig-5wdxsz",
       "title": "Precisely IronStream gets mainframe telemetry data to AI",
       "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
@@ -220,39 +408,6 @@
       "tags": [
         "telemetry",
         "ai"
-      ]
-    },
-    {
-      "id": "sig-1okhrga",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "coding agent",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-s9501m",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the m",
-      "whyItMatters": "Touches anthropic, productivity — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-26T05:10:47.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 6.8,
-      "tags": [
-        "anthropic",
-        "productivity"
       ]
     },
     {
@@ -286,51 +441,6 @@
       ]
     },
     {
-      "id": "sig-1qoww9",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "141 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-27T19:28:49Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1defskq",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "source": "Hacker News (front page)",
-      "category": "communication",
-      "summary": "203 points on Hacker News",
-      "whyItMatters": "Touches communication — relevant to communicating with more impact.",
-      "publishedAt": "2026-12-27T15:05:27Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 6.3,
-      "tags": [
-        "communication"
-      ]
-    },
-    {
-      "id": "sig-1aqlam0",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "331 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-27T13:29:24Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 6.2,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "id": "sig-1dl9yie",
       "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
       "url": "https://github.com/CyberTofue/Superintelligence-1",
@@ -344,23 +454,6 @@
       "tags": [
         "language model",
         "github"
-      ]
-    },
-    {
-      "id": "sig-1ogzop3",
-      "title": "adaptyteam/paywall-expert (Python) — trending new repo",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "source": "GitHub trending new repos (search API)",
-      "category": "programming",
-      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1239",
-      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-24T01:17:11Z",
-      "fetchedAt": "2026-12-27T19:58:41.827Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "python"
       ]
     },
     {
@@ -392,36 +485,6 @@
       "tags": [
         "llm",
         "rust"
-      ]
-    },
-    {
-      "id": "sig-gfnsmt",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "source": "Simon Willison's Weblog",
-      "category": "programming",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
-      "whyItMatters": "Touches github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-27T12:25:25.000Z",
-      "fetchedAt": "2026-12-27T15:36:47.734Z",
-      "score": 6.4,
-      "tags": [
-        "github"
-      ]
-    },
-    {
-      "id": "sig-8s1488",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "213 points on Hacker News",
-      "whyItMatters": "Touches linux — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-27T10:13:54Z",
-      "fetchedAt": "2026-12-27T15:36:47.734Z",
-      "score": 6.4,
-      "tags": [
-        "linux"
       ]
     },
     {
@@ -1562,103 +1625,6 @@
         "semiconductor",
         "hbm",
         "performance"
-      ]
-    },
-    {
-      "id": "sig-1mce7wo",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 376 # Comments: 278",
-      "whyItMatters": "Touches openai, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-20T00:59:15.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7.3,
-      "tags": [
-        "openai",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-15sl3lc",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 276 # Comments: 63",
-      "whyItMatters": "Touches ai, claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-19T21:29:21.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7.2,
-      "tags": [
-        "ai",
-        "claude"
-      ]
-    },
-    {
-      "id": "sig-1ntjg2p",
-      "title": "the-shop/mitnc — trending new repo",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · ★ 12412",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-19T13:24:49Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1nfhgkm",
-      "title": "lymvista/DeskDive (Rust) — trending new repo",
-      "url": "https://github.com/lymvista/DeskDive",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · ★ 4519",
-      "whyItMatters": "Touches openai, rust, linux — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T09:45:49Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 7,
-      "tags": [
-        "openai",
-        "rust",
-        "linux"
-      ]
-    },
-    {
-      "id": "sig-1kc20v5",
-      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
-      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
-      "source": "Semiconductor Engineering",
-      "category": "programming",
-      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional ",
-      "whyItMatters": "Touches embedded, security — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-18T22:04:56.000Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 6.6,
-      "tags": [
-        "embedded",
-        "security"
-      ]
-    },
-    {
-      "id": "sig-1vctkoj",
-      "title": "Bndrwe/bob (Python) — trending new repo",
-      "url": "https://github.com/Bndrwe/bob",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs. · ★ 2382",
-      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T20:56:48Z",
-      "fetchedAt": "2026-12-21T01:03:05.175Z",
-      "score": 6.6,
-      "tags": [
-        "ai",
-        "python"
       ]
     }
   ]
