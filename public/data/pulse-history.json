@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-28T03:23:24.224Z",
+  "updatedAt": "2026-12-28T12:16:42.487Z",
   "signals": [
+    {
+      "id": "sig-1lgwdpq",
+      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
+      "source": "Blocks & Files",
+      "category": "systems",
+      "summary": "",
+      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-21T13:48:00.000Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "kioxia",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-nzk0ic",
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-12-18T14:03:12.000Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 10,
+      "tags": [
+        "nand",
+        "micron",
+        "dram"
+      ]
+    },
     {
       "id": "sig-1wjh7zc",
       "title": "KIOXIA EG8 Moves QLC Client SSDs to PCIe 5.0 at Up to 10,300MB/s",
@@ -10,7 +44,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -21,19 +55,21 @@
       ]
     },
     {
-      "id": "sig-1gauuby",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "90 points on Hacker News",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-28T02:32:15Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
-      "score": 8,
+      "id": "sig-1oljwun",
+      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 9.5,
       "tags": [
-        "claude",
-        "anthropic"
+        "ssd",
+        "qlc",
+        "pcie",
+        "kioxia"
       ]
     },
     {
@@ -45,7 +81,7 @@
       "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 8,
       "tags": [
         "nvme",
@@ -62,11 +98,59 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 8,
       "tags": [
         "nvme",
         "u.2"
+      ]
+    },
+    {
+      "id": "sig-1lfos6s",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=5",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T02:37:09.000Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 7.7,
+      "tags": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-1gauuby",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "1661 points on Hacker News",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T02:32:15Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 7.7,
+      "tags": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-1pheep2",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 461 # Comments: 331",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-27T23:05:55.000Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 7.6,
+      "tags": [
+        "claude",
+        "anthropic"
       ]
     },
     {
@@ -78,8 +162,8 @@
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
       "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-25T11:31:54.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
-      "score": 7.2,
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 7,
       "tags": [
         "claude code",
         "claude",
@@ -92,10 +176,10 @@
       "url": "https://github.com/adaptyteam/paywall-expert",
       "source": "GitHub trending new repos (search API)",
       "category": "programming",
-      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1239",
+      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1247",
       "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-24T01:17:11Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "claude code",
@@ -112,7 +196,7 @@
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
       "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T10:29:47.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "claude code",
@@ -129,7 +213,7 @@
       "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
       "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-23T08:01:46.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "ai",
@@ -143,10 +227,10 @@
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "source": "GitHub trending new repos (search API)",
       "category": "programming",
-      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ · ★ 1154",
+      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ · ★ 2025",
       "whyItMatters": "Touches claude code, claude, javascript — relevant to sharpening day-to-day engineering skills.",
       "publishedAt": "2026-12-23T04:35:10Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "claude code",
@@ -163,7 +247,7 @@
       "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, security — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T08:05:24.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "ai",
@@ -180,12 +264,28 @@
       "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches ai, semiconductor, communication — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-22T08:02:23.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "ai",
         "semiconductor",
         "communication"
+      ]
+    },
+    {
+      "id": "sig-5wdxsz",
+      "title": "Precisely IronStream gets mainframe telemetry data to AI",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-12-16T14:56:27.000Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 7,
+      "tags": [
+        "telemetry",
+        "ai"
       ]
     },
     {
@@ -197,7 +297,7 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
       "score": 7,
       "tags": [
         "ai",
@@ -214,11 +314,26 @@
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the m",
       "whyItMatters": "Touches anthropic, productivity — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-26T05:10:47.000Z",
-      "fetchedAt": "2026-12-28T03:23:24.224Z",
-      "score": 6.7,
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 6.5,
       "tags": [
         "anthropic",
         "productivity"
+      ]
+    },
+    {
+      "id": "sig-1tn0zib",
+      "title": "The Fault Lines Under the AI Boom",
+      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "9 points on Hacker News",
+      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T09:15:47Z",
+      "fetchedAt": "2026-12-28T12:16:42.487Z",
+      "score": 6.4,
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -327,58 +442,6 @@
       ]
     },
     {
-      "id": "sig-1lgwdpq",
-      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
-      "source": "Blocks & Files",
-      "category": "systems",
-      "summary": "",
-      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "kioxia",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-nzk0ic",
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 10,
-      "tags": [
-        "nand",
-        "micron",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1oljwun",
-      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 9.5,
-      "tags": [
-        "ssd",
-        "qlc",
-        "pcie",
-        "kioxia"
-      ]
-    },
-    {
       "id": "sig-cuu9p6",
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
@@ -392,22 +455,6 @@
       "tags": [
         "claude",
         "anthropic"
-      ]
-    },
-    {
-      "id": "sig-5wdxsz",
-      "title": "Precisely IronStream gets mainframe telemetry data to AI",
-      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
-      "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-27T23:39:42.508Z",
-      "score": 7,
-      "tags": [
-        "telemetry",
-        "ai"
       ]
     },
     {
@@ -1540,91 +1587,6 @@
       "tags": [
         "anthropic",
         "github"
-      ]
-    },
-    {
-      "id": "sig-nvsqpr",
-      "title": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
-      "url": "https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/",
-      "source": "ServeTheHome",
-      "category": "semiconductor",
-      "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-15T23:00:35.000Z",
-      "fetchedAt": "2026-12-21T07:05:39.986Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "nand",
-        "nvme",
-        "u.2",
-        "sk hynix"
-      ]
-    },
-    {
-      "id": "sig-3ezgpu",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "160 points on Hacker News",
-      "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T01:45:19Z",
-      "fetchedAt": "2026-12-21T07:05:39.986Z",
-      "score": 7.9,
-      "tags": [
-        "ai",
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-l69l3x",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "522 points on Hacker News",
-      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T00:41:17Z",
-      "fetchedAt": "2026-12-21T07:05:39.986Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-12ofab3",
-      "title": "Chip Industry Week In Review",
-      "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appea",
-      "whyItMatters": "Touches micron, ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-21T07:05:39.986Z",
-      "score": 7,
-      "tags": [
-        "micron",
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-jr6i37",
-      "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-      "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-17T08:03:18.000Z",
-      "fetchedAt": "2026-12-21T07:05:39.986Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "hbm",
-        "performance"
       ]
     }
   ]
