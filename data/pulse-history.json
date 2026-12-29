@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:22:55.292Z",
+  "updatedAt": "2026-12-29T12:58:09.559Z",
   "signals": [
     {
       "id": "sig-1lgwdpq",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -27,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
       "score": 10,
       "tags": [
         "nand",
@@ -44,7 +44,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -63,13 +63,47 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
       "score": 9.5,
       "tags": [
         "ssd",
         "qlc",
         "pcie",
         "kioxia"
+      ]
+    },
+    {
+      "id": "sig-1ubpk7x",
+      "title": "andrew-babo/gflow4ai (TypeScript) — trending new repo",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. · ★ 1342",
+      "whyItMatters": "Touches ai, claude, typescript — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T09:47:29Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 8.9,
+      "tags": [
+        "ai",
+        "claude",
+        "typescript"
+      ]
+    },
+    {
+      "id": "sig-1k8lzxn",
+      "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+      "url": "https://arxiv.org/abs/2612.41889",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.41889v1 Announce Type: new Abstract: Studies of what coding agents change on GitHub depend on knowing which work is human. Excluding bot accounts is not enough: Claude Code, Codex and Cursor open pull requests from the account of the person who runs them. We measure ho",
+      "whyItMatters": "Touches claude code, claude, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 8.8,
+      "tags": [
+        "claude code",
+        "claude",
+        "github"
       ]
     },
     {
@@ -81,11 +115,27 @@
       "summary": "SK hynix has completed development of HBM4E and started mass production, beginning with an 8-high stack of 32Gb DRAM dies that delivers 32GB per stack. The company puts interface speed at more than 16Gbps per pin and power efficiency at more than 20% better than HBM4. Customer qu",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-28T19:03:49.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 8.7,
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 8.5,
       "tags": [
         "sk hynix",
         "dram"
+      ]
+    },
+    {
+      "id": "sig-1plnz2t",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "102 points on Hacker News",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T11:12:53Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 8,
+      "tags": [
+        "claude",
+        "anthropic"
       ]
     },
     {
@@ -97,7 +147,7 @@
       "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
       "score": 8,
       "tags": [
         "nvme",
@@ -114,11 +164,91 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
       "score": 8,
       "tags": [
         "nvme",
         "u.2"
+      ]
+    },
+    {
+      "id": "sig-53plze",
+      "title": "Semiconductor Engineering’s Top Tech Videos",
+      "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T08:01:00.000Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1k8m0mc",
+      "title": "AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models",
+      "url": "https://arxiv.org/abs/2612.41927",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.41927v1 Announce Type: new Abstract: LLM-based coding agents can now resolve real repository issues, but they are designed around large hosted models. Developers who cannot share proprietary code, or cannot afford frontier inference, must instead rely on small open-wei",
+      "whyItMatters": "Touches llm, software engineering — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "sig-1k8m0rw",
+      "title": "From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models",
+      "url": "https://arxiv.org/abs/2612.41989",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.41989v1 Announce Type: new Abstract: AI-enabled software increasingly relies on deep neural networks (DNNs). Misclassifications remain difficult to eliminate and can compromise reliability in deployment. Systematic DNN testing is therefore essential. With limited label",
+      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-1k8mmma",
+      "title": "Feeding the Tensor Unit: A Latency Limit for the Roofline Model",
+      "url": "https://arxiv.org/abs/2612.42285",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.42285v1 Announce Type: new Abstract: A tensor unit is designed for peak performance but achieves only the rate at which its multipliers are fed. The roofline model treats this as a trade-off between compute and memory-bandwidth limits. AI's large matrix multiplications",
+      "whyItMatters": "Touches ai, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1k8mncw",
+      "title": "HuffEdge: A Resource-Efficient FPGA Accelerator for Memory-Bound LLM Inference via Entropy-Aware Quantization and Huffman Coding",
+      "url": "https://arxiv.org/abs/2612.42346",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.42346v1 Announce Type: new Abstract: The growing size of large language models creates big demands on memory bandwidth and data transfer, which makes it challenging to infer them on edge and embedded platforms with limited memory bandwidth, such as FPGAs. During the in",
+      "whyItMatters": "Touches llm, embedded — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "embedded"
       ]
     },
     {
@@ -130,8 +260,8 @@
       "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin,",
       "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-28T22:41:38.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 7.8,
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.6,
       "tags": [
         "ai",
         "semiconductor"
@@ -146,8 +276,8 @@
       "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs",
       "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-28T22:32:18.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 7.8,
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.6,
       "tags": [
         "llm",
         "performance"
@@ -162,8 +292,8 @@
       "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patte",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-28T21:46:35.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 7.8,
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.6,
       "tags": [
         "llm",
         "hbm"
@@ -175,11 +305,11 @@
       "url": "https://edison-land.github.io/fraude/?lang=en",
       "source": "Hacker News Best",
       "category": "ai",
-      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 442 # Comments: 93",
+      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 496 # Comments: 95",
       "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-28T20:39:57.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 7.8,
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.5,
       "tags": [
         "anthropic",
         "github"
@@ -194,8 +324,8 @@
       "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK hynix Starts Mass Production of 8-High HBM4E appeared first on ServeTheHome .",
       "whyItMatters": "Touches sk hynix — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-29T03:48:57.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 7.5,
+      "fetchedAt": "2026-12-29T12:58:09.559Z",
+      "score": 7.2,
       "tags": [
         "sk hynix"
       ]
@@ -1450,40 +1580,6 @@
       "tags": [
         "llm",
         "communication"
-      ]
-    },
-    {
-      "id": "sig-oh2xit",
-      "title": "Seagate FireCuda Forge 20TB Review: An $899 Hybrid Drive That Ships Without Its SSD",
-      "url": "https://www.storagereview.com/review/seagate-firecuda-forge-20tb-review",
-      "source": "StorageReview",
-      "category": "systems",
-      "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first Seagate product to fe",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-14T19:14:37.000Z",
-      "fetchedAt": "2026-12-22T11:17:51.737Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "nvme",
-        "seagate",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-17l82k3",
-      "title": "Solidigm presenting penta-level cell flash at 2027 ISSCC conference",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/15/solidigm-presenting-penta-level-cell-flash-at-2027-isscc-conference/5316635",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-15T11:49:00.000Z",
-      "fetchedAt": "2026-12-22T11:17:51.737Z",
-      "score": 8,
-      "tags": [
-        "penta-level",
-        "solidigm"
       ]
     }
   ]
