@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:34:54.553Z",
+  "updatedAt": "2026-12-29T04:22:55.292Z",
   "signals": [
     {
       "id": "sig-1lgwdpq",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -27,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
       "score": 10,
       "tags": [
         "nand",
@@ -44,7 +44,7 @@
       "summary": "KIOXIA has announced the EG8 Series, a family of DRAM-less client SSDs for PC OEMs that pairs the company’s BiCS FLASH generation 8 QLC flash with a PCIe 5.0 interface. The top 2,048GB model is rated for sequential reads up to 10,300MB/s and sequential writes up to 10,000MB/s, an",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T16:37:35.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
       "score": 9.5,
       "tags": [
         "qlc",
@@ -63,7 +63,7 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
       "score": 9.5,
       "tags": [
         "ssd",
@@ -81,43 +81,11 @@
       "summary": "SK hynix has completed development of HBM4E and started mass production, beginning with an 8-high stack of 32Gb DRAM dies that delivers 32GB per stack. The company puts interface speed at more than 16Gbps per pin and power efficiency at more than 20% better than HBM4. Customer qu",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-28T19:03:49.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 8.9,
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 8.7,
       "tags": [
         "sk hynix",
         "dram"
-      ]
-    },
-    {
-      "id": "sig-1udeuwt",
-      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-28T22:32:18.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 8,
-      "tags": [
-        "llm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1ic8sq2",
-      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patte",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-28T21:46:35.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 8,
-      "tags": [
-        "llm",
-        "hbm"
       ]
     },
     {
@@ -129,7 +97,7 @@
       "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
       "score": 8,
       "tags": [
         "nvme",
@@ -146,11 +114,223 @@
       "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
       "score": 8,
       "tags": [
         "nvme",
         "u.2"
+      ]
+    },
+    {
+      "id": "sig-de5tfo",
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin,",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T22:41:38.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1udeuwt",
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs",
+      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T22:32:18.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1ic8sq2",
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patte",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-28T21:46:35.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-1re4gt7",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 442 # Comments: 93",
+      "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T20:39:57.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7.8,
+      "tags": [
+        "anthropic",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-154j5ho",
+      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+      "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+      "source": "ServeTheHome",
+      "category": "systems",
+      "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK hynix Starts Mass Production of 8-High HBM4E appeared first on ServeTheHome .",
+      "whyItMatters": "Touches sk hynix — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-29T03:48:57.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7.5,
+      "tags": [
+        "sk hynix"
+      ]
+    },
+    {
+      "id": "sig-nkpb9p",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison's Weblog",
+      "category": "programming",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
+      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-1ogzop3",
+      "title": "adaptyteam/paywall-expert (Python) — trending new repo",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1261",
+      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-24T01:17:11Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-1660jcn",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
+      "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-3ibrm0",
+      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
+      "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-23T08:01:46.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "llm",
+        "embedded"
+      ]
+    },
+    {
+      "id": "sig-srnq0k",
+      "title": "LiteLoaderCC/LiteloaderCC (JavaScript) — trending new repo",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "source": "GitHub trending new repos (search API)",
+      "category": "programming",
+      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ · ★ 2604",
+      "whyItMatters": "Touches claude code, claude, javascript — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-23T04:35:10Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "javascript"
+      ]
+    },
+    {
+      "id": "sig-5wdxsz",
+      "title": "Precisely IronStream gets mainframe telemetry data to AI",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
+      "source": "Blocks & Files",
+      "category": "ai",
+      "summary": "",
+      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
+      "publishedAt": "2026-12-16T14:56:27.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "telemetry",
+        "ai"
+      ]
+    },
+    {
+      "id": "sig-1okhrga",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 7,
+      "tags": [
+        "ai",
+        "coding agent",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-qfs6ca",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News (front page)",
+      "category": "ai",
+      "summary": "138 points on Hacker News",
+      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T01:18:53Z",
+      "fetchedAt": "2026-12-29T04:22:55.292Z",
+      "score": 6.4,
+      "tags": [
+        "claude"
       ]
     },
     {
@@ -199,124 +379,6 @@
       "tags": [
         "claude",
         "anthropic"
-      ]
-    },
-    {
-      "id": "sig-nkpb9p",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "source": "Simon Willison's Weblog",
-      "category": "programming",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
-      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-25T11:31:54.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1ogzop3",
-      "title": "adaptyteam/paywall-expert (Python) — trending new repo",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "source": "GitHub trending new repos (search API)",
-      "category": "programming",
-      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. · ★ 1257",
-      "whyItMatters": "Touches claude code, claude, python — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-24T01:17:11Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "python"
-      ]
-    },
-    {
-      "id": "sig-1660jcn",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
-      "whyItMatters": "Touches claude code, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T10:29:47.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-3ibrm0",
-      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Tec",
-      "whyItMatters": "Touches ai, llm, embedded — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-23T08:01:46.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "llm",
-        "embedded"
-      ]
-    },
-    {
-      "id": "sig-srnq0k",
-      "title": "LiteLoaderCC/LiteloaderCC (JavaScript) — trending new repo",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "source": "GitHub trending new repos (search API)",
-      "category": "programming",
-      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ · ★ 2427",
-      "whyItMatters": "Touches claude code, claude, javascript — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-23T04:35:10Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "javascript"
-      ]
-    },
-    {
-      "id": "sig-5wdxsz",
-      "title": "Precisely IronStream gets mainframe telemetry data to AI",
-      "url": "https://www.blocksandfiles.com/data-management/2026/12/16/precisely-ironstream-gets-mainframe-telemetry-data-to-ai/5317045",
-      "source": "Blocks & Files",
-      "category": "ai",
-      "summary": "",
-      "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
-      "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "telemetry",
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1okhrga",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2026-12-28T22:34:54.553Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "coding agent",
-        "github"
       ]
     },
     {
@@ -1422,217 +1484,6 @@
       "tags": [
         "penta-level",
         "solidigm"
-      ]
-    },
-    {
-      "id": "sig-15aolqi",
-      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: ",
-      "whyItMatters": "Touches micron, ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-18T23:20:02.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 8.5,
-      "tags": [
-        "micron",
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1m7xt29",
-      "title": "Foundry Technologies For AI-Driven Mobile Devices",
-      "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor, performance — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-21T08:01:49.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 8.4,
-      "tags": [
-        "ai",
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-138gjqr",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "170 points on Hacker News",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T00:09:39Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.9,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-j4bmcp",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previo",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T23:59:32.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.9,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1kue4nr",
-      "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-      "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this",
-      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T18:37:33.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.7,
-      "tags": [
-        "ai",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-qd2bj4",
-      "title": "Five Levels of Agentic AI Autonomy (eBook)",
-      "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T08:04:59.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1kijpn2",
-      "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-      "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches semiconductor, performance — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-21T08:03:22.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.4,
-      "tags": [
-        "semiconductor",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-e2f88i",
-      "title": "Agentic Coverage Closure",
-      "url": "https://semiengineering.com/agentic-coverage-closure/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Accelerating functional verification with multi-agent AI. The post Agentic Coverage Closure appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T08:02:39.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1f2d7fp",
-      "title": "Limiters To An AI Flow",
-      "url": "https://semiengineering.com/limiters-to-an-ai-flow/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change. The post Limiters To An AI Flow appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T08:01:51.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1k7darw",
-      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-      "url": "https://arxiv.org/abs/2612.29776",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is wh",
-      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1k7d9t1",
-      "title": "Energy--reliability tradeoffs at the limits of CMOS voltage scaling",
-      "url": "https://arxiv.org/abs/2612.29625",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.29625v1 Announce Type: new Abstract: AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \\emph{reliably unreliable} digital processors: this work develops a complete physical theory of the \\emph{energy-reliability tradeoffs} inh",
-      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-22T03:57:00.969Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "reliability"
-      ]
-    },
-    {
-      "id": "sig-kb1uge",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 563 # Comments: 129",
-      "whyItMatters": "Touches ai, claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T01:30:52.000Z",
-      "fetchedAt": "2026-12-21T23:16:39.927Z",
-      "score": 8.4,
-      "tags": [
-        "ai",
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1k7dcat",
-      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
-      "url": "https://arxiv.org/abs/2612.29913",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.29913v1 Announce Type: new Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler that maps workloads onto it efficiently, and building one by hand takes substantial expert effort. LLM agents can write eff",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-21T23:16:39.927Z",
-      "score": 7.5,
-      "tags": [
-        "llm",
-        "performance"
       ]
     }
   ]
