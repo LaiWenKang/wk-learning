@@ -1,21 +1,331 @@
 {
-  "updatedAt": "2026-12-30T01:40:03.554Z",
+  "updatedAt": "2026-12-30T08:41:56.112Z",
   "signals": [
+    {
+      "id": "sig-1lgwdpq",
+      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
+      "source": "Blocks & Files",
+      "category": "systems",
+      "summary": "",
+      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-21T13:48:00.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 10,
+      "tags": [
+        "ssd",
+        "kioxia",
+        "storage"
+      ]
+    },
+    {
+      "id": "sig-nzk0ic",
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
+      "publishedAt": "2026-12-18T14:03:12.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 10,
+      "tags": [
+        "nand",
+        "micron",
+        "dram"
+      ]
+    },
+    {
+      "id": "sig-1oljwun",
+      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+      "source": "Blocks & Files",
+      "category": "semiconductor",
+      "summary": "",
+      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 9.5,
+      "tags": [
+        "ssd",
+        "qlc",
+        "pcie",
+        "kioxia"
+      ]
+    },
     {
       "id": "sig-1ubpk7x",
       "title": "andrew-babo/gflow4ai (TypeScript) — trending new repo",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. · ★ 2071",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. · ★ 2109",
       "whyItMatters": "Touches ai, claude, typescript — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-29T09:47:29Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 8.6,
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 8.4,
       "tags": [
         "ai",
         "claude",
         "typescript"
+      ]
+    },
+    {
+      "id": "sig-ktdugf",
+      "title": "SK hynix HBM4E Enters Mass Production as an 8-High, 32GB Stack Before Customer Qualification Wraps",
+      "url": "https://www.storagereview.com/news/sk-hynix-hbm4e-mass-production-8-high-32gb-stack",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "SK hynix has completed development of HBM4E and started mass production, beginning with an 8-high stack of 32Gb DRAM dies that delivers 32GB per stack. The company puts interface speed at more than 16Gbps per pin and power efficiency at more than 20% better than HBM4. Customer qu",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-28T19:03:49.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 8,
+      "tags": [
+        "sk hynix",
+        "dram"
+      ]
+    },
+    {
+      "id": "sig-ucvmz1",
+      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
+      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-21T18:55:07.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "pcie",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-hhkpx8",
+      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
+      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
+      "source": "StorageReview",
+      "category": "semiconductor",
+      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
+      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
+      "publishedAt": "2026-12-18T20:57:13.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 8,
+      "tags": [
+        "nvme",
+        "u.2"
+      ]
+    },
+    {
+      "id": "sig-1k8p092",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation ",
+      "whyItMatters": "Touches ai, reliability — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "reliability"
+      ]
+    },
+    {
+      "id": "sig-1k8p1tq",
+      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "url": "https://arxiv.org/abs/2612.45710",
+      "source": "arXiv cs.AI (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.45710v1 Announce Type: new Abstract: The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources, alongsi",
+      "whyItMatters": "Touches ai, productivity — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.9,
+      "tags": [
+        "ai",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sig-1k0c3pr",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison's Weblog",
+      "category": "ai",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "openai"
+      ]
+    },
+    {
+      "id": "sig-1xtiw4m",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News (front page)",
+      "category": "systems",
+      "summary": "234 points on Hacker News",
+      "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
+      "publishedAt": "2026-12-29T20:17:47Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.7,
+      "tags": [
+        "linux",
+        "kernel"
+      ]
+    },
+    {
+      "id": "sig-43iwjn",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 695 # Comments: 320",
+      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T18:35:08.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-1ihl663",
+      "title": "Goose v1.61.0 Hands-On: Running Local LLMs on Windows",
+      "url": "https://www.storagereview.com/review/goose-v1-61-0-hands-on-running-local-llms-on-windows",
+      "source": "StorageReview",
+      "category": "ai",
+      "summary": "Most of the local LLM applications we’ve tested focus on getting a model running and making it easy to chat with. Goose takes a different approach, combining a desktop chat interface with tools that let AI models work with files, applications, and other parts of your computer. It",
+      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T18:05:47.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.6,
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "sig-1plnz2t",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 644 # Comments: 256",
+      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.4,
+      "tags": [
+        "claude",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "sig-53plze",
+      "title": "Semiconductor Engineering’s Top Tech Videos",
+      "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-29T08:01:00.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.3,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-de5tfo",
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin,",
+      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T22:41:38.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.1,
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "sig-1udeuwt",
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs",
+      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T22:32:18.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7.1,
+      "tags": [
+        "llm",
+        "performance"
+      ]
+    },
+    {
+      "id": "sig-1ic8sq2",
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+      "source": "Semiconductor Engineering",
+      "category": "ai",
+      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patte",
+      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
+      "publishedAt": "2026-12-28T21:46:35.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7,
+      "tags": [
+        "llm",
+        "hbm"
+      ]
+    },
+    {
+      "id": "sig-1re4gt7",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News Best",
+      "category": "ai",
+      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 530 # Comments: 116",
+      "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-28T20:39:57.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7,
+      "tags": [
+        "anthropic",
+        "github"
+      ]
+    },
+    {
+      "id": "sig-nkpb9p",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison's Weblog",
+      "category": "programming",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
+      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "fetchedAt": "2026-12-30T08:41:56.112Z",
+      "score": 7,
+      "tags": [
+        "claude code",
+        "claude",
+        "github"
       ]
     },
     {
@@ -33,151 +343,6 @@
         "claude code",
         "claude",
         "github"
-      ]
-    },
-    {
-      "id": "sig-ktdugf",
-      "title": "SK hynix HBM4E Enters Mass Production as an 8-High, 32GB Stack Before Customer Qualification Wraps",
-      "url": "https://www.storagereview.com/news/sk-hynix-hbm4e-mass-production-8-high-32gb-stack",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "SK hynix has completed development of HBM4E and started mass production, beginning with an 8-high stack of 32Gb DRAM dies that delivers 32GB per stack. The company puts interface speed at more than 16Gbps per pin and power efficiency at more than 20% better than HBM4. Customer qu",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-28T19:03:49.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 8.1,
-      "tags": [
-        "sk hynix",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1k0c3pr",
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "source": "Simon Willison's Weblog",
-      "category": "ai",
-      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
-      "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-30T01:28:11.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 8,
-      "tags": [
-        "ai",
-        "openai"
-      ]
-    },
-    {
-      "id": "sig-ucvmz1",
-      "title": "QNAP TDS-h6889AXU-RP Puts 68 Bays and More Than 1PB Usable in 4U, With Expansion to 5PB in 20U",
-      "url": "https://www.storagereview.com/news/qnap-tds-h6889axu-rp-68-bay-4u-nas-1pb-usable",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 8,
-      "tags": [
-        "nvme",
-        "pcie",
-        "u.2"
-      ]
-    },
-    {
-      "id": "sig-hhkpx8",
-      "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs",
-      "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
-      "source": "StorageReview",
-      "category": "semiconductor",
-      "summary": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seaga",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-18T20:57:13.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 8,
-      "tags": [
-        "nvme",
-        "u.2"
-      ]
-    },
-    {
-      "id": "sig-1xtiw4m",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "source": "Hacker News (front page)",
-      "category": "systems",
-      "summary": "155 points on Hacker News",
-      "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-29T20:17:47Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.9,
-      "tags": [
-        "linux",
-        "kernel"
-      ]
-    },
-    {
-      "id": "sig-43iwjn",
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 619 # Comments: 272",
-      "whyItMatters": "Touches ai, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-29T18:35:08.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1ihl663",
-      "title": "Goose v1.61.0 Hands-On: Running Local LLMs on Windows",
-      "url": "https://www.storagereview.com/review/goose-v1-61-0-hands-on-running-local-llms-on-windows",
-      "source": "StorageReview",
-      "category": "ai",
-      "summary": "Most of the local LLM applications we’ve tested focus on getting a model running and making it easy to chat with. Goose takes a different approach, combining a desktop chat interface with tools that let AI models work with files, applications, and other parts of your computer. It",
-      "whyItMatters": "Touches ai, llm — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-29T18:05:47.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.8,
-      "tags": [
-        "ai",
-        "llm"
-      ]
-    },
-    {
-      "id": "sig-1plnz2t",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 625 # Comments: 244",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-29T11:12:53.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.6,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-53plze",
-      "title": "Semiconductor Engineering’s Top Tech Videos",
-      "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-29T08:01:00.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "semiconductor"
       ]
     },
     {
@@ -245,70 +410,6 @@
       ]
     },
     {
-      "id": "sig-de5tfo",
-      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
-      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin,",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-28T22:41:38.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.3,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1udeuwt",
-      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs",
-      "whyItMatters": "Touches llm, performance — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-28T22:32:18.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.2,
-      "tags": [
-        "llm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1ic8sq2",
-      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patte",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-28T21:46:35.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.2,
-      "tags": [
-        "llm",
-        "hbm"
-      ]
-    },
-    {
-      "id": "sig-1re4gt7",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 527 # Comments: 115",
-      "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-28T20:39:57.000Z",
-      "fetchedAt": "2026-12-30T01:40:03.554Z",
-      "score": 7.2,
-      "tags": [
-        "anthropic",
-        "github"
-      ]
-    },
-    {
       "id": "sig-l6ksiw",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
@@ -322,58 +423,6 @@
       "tags": [
         "claude",
         "github"
-      ]
-    },
-    {
-      "id": "sig-1lgwdpq",
-      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
-      "source": "Blocks & Files",
-      "category": "systems",
-      "summary": "",
-      "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
-      "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2026-12-29T20:41:56.111Z",
-      "score": 10,
-      "tags": [
-        "ssd",
-        "kioxia",
-        "storage"
-      ]
-    },
-    {
-      "id": "sig-nzk0ic",
-      "title": "Tight DRAM and NAND supply powers strong Micron Q1",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
-      "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2026-12-29T20:41:56.111Z",
-      "score": 10,
-      "tags": [
-        "nand",
-        "micron",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1oljwun",
-      "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-      "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-      "source": "Blocks & Files",
-      "category": "semiconductor",
-      "summary": "",
-      "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
-      "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2026-12-29T20:41:56.111Z",
-      "score": 9.5,
-      "tags": [
-        "ssd",
-        "qlc",
-        "pcie",
-        "kioxia"
       ]
     },
     {
@@ -408,23 +457,6 @@
       "score": 7.2,
       "tags": [
         "sk hynix"
-      ]
-    },
-    {
-      "id": "sig-nkpb9p",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "source": "Simon Willison's Weblog",
-      "category": "programming",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
-      "whyItMatters": "Touches claude code, claude, github — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-25T11:31:54.000Z",
-      "fetchedAt": "2026-12-29T04:22:55.292Z",
-      "score": 7,
-      "tags": [
-        "claude code",
-        "claude",
-        "github"
       ]
     },
     {
@@ -1479,155 +1511,6 @@
         "claude code",
         "claude",
         "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1amx1ow",
-      "title": "Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series",
-      "url": "https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/",
-      "source": "ServeTheHome",
-      "category": "semiconductor",
-      "summary": "Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027 The post Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series appeared first on ServeTheHome .",
-      "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
-      "publishedAt": "2026-12-17T02:58:12.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 9.5,
-      "tags": [
-        "nvme",
-        "qlc",
-        "pcie",
-        "gen5",
-        "dram-less"
-      ]
-    },
-    {
-      "id": "sig-1k7whfj",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Exis",
-      "whyItMatters": "Touches ai, llm, language model — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 8.4,
-      "tags": [
-        "ai",
-        "llm",
-        "language model"
-      ]
-    },
-    {
-      "id": "sig-1k7wktk",
-      "title": "Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory",
-      "url": "https://arxiv.org/abs/2612.31869",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.31869v1 Announce Type: new Abstract: Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with multi-head attention, in which every qu",
-      "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 8.4,
-      "tags": [
-        "llm",
-        "language model",
-        "dram"
-      ]
-    },
-    {
-      "id": "sig-1k7x5wf",
-      "title": "Intermittent Hardware Faults in ML Training: Modeling Fidelity and Detection Gaps",
-      "url": "https://arxiv.org/abs/2612.32094",
-      "source": "arXiv cs.AR (hardware architecture)",
-      "category": "ai",
-      "summary": "arXiv:2612.32094v1 Announce Type: new Abstract: Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training. Understanding their impact requires full training runs, but gate-level simulation is prohibitively slow. Prior studie",
-      "whyItMatters": "Enterprise customers encode expectations in specs and quals — their requirement changes are literally tomorrow's test checklist.",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 8.4,
-      "tags": [
-        "hyperscaler",
-        "machine learning"
-      ]
-    },
-    {
-      "id": "sig-1laqtv3",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've ca",
-      "whyItMatters": "Touches claude, anthropic — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T18:13:58.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 7.7,
-      "tags": [
-        "claude",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "sig-1j40n25",
-      "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-      "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches machine learning, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-22T08:08:11.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 7.5,
-      "tags": [
-        "machine learning",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-5xk4kc",
-      "title": "Can AI Capture Chip Design Expertise?",
-      "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
-      "source": "Semiconductor Engineering",
-      "category": "semiconductor",
-      "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to understanding the hardware landscape.",
-      "publishedAt": "2026-12-22T08:03:10.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-akodhn",
-      "title": "Physics Matters More In AI-Driven EDA",
-      "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
-      "source": "Semiconductor Engineering",
-      "category": "ai",
-      "summary": "As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical. The post Physics Matters More In AI-Driven EDA appeared first on Semiconductor Engineering .",
-      "whyItMatters": "Touches ai, semiconductor — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T08:01:08.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 7.5,
-      "tags": [
-        "ai",
-        "semiconductor"
-      ]
-    },
-    {
-      "id": "sig-1la300i",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 1259 # Comments: 349",
-      "whyItMatters": "Touches anthropic, security — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-22T07:34:38.000Z",
-      "fetchedAt": "2026-12-23T03:14:30.454Z",
-      "score": 7.5,
-      "tags": [
-        "anthropic",
-        "security"
       ]
     }
   ]
