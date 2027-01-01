@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:57:18.515Z",
+  "generatedAt": "2027-01-01T12:30:37.498Z",
   "signals": [
     {
       "id": "sig-1lgwdpq",
@@ -10,7 +10,7 @@
       "summary": "",
       "whyItMatters": "Touches ssd, kioxia, storage — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-21T13:48:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 10,
       "tags": [
         "ssd",
@@ -27,7 +27,7 @@
       "summary": "",
       "whyItMatters": "NAND-level changes ripple straight into ECC strategy, timing corners and retention testing — the physics sets your test matrix.",
       "publishedAt": "2026-12-18T14:03:12.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 10,
       "tags": [
         "nand",
@@ -44,8 +44,8 @@
       "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
       "whyItMatters": "Touches sk hynix, ai, semiconductor — relevant to understanding the hardware landscape.",
       "publishedAt": "2026-12-31T08:01:40.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 9.9,
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 9.7,
       "tags": [
         "sk hynix",
         "ai",
@@ -61,13 +61,30 @@
       "summary": "",
       "whyItMatters": "More bits per cell = tighter margins: read-retry depth, retention/read-disturb matrices and SLC-cache behavior all get harder to validate.",
       "publishedAt": "2026-12-16T15:23:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 9.5,
       "tags": [
         "ssd",
         "qlc",
         "pcie",
         "kioxia"
+      ]
+    },
+    {
+      "id": "sig-1k8s3wl",
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "url": "https://arxiv.org/abs/2612.49614",
+      "source": "arXiv cs.AR (hardware architecture)",
+      "category": "ai",
+      "summary": "arXiv:2612.49614v1 Announce Type: new Abstract: Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and effic",
+      "whyItMatters": "Touches ai, llm, language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 8.8,
+      "tags": [
+        "ai",
+        "llm",
+        "language model"
       ]
     },
     {
@@ -79,12 +96,76 @@
       "summary": "QNAP launched the TDS-h6889AXU-RP today, a 4U top-loading NAS with 60 3.5-inch SAS/SATA bays and eight rear 2.5-inch bays, six of them U.2 NVMe at PCIe Gen4 and two SATA. QNAP says a single unit holds more than 1PB of usable capacity when the 60 front bays are filled with 24TB dr",
       "whyItMatters": "Protocol/spec movement usually lands in firmware as new commands and state machines — conformance, regression and error-path coverage follow.",
       "publishedAt": "2026-12-21T18:55:07.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 8,
       "tags": [
         "nvme",
         "pcie",
         "u.2"
+      ]
+    },
+    {
+      "id": "sig-1k8rzu0",
+      "title": "Beyond the Kernel: An Empirical Study of Sliding-Window Attention Defects in LLM Inference Engines",
+      "url": "https://arxiv.org/abs/2612.49167",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.49167v1 Announce Type: new Abstract: Sliding-window attention and attention sinks have become standard in open-weight language models, and every major inference engine has had to retrofit them into its kernels, key-value caches and speculative decoding paths. We report",
+      "whyItMatters": "Touches llm, kernel — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 7.8,
+      "tags": [
+        "llm",
+        "kernel"
+      ]
+    },
+    {
+      "id": "sig-1k8rzu2",
+      "title": "Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation",
+      "url": "https://arxiv.org/abs/2612.49169",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "programming",
+      "summary": "arXiv:2612.49169v1 Announce Type: new Abstract: AI coding agents can deliver functional code from brief prompts, but organisations also need traceable decisions, verification records, and governed adaptation. We evaluate four D-POAF phases on two author-designed Python projects w",
+      "whyItMatters": "Touches ai, python — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "python"
+      ]
+    },
+    {
+      "id": "sig-1k8s0ma",
+      "title": "My Code vs. Our Code: The Many Facets of Code Quality Across Individual and Team Contexts",
+      "url": "https://arxiv.org/abs/2612.49242",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.49242v1 Announce Type: new Abstract: Code quality is fundamental to software engineering, yet its multidimensional nature makes it difficult to define and measure. As artificial intelligence (AI) expands our capacity to produce software, understanding which quality att",
+      "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "sig-1k8s280",
+      "title": "Toward Personalized Software Engineering: Discovering Operational Programming Styles through Latent Geometry",
+      "url": "https://arxiv.org/abs/2612.49411",
+      "source": "arXiv cs.SE (new submissions)",
+      "category": "ai",
+      "summary": "arXiv:2612.49411v1 Announce Type: new Abstract: Developer-adaptive AI systems require explicit representations of programming behavior rather than isolated coding conventions. Existing notions of programming style primarily capture formatting rules and superficial stylistic attri",
+      "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 7.8,
+      "tags": [
+        "ai",
+        "software engineering"
       ]
     },
     {
@@ -96,91 +177,27 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssem",
       "whyItMatters": "Touches linux, kernel — relevant to building stronger systems intuition.",
       "publishedAt": "2026-12-31T23:47:39.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7.9,
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 7.6,
       "tags": [
         "linux",
         "kernel"
       ]
     },
     {
-      "id": "sig-1foj5x4",
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "id": "sig-1goea30",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "Hacker News Best",
-      "category": "ai",
-      "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 313 # Comments: 176",
-      "whyItMatters": "Touches anthropic, github — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-31T19:00:34.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7.8,
-      "tags": [
-        "anthropic",
-        "github"
-      ]
-    },
-    {
-      "id": "sig-1k8qh24",
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-      "url": "https://arxiv.org/abs/2612.47202",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-m",
-      "whyItMatters": "Touches ai, software engineering — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "software engineering"
-      ]
-    },
-    {
-      "id": "sig-1k8qi0x",
-      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
-      "url": "https://arxiv.org/abs/2612.47351",
-      "source": "arXiv cs.AI (new submissions)",
       "category": "programming",
-      "summary": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair",
-      "whyItMatters": "Touches llm, performance — relevant to sharpening day-to-day engineering skills.",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1418 # Comments: 490",
+      "whyItMatters": "Touches openai, github — relevant to sharpening day-to-day engineering skills.",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 7.4,
       "tags": [
-        "llm",
-        "performance"
-      ]
-    },
-    {
-      "id": "sig-1k8qjqk",
-      "title": "A Mathematical Theory of AI Flow for Communication",
-      "url": "https://arxiv.org/abs/2612.47569",
-      "source": "arXiv cs.AI (new submissions)",
-      "category": "ai",
-      "summary": "arXiv:2612.47569v1 Announce Type: new Abstract: In the 1940s, Shannon and Weaver classified communication problems into three levels, i.e., the Symbol Level (Level A), the Semantic Level (Level B), and the Effectiveness Level (Level C). However, these levels still lack a unified ",
-      "whyItMatters": "Touches ai, communication — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7.4,
-      "tags": [
-        "ai",
-        "communication"
-      ]
-    },
-    {
-      "id": "sig-1k8qjkw",
-      "title": "Instrumentation-Free Code Coverage for Embedded Control Firmware Using Virtual-Platform Traces",
-      "url": "https://arxiv.org/abs/2612.47503",
-      "source": "arXiv cs.SE (new submissions)",
-      "category": "firmware",
-      "summary": "arXiv:2612.47503v1 Announce Type: new Abstract: Embedded control firmware is often verified on virtual platforms before hardware is available, but standard code-coverage instrumentation can distort the memory layout and multiply simulation runs. This paper presents an instrumenta",
-      "whyItMatters": "Touches firmware, embedded — relevant to staying close to low-level engineering.",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7.4,
-      "tags": [
-        "firmware",
-        "embedded"
+        "openai",
+        "github"
       ]
     },
     {
@@ -189,31 +206,15 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "GitHub trending new repos (search API)",
       "category": "ai",
-      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. · ★ 2159",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. · ★ 2166",
       "whyItMatters": "Touches ai, claude, typescript — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-29T09:47:29Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7.2,
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 7,
       "tags": [
         "ai",
         "claude",
         "typescript"
-      ]
-    },
-    {
-      "id": "sig-1n88qcy",
-      "title": "DeadInternetStudios/wet-pixels (Python) — trending new repo",
-      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "source": "GitHub trending new repos (search API)",
-      "category": "ai",
-      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. · ★ 4067",
-      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2026-12-30T17:21:59Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 7,
-      "tags": [
-        "ai",
-        "python"
       ]
     },
     {
@@ -225,7 +226,7 @@
       "summary": "SK hynix has completed development of HBM4E and started mass production, beginning with an 8-high stack of 32Gb DRAM dies that delivers 32GB per stack. The company puts interface speed at more than 16Gbps per pin and power efficiency at more than 20% better than HBM4. Customer qu",
       "whyItMatters": "Memory-market moves steer fab capex and NAND supply — the macro forces behind roadmap and priority shifts you feel downstream.",
       "publishedAt": "2026-12-28T19:03:49.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 7,
       "tags": [
         "sk hynix",
@@ -241,7 +242,7 @@
       "summary": "",
       "whyItMatters": "Observability features are test surfaces too: log pages, thresholds and field-debug paths need the same rigor as the data path.",
       "publishedAt": "2026-12-16T14:56:27.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 7,
       "tags": [
         "telemetry",
@@ -257,12 +258,28 @@
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "whyItMatters": "Touches ai, coding agent, github — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
       "score": 7,
       "tags": [
         "ai",
         "coding agent",
         "github"
+      ]
+    },
+    {
+      "id": "sig-1n88qcy",
+      "title": "DeadInternetStudios/wet-pixels (Python) — trending new repo",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "source": "GitHub trending new repos (search API)",
+      "category": "ai",
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. · ★ 4636",
+      "whyItMatters": "Touches ai, python — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2026-12-30T17:21:59Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 6.8,
+      "tags": [
+        "ai",
+        "python"
       ]
     },
     {
@@ -274,54 +291,39 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "whyItMatters": "Touches ai, openai — relevant to keeping your AI/tooling knowledge current.",
       "publishedAt": "2026-12-30T01:28:11.000Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 6.6,
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 6.4,
       "tags": [
         "ai",
         "openai"
       ]
     },
     {
-      "id": "sig-q8dwzk",
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "source": "Hacker News (front page)",
+      "id": "sig-1k8s0jn",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI (new submissions)",
       "category": "ai",
-      "summary": "46 points on Hacker News",
-      "whyItMatters": "Touches claude — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2027-01-01T02:27:19Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 6.5,
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead",
+      "whyItMatters": "Touches language model — relevant to keeping your AI/tooling knowledge current.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 6.3,
       "tags": [
-        "claude"
+        "language model"
       ]
     },
     {
-      "id": "sig-1ku14h0",
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "url": "https://opengamemaster.com/",
-      "source": "Hacker News (front page)",
+      "id": "sig-1k8s0mf",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI (new submissions)",
       "category": "ai",
-      "summary": "24 points on Hacker News",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep peopl",
       "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2027-01-01T01:22:38Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 6.4,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "sig-1l2jrua",
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "Hacker News (front page)",
-      "category": "ai",
-      "summary": "125 points on Hacker News",
-      "whyItMatters": "Touches ai — relevant to keeping your AI/tooling knowledge current.",
-      "publishedAt": "2027-01-01T01:20:18Z",
-      "fetchedAt": "2027-01-01T03:57:18.515Z",
-      "score": 6.4,
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "fetchedAt": "2027-01-01T12:30:37.498Z",
+      "score": 6.3,
       "tags": [
         "ai"
       ]
